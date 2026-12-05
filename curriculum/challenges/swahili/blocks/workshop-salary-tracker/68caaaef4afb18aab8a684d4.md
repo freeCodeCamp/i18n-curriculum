@@ -1,22 +1,36 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Hatua 35
+title: Step 34
 challengeType: 20
-dashedName: step-35
+dashedName: step-34
 ---
 
 # --description--
 
-Ni wakati wa kujaribu setter yako mpya. Jaribu kuweka thamani zisizokubalika kama mfuatano wa herufi wa bahati nasibu au kiwango cha sasa (`trainee`) kwa `charlie_brown.level` na uone ujumbe wa makosa kwenye konsoli.
+It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
 
-Mara baada ya kufanya hivyo, ondoa mistari inayosababisha makosa na weka `charlie_brown.level` kuwa mfuatano wa herufi `junior`.
+Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+
+Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
 
 # --hints--
 
-Unapaswa kuweka `charlie_brown.level` kuwa mfuatano wa herufi `junior`.
+You should set `charlie_brown.level` to the string `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
+```
+
+You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+
+```js
+({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
+```
+
+You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+
+```js
+({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })
 ```
 
 # --seed--
@@ -52,7 +66,6 @@ class Employee:
         if not isinstance(new_name, str):
             raise TypeError("'name' must be a string.")
         self._name = new_name
-        print(f"'name' updated to '{self.name}'.")
 
     @property
     def level(self):
@@ -64,13 +77,13 @@ class Employee:
             raise TypeError("'level' must be a string.")
         if new_level not in Employee._base_salaries:
             raise ValueError(f"Invalid value '{new_level}' for 'level' attribute.")
-        if hasattr(self, '_level') and new_level == self.level:
-            raise ValueError(f"'{self.level}' is already the selected level.")
-        if hasattr(self, '_level') and Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
-            raise ValueError("Cannot change to lower level.")
-        print(f"'{self.name}' promoted to '{new_level}'.")
-        self._salary = Employee._base_salaries[new_level]
+        if hasattr(self, '_level'):
+            if new_level == self.level:
+                raise ValueError(f"'{self.level}' is already the selected level.")
+            if Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
+                raise ValueError("Cannot change to lower level.")
         self._level = new_level
+        self._salary = Employee._base_salaries[new_level]
 
     @property
     def salary(self):

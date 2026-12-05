@@ -1,28 +1,28 @@
 ---
 id: 68f1196f0fedc6f6ecc9aba6
-title: 第 4 步
+title: Step 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-在 Python 中，返回类型提示表示函数或方法的预期返回类型。你通过在方法定义中的参数列表后添加 `-> return_type` 来实现这一点。
+In Python, a return type hint indicates the expected return type of a function or method. You do this by adding `-> return_type` after the parameter list in the method definition.
 
-这是一个带有参数和返回类型提示且返回类型为 `bool` 的方法示例：
+Here is an example of a method with both parameter and return type hints whose return type is `bool`:
 
 ```py
 def example_method(self, value: int) -> bool:
     pass
 ```
 
-你可能使用的其他返回类型提示包括 `str`、`None`、`float` 等。
+Other return type hints you might use include `str`, `None`, `float` and more.
 
-在现有的 `__init__` 方法中，添加一个返回类型提示 `None`，因为 `__init__` 方法是一个初始化器，其返回值必须是 `None`。
+In the existing `__init__` method, add a return type hint of `None` since the `__init__` method is an initializer whose return value must be `None`.
 
 # --hints--
 
-你的 `__init__` 方法应有 `None` 的返回类型提示。
+Your `__init__` method should have a return type hint of `None`.
 
 ```js
 ({
@@ -43,5 +43,5 @@ class Product:
         self.price = price
 
     def __str__(self):
-        return f'{self.name} - ${self.price}'
+        return f'{self.name} - ${self.price:.2f}'
 ```

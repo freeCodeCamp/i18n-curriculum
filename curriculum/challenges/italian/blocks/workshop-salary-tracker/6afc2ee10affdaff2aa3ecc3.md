@@ -1,33 +1,39 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Passaggio 41
+title: Step 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Ora è il momento di dare un aumento a `charlie_brown`. In fondo al tuo codice, imposta `charlie_brown.salary` su `2550.5`.
+Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
 
-Dopo averlo fatto, dai un'occhiata alla console. Vedrai che il setter di `salary` stampa `Salary updated to $2550.50.` invece di `Salary updated to $2550.5.`, perché `.2f` mostra sempre due cifre decimali.
+After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
 
-Con questo, il tuo workshop per il tracciamento degli stipendi è completo!
+With that, your salary tracker workshop is complete!
 
 # --hints--
 
-Dovresti impostare `charlie_brown.salary` su `2550.5` in fondo al tuo codice.
+You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-Lo stipendio di `charlie_brown` dovrebbe essere `2550.5` dopo il cambio di livello a `junior`.
+`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
 
 ```js
 ({ test: () => runPython(`
   assert charlie_brown.level == 'junior'
   assert charlie_brown.salary == 2550.5
 `) })
+```
+
+You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+
+```js
+({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })
 ```
 
 # --seed--
@@ -46,7 +52,6 @@ class Employee:
     def __init__(self, name, level):
         self.name = name
         self.level = level
-        self.salary = Employee._base_salaries[level]
 
     def __str__(self):
         return f'{self.name}: {self.level}'
@@ -63,7 +68,6 @@ class Employee:
         if not isinstance(new_name, str):
             raise TypeError("'name' must be a string.")
         self._name = new_name
-        print(f"'name' updated to '{self.name}'.")
 
     @property
     def level(self):
@@ -75,13 +79,13 @@ class Employee:
             raise TypeError("'level' must be a string.")
         if new_level not in Employee._base_salaries:
             raise ValueError(f"Invalid value '{new_level}' for 'level' attribute.")
-        if hasattr(self, '_level') and new_level == self.level:
-            raise ValueError(f"'{self.level}' is already the selected level.")
-        if hasattr(self, '_level') and Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
-            raise ValueError("Cannot change to lower level.")
-        print(f"'{self.name}' promoted to '{new_level}'.")
-        self.salary = Employee._base_salaries[new_level]
+        if hasattr(self, '_level'):
+            if new_level == self.level:
+                raise ValueError(f"'{self.level}' is already the selected level.")
+            if Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
+                raise ValueError("Cannot change to lower level.")
         self._level = new_level
+        self.salary = Employee._base_salaries[new_level]
 
     @property
     def salary(self):
@@ -91,16 +95,17 @@ class Employee:
     def salary(self, new_salary):
         if not isinstance(new_salary, (int, float)):
             raise TypeError("'salary' must be a number.")
-        if hasattr(self, '_level') and new_salary < Employee._base_salaries[self.level]:
-            raise ValueError(f'Salary must be higher than minimum salary ${Employee._base_salaries[self.level]:.2f}.')
+        if new_salary < Employee._base_salaries[self.level]:
+            raise ValueError(f'Salary cannot be lower than minimum salary ${Employee._base_salaries[self.level]:.2f}.')
         self._salary = new_salary
-        print(f'Salary updated to ${self.salary:.2f}.')
 
 charlie_brown = Employee('Charlie Brown', 'trainee')
 print(charlie_brown)
 print(f'Base salary: ${charlie_brown.salary:.2f}')
 
 charlie_brown.level = 'junior'
+print(charlie_brown)
+print(f'Base salary: ${charlie_brown.salary:.2f}')
 
 --fcc-editable-region--
 
@@ -121,7 +126,6 @@ class Employee:
     def __init__(self, name, level):
         self.name = name
         self.level = level
-        self.salary = Employee._base_salaries[level]
 
     def __str__(self):
         return f'{self.name}: {self.level}'
@@ -138,7 +142,6 @@ class Employee:
         if not isinstance(new_name, str):
             raise TypeError("'name' must be a string.")
         self._name = new_name
-        print(f"'name' updated to '{self.name}'.")
 
     @property
     def level(self):
@@ -150,13 +153,13 @@ class Employee:
             raise TypeError("'level' must be a string.")
         if new_level not in Employee._base_salaries:
             raise ValueError(f"Invalid value '{new_level}' for 'level' attribute.")
-        if hasattr(self, '_level') and new_level == self.level:
-            raise ValueError(f"'{self.level}' is already the selected level.")
-        if hasattr(self, '_level') and Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
-            raise ValueError("Cannot change to lower level.")
-        print(f"'{self.name}' promoted to '{new_level}'.")
-        self.salary = Employee._base_salaries[new_level]
+        if hasattr(self, '_level'):
+            if new_level == self.level:
+                raise ValueError(f"'{self.level}' is already the selected level.")
+            if Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
+                raise ValueError("Cannot change to lower level.")
         self._level = new_level
+        self.salary = Employee._base_salaries[new_level]
 
     @property
     def salary(self):
@@ -166,15 +169,18 @@ class Employee:
     def salary(self, new_salary):
         if not isinstance(new_salary, (int, float)):
             raise TypeError("'salary' must be a number.")
-        if hasattr(self, '_level') and new_salary < Employee._base_salaries[self.level]:
-            raise ValueError(f'Salary must be higher than minimum salary ${Employee._base_salaries[self.level]:.2f}.')
+        if new_salary < Employee._base_salaries[self.level]:
+            raise ValueError(f'Salary cannot be lower than minimum salary ${Employee._base_salaries[self.level]:.2f}.')
         self._salary = new_salary
-        print(f'Salary updated to ${self.salary:.2f}.')
 
 charlie_brown = Employee('Charlie Brown', 'trainee')
 print(charlie_brown)
 print(f'Base salary: ${charlie_brown.salary:.2f}')
 
 charlie_brown.level = 'junior'
+print(charlie_brown)
+print(f'Base salary: ${charlie_brown.salary:.2f}')
+
 charlie_brown.salary = 2550.5
+print(f'New salary: ${charlie_brown.salary:.2f}')
 ```

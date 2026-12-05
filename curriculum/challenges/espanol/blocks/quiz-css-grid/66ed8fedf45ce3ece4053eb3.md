@@ -1,13 +1,13 @@
 ---
 id: 66ed8fedf45ce3ece4053eb3
-title: Cuestionario sobre Grid CSS
+title: CSS Grid Quiz
 challengeType: 8
 dashedName: quiz-css-grid
 ---
 
 # --description--
 
-Para aprobar el quiz, debes responder correctamente al menos 18 de las 20 preguntas a continuación.
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 # --quizzes--
 
@@ -17,29 +17,29 @@ Para aprobar el quiz, debes responder correctamente al menos 18 de las 20 pregun
 
 #### --text--
 
-¿Qué es Grid CSS?
+What is CSS Grid?
 
 #### --distractors--
 
-Un método utilizado para mostrar tablas en un sitio web.
+A method used for displaying tables on a website.
 
 ---
 
-Un método utilizado para colocar imágenes en mosaico.
+A method used for tiling images.
 
 ---
 
-Una forma de mostrar contornos alrededor de los elementos HTML.
+A way to display outlines around HTML elements.
 
 #### --answer--
 
-Un diseño bidimensional para documentos HTML.
+A two-dimensional layout for HTML documents.
 
 ### --question--
 
 #### --text--
 
-¿Cuál de las siguientes es la forma correcta de crear un contenedor de cuadrícula?
+Which of the following is the correct way to create a grid container?
 
 #### --distractors--
 
@@ -61,73 +61,73 @@ Un diseño bidimensional para documentos HTML.
 
 #### --text--
 
-¿Qué hace la propiedad `grid-template-columns`?
+What does the `grid-template-columns` property do?
 
 #### --distractors--
 
-Define dos columnas y tres filas para un contenedor de cuadrícula.
+Defines two columns and three rows for a grid container.
 
 ---
 
-Establece todas las columnas del diseño de cuadrícula a una longitud fija.
+Sets all columns for the grid layout to a fixed length.
 
 ---
 
-Crea un contenedor de diseño de cuadrícula de dos columnas.
+Creates a two column grid layout container.
 
 #### --answer--
 
-Define el número de columnas en un diseño de cuadrícula.
+Defines the number of columns in a grid layout.
 
 ### --question--
 
 #### --text--
 
-¿Qué hace la propiedad `grid-template-rows`?
+What does the `grid-template-rows` property do?
 
 #### --distractors--
 
-Especifica el tamaño y la ubicación de un elemento de la cuadrícula en un diseño de cuadrícula.
+Specifies a grid item's size and location in a grid layout.
 
 ---
 
-Crea una plantilla para crear nuevas filas de cuadrícula.
+Creates a template for creating new grid rows.
 
 ---
 
-Especifica un tamaño de fila predeterminado en el contenedor de cuadrícula.
+Specifies a default row size in the grid container.
 
 #### --answer--
 
-Especifica el número y la altura de cada fila en un diseño de cuadrícula.
+Specifies the number and height for each row in a grid layout.
 
 ### --question--
 
 #### --text--
 
-¿Qué hace la función `minmax()`?
+What does the `minmax()` function do?
 
 #### --distractors--
 
-Alterna entre el primer y el segundo valor, dependiendo del espacio disponible.
+Toggles between the first and second value, depending on available space.
 
 ---
 
-Devuelve el promedio de las dos entradas.
+Returns the average of the two inputs.
 
 ---
 
-Establece el tamaño mínimo del elemento cuando el navegador está en modo pantalla completa.
+Sets the minimal size of the element for browser working in full-screen mode.
 
 #### --answer--
 
-Establece los tamaños mínimos y máximos para una pista.
+Sets the minimum and maximum sizes for a track.
 
 ### --question--
 
 #### --text--
 
-¿Cuál es la abreviatura para las propiedades `column-gap` y `row-gap`?
+What is the shorthand for the `column-gap` and `row-gap` properties?
 
 #### --distractors--
 
@@ -149,29 +149,29 @@ Establece los tamaños mínimos y máximos para una pista.
 
 #### --text--
 
-¿Cuál es la diferencia entre una cuadrícula implícita y una explícita?
+What is the difference between an implicit and explicit grid?
 
 #### --distractors--
 
-Las cuadrículas implícitas usan la propiedad `grid-template-columns` mientras que las cuadrículas explícitas usan la propiedad `grid-template-rows`.
+Implicit grids use the `grid-template-columns` property, while explicit grids use the `grid-template-rows` property.
 
 ---
 
-Las cuadrículas explícitas usan la propiedad `grid-template-columns` mientras que las cuadrículas implícitas usan la propiedad `grid-template-rows`.
+Explicit grids use the `grid-template-columns` property, while implicit grids use the `grid-template-rows` property.
 
 ---
 
-Las cuadrículas implícitas usan las propiedades `grid-template-columns` o `grid-template-rows` para crear columnas mientras que filas y columnas se crean automáticamente en cuadrículas explícitas.
+Implicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in explicit grids.
 
 #### --answer--
 
-Las cuadrículas explícitas utilizan las propiedades `grid-template-columns` o `grid-template-rows` para crear columnas mientras que filas y columnas se crean automáticamente en cuadrículas implícitas.
+Explicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in implicit grids.
 
 ### --question--
 
 #### --text--
 
-¿Cuál de las siguientes unidades representa una fracción del espacio dentro del contenedor de cuadrícula?
+Which of the following units represents a fraction of the space within the grid container?
 
 #### --distractors--
 
@@ -193,51 +193,51 @@ Las cuadrículas explícitas utilizan las propiedades `grid-template-columns` o 
 
 #### --text--
 
-¿Qué son las líneas de la cuadrícula?
+What are grid lines?
 
 #### --distractors--
 
-Abreviatura para filas y columnas.
+Shorthand for rows and columns.
 
 ---
 
-Contornos de un elemento de cuadrícula.
+Outlines of a grid element.
 
 ---
 
-Líneas a lo largo de las cuales se crean las columnas y filas de la cuadrícula.
+Lines along which grid columns and rows are created.
 
 #### --answer--
 
-Líneas en las que comienza y termina cada uno de los elementos de la cuadrícula.
+Lines on which each of the grid items begin and end.
 
 ### --question--
 
 #### --text--
 
-¿Qué hace la propiedad `grid-column`?
+What does the `grid-column` property do?
 
 #### --distractors--
 
-Agrega un nuevo elemento de cuadrícula como hijo del elemento al que se aplica.
+Adds a new grid element as a child of the element it's applied to.
 
 ---
 
-Alinea el texto en el elemento de la cuadrícula verticalmente.
+Aligns text in the grid item vertically.
 
 ---
 
-Establece dos columnas para un contenedor de cuadrícula.
+Sets two columns for a grid container.
 
 #### --answer--
 
-Indica al elemento de la cuadrícula en qué línea de la cuadrícula debe comenzar y terminar.
+Tells the grid item on which grid line it should start and end at.
 
 ### --question--
 
 #### --text--
 
-¿Cómo crear cuatro columnas de igual ancho?
+How do you create four columns of equal width?
 
 #### --distractors--
 
@@ -259,51 +259,51 @@ Indica al elemento de la cuadrícula en qué línea de la cuadrícula debe comen
 
 #### --text--
 
-¿Qué hace la propiedad `grid-template-areas`?
+What does the `grid-template-areas` property do?
 
 #### --distractors--
 
-Se utiliza para especificar dónde comienza un elemento en una línea en el contenedor de cuadrícula.
+It is used to specify where the item begins on a line in the grid container.
 
 ---
 
-Se utiliza para crear huecos entre las pistas en el contenedor.
+It is used to create gaps between tracks in the container.
 
 ---
 
-Se utiliza para repetir secciones en la lista de pistas.
+It is used to repeat sections in the track listing. 
 
 #### --answer--
 
-Se utiliza para proporcionar un nombre a los elementos que vas a posicionar en la cuadrícula.
+It is used to provide a name for the items you are going to position on the grid.
 
 ### --question--
 
 #### --text--
 
-¿Qué hace la propiedad `grid-auto-flow`?
+What does the `grid-auto-flow` property do?
 
 #### --distractors--
 
-Controla el orden en el que se muestran los elementos de la cuadrícula.
+Controls the order in which grid items are displayed.
 
 ---
 
-Ajusta el espaciado entre los elementos de la cuadrícula.
+Adjusts the spacing between the grid elements.
 
 ---
 
-Ajusta automáticamente el elemento para que encaje en la cuadrícula.
+Automatically adjusts the element to fit in the grid.
 
 #### --answer--
 
-Controla cómo se insertan los elementos colocados automáticamente en la cuadrícula.
+Controls how auto-placed elements get inserted to the grid.
 
 ### --question--
 
 #### --text--
 
-¿Cuál de las siguientes es la forma correcta de usar la propiedad `grid-template-areas`?
+Which of the following is the correct way to use the `grid-template-areas` property?
 
 #### --distractors--
 
@@ -368,7 +368,7 @@ Controla cómo se insertan los elementos colocados automáticamente en la cuadr�
 
 #### --text--
 
-¿Cuál de las siguientes es la forma correcta de trabajar con la propiedad `grid-auto-flow`?
+Which of the following is the correct way to work with the `grid-auto-flow` property?
 
 #### --distractors--
 
@@ -418,7 +418,7 @@ Controla cómo se insertan los elementos colocados automáticamente en la cuadr�
 
 #### --text--
 
-¿Cuál de las siguientes NO es una propiedad de cuadrícula válida?
+Which of the following is NOT a valid grid property?
 
 #### --distractors--
 
@@ -440,7 +440,7 @@ Controla cómo se insertan los elementos colocados automáticamente en la cuadr�
 
 #### --text--
 
-¿Cuáles de estas propiedades pueden usarse para centrar elementos dentro de un elemento de cuadrícula?
+Which of these properties can be used to center items inside a grid element?
 
 #### --distractors--
 
@@ -462,7 +462,7 @@ Controla cómo se insertan los elementos colocados automáticamente en la cuadr�
 
 #### --text--
 
-¿Cuál de los siguientes es un valor correcto para usar con la propiedad `grid-auto-columns`?
+Which of the following is a correct value to use with the `grid-auto-columns` property?
 
 #### --distractors--
 
@@ -484,29 +484,29 @@ Controla cómo se insertan los elementos colocados automáticamente en la cuadr�
 
 #### --text--
 
-¿Qué son las pistas de cuadrícula?
+What are grid tracks?
 
 #### --distractors--
 
-Abreviatura para filas y columnas.
+Shorthand for rows and columns.
 
 ---
 
-Líneas a lo largo de las cuales puedes animar el movimiento de los elementos de la cuadrícula.
+Lines along which you can animate movement of the grid items.
 
 ---
 
-Líneas en las que comienza y termina cada uno de los elementos de la cuadrícula.
+Lines on which each of the grid items begins and ends.
 
 #### --answer--
 
-Espacios entre dos líneas de cuadrícula adyacentes.
+Spaces between two adjacent grid lines.
 
 ### --question--
 
 #### --text--
 
-¿Cuál de las siguientes es la forma correcta de usar la función `minmax()`?
+Which of the following is the correct way to use the `minmax()` function?
 
 #### --distractors--
 
@@ -554,51 +554,51 @@ Espacios entre dos líneas de cuadrícula adyacentes.
 
 #### --text--
 
-¿Cómo posicionar un elemento de cuadrícula dentro del diseño definido por `grid-template-areas`?
+How do you position a grid item within a layout defined by `grid-template-areas`?
 
 #### --distractors--
 
-Definiendo directamente el tamaño y la ubicación del elemento dentro de la cuadrícula usando `grid-template-rows` y `grid-template-columns`.
+By directly defining the item's size and location within the grid using `grid-template-rows` and `grid-template-columns`.
 
 ---
 
-Usando la propiedad `grid-area` y especificando tanto el inicio como el final de las posiciones de fila y columna.
+By using the `grid-area` property and specifying both row and column start and end positions.
 
 ---
 
-Estableciendo tanto `grid-area` como coordenadas explícitas de píxeles.
+By setting both `grid-area` and explicit pixel coordinates.
 
 #### --answer--
 
-Asignando el area nombrada a la propiedad `grid-area` del elemento.
+By assigning the named area to the item's `grid-area` property.
 
 ### --question--
 
 #### --text--
 
-¿Qué controla la propiedad `grid-auto-rows`?
+What does the `grid-auto-rows` property control?
 
 #### --distractors--
 
-La altura de las filas definidas explícitamente.
+The height of explicitly defined rows.
 
 ---
 
-El ancho máximo de las columnas de cuadrícula.
+The maximum width of grid columns.
 
 ---
 
-El espaciado entre filas.
+The spacing between rows.
 
 #### --answer--
 
-El tamaño de las filas creadas implícitamente.
+The size of implicitly created rows.
 
 ### --question--
 
 #### --text--
 
-¿Qué propiedad se usaría para hacer que un elemento de cuadrícula abarque varias filas?
+Which property would you use to make a grid item span multiple rows?
 
 #### --distractors--
 
@@ -620,29 +620,29 @@ El tamaño de las filas creadas implícitamente.
 
 #### --text--
 
-¿Qué define una cuadrícula explícita?
+What defines an explicit grid?
 
 #### --distractors--
 
-Pistas creadas automáticamente para ajustarse al contenido.
+Tracks created automatically to fit content.
 
 ---
 
-Pistas definidas por la unidad `fr`.
+Tracks defined by the `fr` unit.
 
 ---
 
-Pistas añadidas con `grid-auto-flow`.
+Tracks added with `grid-auto-flow`.
 
 #### --answer--
 
-Pistas establecidas explícitamente por `grid-template-columns` o `grid-template-rows`.
+Tracks explicitly set by `grid-template-columns` or `grid-template-rows`.
 
 ### --question--
 
 #### --text--
 
-¿Cuál valor para `grid-auto-flow` haría que los nuevos elementos llenen primero las columnas?
+Which value for `grid-auto-flow` would make new items fill columns first?
 
 #### --distractors--
 
@@ -664,29 +664,29 @@ Pistas establecidas explícitamente por `grid-template-columns` o `grid-template
 
 #### --text--
 
-¿Cuál es el propósito de `grid-template-areas`?
+What is the purpose of `grid-template-areas`?
 
 #### --distractors--
 
-Generar automáticamente pistas implícitas.
+To auto-generate implicit tracks.
 
 ---
 
-Reemplazar la unidad `fr`.
+To replace the `fr` unit.
 
 ---
 
-Establecer valores `z-index`.
+To set `z-index` values.
 
 #### --answer--
 
-Mapear visualmente elementos a áreas de cuadrícula nombradas.
+To visually map items to named grid areas.
 
 ### --question--
 
 #### --text--
 
-¿Cómo se puede hacer que un elemento de cuadrícula comience en la línea 2 de columna y termine en la línea 4 de columna?
+How can you make a grid item start at column line 2 and end at column line 4?
 
 #### --distractors--
 
@@ -708,29 +708,29 @@ Mapear visualmente elementos a áreas de cuadrícula nombradas.
 
 #### --text--
 
-¿Cuál es el efecto de `grid-template-columns: 1fr 2fr 1fr`?
+What is the effect of `grid-template-columns: 1fr 2fr 1fr`?
 
 #### --distractors--
 
-Crea tres columnas de igual ancho.
+Creates three equal-width columns.
 
 ---
 
-Hace que la columna del medio tenga el triple de ancho que las otras.
+Makes the middle column three times as wide as the others.
 
 ---
 
-Obliga a todas las columnas a tener exactamente `1fr` de ancho.
+Forces all columns to be exactly `1fr` wide.
 
 #### --answer--
 
-Crea tres columnas donde la del medio es el doble de ancha que los lados.
+Creates three columns where the middle is twice as wide as the sides.
 
 ### --question--
 
 #### --text--
 
-¿Cómo crearías una cuadrícula con 3 columnas iguales y un espacio de `20px` entre ellas?
+How would you create a grid with 3 equal columns and a `20px` gap between them?
 
 #### --distractors--
 
@@ -773,73 +773,73 @@ Crea tres columnas donde la del medio es el doble de ancha que los lados.
 
 #### --text--
 
-¿Qué crea `repeat(3, minmax(100px, 1fr))` cuando se usa con `grid-template-columns`?
+What does `repeat(3, minmax(100px, 1fr))` create when used with `grid-template-columns`?
 
 #### --distractors--
 
-Tres columnas que no pueden crecer más de `100px`.
+Three columns that can't grow larger than `100px`.
 
 ---
 
-Tres columnas fijas de `100px`.
+Three fixed `100px` columns.
 
 ---
 
-Tres filas con altura máxima de `1fr`.
+Three rows with maximum height of `1fr`.
 
 #### --answer--
 
-Tres columnas que crecen proporcionalmente pero no se reducen a menos de `100px`.
+Three columns that grow proportionally but won't shrink below `100px`.
 
 ### --question--
 
 #### --text--
 
-¿Cuál afirmación sobre las cuadrículas implícitas es cierta?
+Which statement about implicit grids is true?
 
 #### --distractors--
 
-Las cuadrículas implícitas ignoran la propiedad `gap`.
+Implicit grids ignore the `gap` property.
 
 ---
 
-Las pistas implícitas deben definirse con `grid-template-areas`.
+Implicit tracks must be defined with `grid-template-areas`.
 
 ---
 
-Las pistas implícitas sólo se pueden crear usando la propiedad `grid-auto-flow`.
+Implicit tracks can only be created using the `grid-auto-flow` property.
 
 #### --answer--
 
-Las pistas implícitas se crean cuando el contenido no se ajusta a las pistas explícitas.
+Implicit tracks are created when content doesn't fit explicit tracks.
 
 ### --question--
 
 #### --text--
 
-¿Qué hace la propiedad `place-items` en CSS Grid?
+What does the `place-items` property do in CSS Grid?
 
 #### --distractors--
 
-Establece el tamaño de los elementos de cuadrícula automáticamente según el espacio disponible.
+It sets the size of grid items automatically based on available space.
 
 ---
 
-Controla las definiciones de columna y fila de la plantilla de cuadrícula.
+It controls the grid template's column and row definitions.
 
 ---
 
-Ajusta el orden de los elementos de la cuadrícula dentro del contenedor.
+It adjusts the order of grid items within the container.
 
 #### --answer--
 
-Es una abreviatura para alinear los elementos de cuadrícula en ambos ejes, el de bloque y el en línea.
+It is a shorthand for aligning grid items in both the block and inline axes.
 
 ### --question--
 
 #### --text--
 
-¿Qué logra este CSS?
+What does this CSS accomplish?
 
 ```css
 .container {
@@ -849,69 +849,69 @@ Es una abreviatura para alinear los elementos de cuadrícula en ambos ejes, el d
 
 #### --distractors--
 
-Crea columnas fijas de `150px` que desbordan el contenedor.
+Creates fixed `150px` columns that overflow the container.
 
 ---
 
-Crea columnas que son exactamente `1fr` de ancho independientemente del contenido.
+Creates columns that are exactly `1fr` wide regardless of content.
 
 ---
 
-Llena cada fila con tantas columnas de `150px` como sea posible, reservando espacios vacíos cuando no hay suficientes elementos para llenarlos.
+Fills each row with as many `150px` columns as possible, reserving empty tracks when there are not enough items to fill them.
 
 #### --answer--
 
-Crea columnas flexibles que tienen al menos `150px` y se colapsan cuando el espacio es limitado.
+Creates flexible columns that are at least `150px` and collapse when space is limited.
 
 ### --question--
 
 #### --text--
 
-¿Cómo se pueden crear diseños de cuadrícula asimétricos?
+How can you create asymmetric grid layouts?
 
 #### --distractors--
 
-Usando solo unidades `fr`.
+By using only `fr` units.
 
 ---
 
-Mezclando diferentes unidades de longitud en `grid-template-columns`.
+By mixing different length units in `grid-template-columns`.
 
 ---
 
-Estableciendo `grid-asymmetric: true`.
+By setting `grid-asymmetric: true`.
 
 #### --answer--
 
-Definiendo diferentes tamaños para cada pista.
+By defining different sizes for each track.
 
 ### --question--
 
 #### --text--
 
-¿Qué hace `grid-column-start: 2` a un elemento de cuadrícula?
+What does `grid-column-start: 2` do to a grid item?
 
 #### --distractors--
 
-Lo hace abarcar 2 columnas.
+Makes it span 2 columns.
 
 ---
 
-Lo desplaza 2 píxeles.
+Offsets it by 2 pixels.
 
 ---
 
-Hace que comience en la segunda línea de fila.
+Makes it start at the second row line.
 
 #### --answer--
 
-Lo hace comenzar en la segunda línea de columna.
+Makes it start at the second column line.
 
 ### --question--
 
 #### --text--
 
-¿Qué propiedad usaría para controlar el comportamiento de desbordamiento en las pistas de cuadrícula?
+Which property would you use to control overflow behavior in grid tracks?
 
 #### --distractors--
 
@@ -933,7 +933,7 @@ Lo hace comenzar en la segunda línea de columna.
 
 #### --text--
 
-¿Cuál será el resultado del siguiente código?
+What will be the result for the following code?
 
 ```css
 .container {
@@ -946,25 +946,25 @@ Lo hace comenzar en la segunda línea de columna.
 
 #### --distractors--
 
-El contenedor tendrá tres columnas de igual ancho y dos filas con `150px` de altura cada una.
+The container will have three columns of equal width, and two rows with `150px` height each.
 
 ---
 
-El contenedor tendrá tres columnas, todas con `100px` de ancho, y dos filas con `150px` de altura.
+The container will have three columns, all with `100px` width, and two rows with `150px` height.
 
 ---
 
-El contenedor tendrá dos filas, cada una con una altura de `1fr`.
+The container will have two rows, each with a height of `1fr`.
 
 #### --answer--
 
-El contenedor tendrá tres columnas: 100px, `1fr` y `2fr` de ancho y dos filas: una automática y otra con `150px` de altura.
+The container will have three columns: 100px, `1fr` and `2fr` wide and two rows: one auto and one with `150px` height.
 
 ### --question--
 
 #### --text--
 
-¿Cómo haría que un elemento de cuadrícula abarque todas las filas disponibles?
+How would you make a grid item span all available rows?
 
 #### --distractors--
 
@@ -986,7 +986,7 @@ El contenedor tendrá tres columnas: 100px, `1fr` y `2fr` de ancho y dos filas: 
 
 #### --text--
 
-¿Qué propiedad controla la alineación de los elementos de cuadrícula a lo largo del eje de bloque?
+Which property controls the alignment of grid items along the block axis?
 
 #### --distractors--
 
@@ -1008,7 +1008,7 @@ El contenedor tendrá tres columnas: 100px, `1fr` y `2fr` de ancho y dos filas: 
 
 #### --text--
 
-¿Cómo puede asegurarse de que un elemento de cuadrícula permanezca en la primera columna sin importar los cambios en la cuadrícula?
+How can you ensure a grid item stays in the first column regardless of grid changes?
 
 #### --distractors--
 

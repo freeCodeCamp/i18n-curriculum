@@ -1,13 +1,13 @@
 ---
 id: 66ed8fedf45ce3ece4053eb3
-title: Questionário de grid no CSS
+title: CSS Grid Quiz
 challengeType: 8
 dashedName: quiz-css-grid
 ---
 
 # --description--
 
-Para passar no quiz, você deve responder corretamente pelo menos 18 das 20 perguntas abaixo.
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 # --quizzes--
 
@@ -17,29 +17,29 @@ Para passar no quiz, você deve responder corretamente pelo menos 18 das 20 perg
 
 #### --text--
 
-O que é CSS Grid?
+What is CSS Grid?
 
 #### --distractors--
 
-Um método usado para exibir tabelas em um site.
+A method used for displaying tables on a website.
 
 ---
 
-Um método usado para mosaicar imagens.
+A method used for tiling images.
 
 ---
 
-Uma forma de exibir contornos ao redor dos elementos HTML.
+A way to display outlines around HTML elements.
 
 #### --answer--
 
-Um layout bidimensional para documentos HTML.
+A two-dimensional layout for HTML documents.
 
 ### --question--
 
 #### --text--
 
-Qual das seguintes é a maneira correta de criar um grid container?
+Which of the following is the correct way to create a grid container?
 
 #### --distractors--
 
@@ -61,73 +61,73 @@ Qual das seguintes é a maneira correta de criar um grid container?
 
 #### --text--
 
-O que a propriedade `grid-template-columns` faz?
+What does the `grid-template-columns` property do?
 
 #### --distractors--
 
-Define duas colunas e três linhas para um contêiner de grid.
+Defines two columns and three rows for a grid container.
 
 ---
 
-Define todas as colunas do layout da grade para um comprimento fixo.
+Sets all columns for the grid layout to a fixed length.
 
 ---
 
-Cria um contêiner de layout em grade com duas colunas.
+Creates a two column grid layout container.
 
 #### --answer--
 
-Define o número de colunas em um layout de grade.
+Defines the number of columns in a grid layout.
 
 ### --question--
 
 #### --text--
 
-O que a propriedade `grid-template-rows` faz?
+What does the `grid-template-rows` property do?
 
 #### --distractors--
 
-Especifica o tamanho e a localização de um item da grade em um layout de grade.
+Specifies a grid item's size and location in a grid layout.
 
 ---
 
-Cria um template para criar novas linhas de grade.
+Creates a template for creating new grid rows.
 
 ---
 
-Especifica um tamanho padrão de linha no contêiner da grade.
+Specifies a default row size in the grid container.
 
 #### --answer--
 
-Especifica o número e a altura de cada linha em um layout de grade.
+Specifies the number and height for each row in a grid layout.
 
 ### --question--
 
 #### --text--
 
-O que a função `minmax()` faz?
+What does the `minmax()` function do?
 
 #### --distractors--
 
-Alterna entre o primeiro e o segundo valor, dependendo do espaço disponível.
+Toggles between the first and second value, depending on available space.
 
 ---
 
-Retorna a média das duas entradas.
+Returns the average of the two inputs.
 
 ---
 
-Define o tamanho mínimo do elemento para o navegador funcionando em modo de tela cheia.
+Sets the minimal size of the element for browser working in full-screen mode.
 
 #### --answer--
 
-Define os tamanhos mínimo e máximo para uma track.
+Sets the minimum and maximum sizes for a track.
 
 ### --question--
 
 #### --text--
 
-Qual é a forma abreviada para as propriedades `column-gap` e `row-gap`?
+What is the shorthand for the `column-gap` and `row-gap` properties?
 
 #### --distractors--
 
@@ -149,29 +149,29 @@ Qual é a forma abreviada para as propriedades `column-gap` e `row-gap`?
 
 #### --text--
 
-Qual é a diferença entre uma grade implícita e explícita?
+What is the difference between an implicit and explicit grid?
 
 #### --distractors--
 
-Grades implícitas usam a propriedade `grid-template-columns` enquanto grades explícitas usam a propriedade `grid-template-rows`.
+Implicit grids use the `grid-template-columns` property, while explicit grids use the `grid-template-rows` property.
 
 ---
 
-Grades explícitas usam a propriedade `grid-template-columns` enquanto grades implícitas usam a propriedade `grid-template-rows`.
+Explicit grids use the `grid-template-columns` property, while implicit grids use the `grid-template-rows` property.
 
 ---
 
-Grades implícitas usam as propriedades `grid-template-columns` ou `grid-template-rows` para criar colunas enquanto linhas e colunas são criadas automaticamente em grades explícitas.
+Implicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in explicit grids.
 
 #### --answer--
 
-Grades explícitas usam as propriedades `grid-template-columns` ou `grid-template-rows` para criar colunas enquanto linhas e colunas são criadas automaticamente em grades implícitas.
+Explicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in implicit grids.
 
 ### --question--
 
 #### --text--
 
-Qual das seguintes unidades representa uma fração do espaço dentro do contêiner da grade?
+Which of the following units represents a fraction of the space within the grid container?
 
 #### --distractors--
 
@@ -193,51 +193,51 @@ Qual das seguintes unidades representa uma fração do espaço dentro do contêi
 
 #### --text--
 
-O que são linhas de grade?
+What are grid lines?
 
 #### --distractors--
 
-Forma abreviada para linhas e colunas.
+Shorthand for rows and columns.
 
 ---
 
-Contornos de um elemento de grade.
+Outlines of a grid element.
 
 ---
 
-Linhas ao longo das quais colunas e linhas da grade são criadas.
+Lines along which grid columns and rows are created.
 
 #### --answer--
 
-Linhas nas quais cada um dos itens da grade começa e termina.
+Lines on which each of the grid items begin and end.
 
 ### --question--
 
 #### --text--
 
-O que a propriedade `grid-column` faz?
+What does the `grid-column` property do?
 
 #### --distractors--
 
-Adiciona um novo elemento de grade como filho do elemento ao qual ele é aplicado.
+Adds a new grid element as a child of the element it's applied to.
 
 ---
 
-Alinha o texto no item da grade verticalmente.
+Aligns text in the grid item vertically.
 
 ---
 
-Define duas colunas para um contêiner de grade.
+Sets two columns for a grid container.
 
 #### --answer--
 
-Informa ao item da grade em qual linha da grade ele deve começar e terminar.
+Tells the grid item on which grid line it should start and end at.
 
 ### --question--
 
 #### --text--
 
-Como você cria quatro colunas de largura igual?
+How do you create four columns of equal width?
 
 #### --distractors--
 
@@ -259,51 +259,51 @@ Como você cria quatro colunas de largura igual?
 
 #### --text--
 
-O que a propriedade `grid-template-areas` faz?
+What does the `grid-template-areas` property do?
 
 #### --distractors--
 
-É usado para especificar onde o item começa em uma linha no contêiner de grade.
+It is used to specify where the item begins on a line in the grid container.
 
 ---
 
-É usado para criar espaços entre as faixas no contêiner.
+It is used to create gaps between tracks in the container.
 
 ---
 
-É usado para repetir seções na lista de faixas.
+It is used to repeat sections in the track listing. 
 
 #### --answer--
 
-É usado para fornecer um nome para os itens que você vai posicionar na grade.
+It is used to provide a name for the items you are going to position on the grid.
 
 ### --question--
 
 #### --text--
 
-O que a propriedade `grid-auto-flow` faz?
+What does the `grid-auto-flow` property do?
 
 #### --distractors--
 
-Controla a ordem em que os itens da grade são exibidos.
+Controls the order in which grid items are displayed.
 
 ---
 
-Ajusta o espaçamento entre os elementos da grade.
+Adjusts the spacing between the grid elements.
 
 ---
 
-Ajusta automaticamente o elemento para caber na grade.
+Automatically adjusts the element to fit in the grid.
 
 #### --answer--
 
-Controla como os elementos auto-posicionados são inseridos na grade.
+Controls how auto-placed elements get inserted to the grid.
 
 ### --question--
 
 #### --text--
 
-Qual das seguintes é a maneira correta de usar a propriedade `grid-template-areas`?
+Which of the following is the correct way to use the `grid-template-areas` property?
 
 #### --distractors--
 
@@ -368,7 +368,7 @@ Qual das seguintes é a maneira correta de usar a propriedade `grid-template-are
 
 #### --text--
 
-Qual das seguintes é a maneira correta de trabalhar com a propriedade `grid-auto-flow`?
+Which of the following is the correct way to work with the `grid-auto-flow` property?
 
 #### --distractors--
 
@@ -418,7 +418,7 @@ Qual das seguintes é a maneira correta de trabalhar com a propriedade `grid-aut
 
 #### --text--
 
-Qual dos seguintes NÃO é uma propriedade válida de grid?
+Which of the following is NOT a valid grid property?
 
 #### --distractors--
 
@@ -440,7 +440,7 @@ Qual dos seguintes NÃO é uma propriedade válida de grid?
 
 #### --text--
 
-Quais dessas propriedades podem ser usadas para centralizar itens dentro de um elemento grid?
+Which of these properties can be used to center items inside a grid element?
 
 #### --distractors--
 
@@ -462,7 +462,7 @@ Quais dessas propriedades podem ser usadas para centralizar itens dentro de um e
 
 #### --text--
 
-Qual dos seguintes é um valor correto para usar com a propriedade `grid-auto-columns`?
+Which of the following is a correct value to use with the `grid-auto-columns` property?
 
 #### --distractors--
 
@@ -484,29 +484,29 @@ Qual dos seguintes é um valor correto para usar com a propriedade `grid-auto-co
 
 #### --text--
 
-O que são grid tracks?
+What are grid tracks?
 
 #### --distractors--
 
-Forma abreviada para linhas e colunas.
+Shorthand for rows and columns.
 
 ---
 
-Linhas ao longo das quais você pode animar o movimento dos itens da grade.
+Lines along which you can animate movement of the grid items.
 
 ---
 
-Linhas nas quais cada um dos itens da grade começa e termina.
+Lines on which each of the grid items begins and ends.
 
 #### --answer--
 
-Espaços entre duas linhas de grade adjacentes.
+Spaces between two adjacent grid lines.
 
 ### --question--
 
 #### --text--
 
-Qual das seguintes é a maneira correta de usar a função `minmax()`?
+Which of the following is the correct way to use the `minmax()` function?
 
 #### --distractors--
 
@@ -554,51 +554,51 @@ Qual das seguintes é a maneira correta de usar a função `minmax()`?
 
 #### --text--
 
-Como você posiciona um item da grade dentro de um layout definido por `grid-template-areas`?
+How do you position a grid item within a layout defined by `grid-template-areas`?
 
 #### --distractors--
 
-Definindo diretamente o tamanho e a localização do item dentro da grade usando `grid-template-rows` e `grid-template-columns`.
+By directly defining the item's size and location within the grid using `grid-template-rows` and `grid-template-columns`.
 
 ---
 
-Ao usar a propriedade `grid-area` e especificar as posições de início e fim tanto da linha quanto da coluna.
+By using the `grid-area` property and specifying both row and column start and end positions.
 
 ---
 
-Ao definir tanto `grid-area` quanto coordenadas explícitas em pixels.
+By setting both `grid-area` and explicit pixel coordinates.
 
 #### --answer--
 
-Ao atribuir a área nomeada à propriedade `grid-area` do item.
+By assigning the named area to the item's `grid-area` property.
 
 ### --question--
 
 #### --text--
 
-O que a propriedade `grid-auto-rows` controla?
+What does the `grid-auto-rows` property control?
 
 #### --distractors--
 
-A altura das linhas definidas explicitamente.
+The height of explicitly defined rows.
 
 ---
 
-A largura máxima das colunas da grade.
+The maximum width of grid columns.
 
 ---
 
-O espaçamento entre linhas.
+The spacing between rows.
 
 #### --answer--
 
-O tamanho das linhas criadas implicitamente.
+The size of implicitly created rows.
 
 ### --question--
 
 #### --text--
 
-Qual propriedade você usaria para fazer um item de grade abranger várias linhas?
+Which property would you use to make a grid item span multiple rows?
 
 #### --distractors--
 
@@ -620,29 +620,29 @@ Qual propriedade você usaria para fazer um item de grade abranger várias linha
 
 #### --text--
 
-O que define uma grade explícita?
+What defines an explicit grid?
 
 #### --distractors--
 
-Faixas criadas automaticamente para ajustar o conteúdo.
+Tracks created automatically to fit content.
 
 ---
 
-Faixas definidas pela unidade `fr`.
+Tracks defined by the `fr` unit.
 
 ---
 
-Tracks adicionadas com `grid-auto-flow`.
+Tracks added with `grid-auto-flow`.
 
 #### --answer--
 
-Tracks explicitamente definidos por `grid-template-columns` ou `grid-template-rows`.
+Tracks explicitly set by `grid-template-columns` or `grid-template-rows`.
 
 ### --question--
 
 #### --text--
 
-Qual valor para `grid-auto-flow` faria com que novos itens preenchessem as colunas primeiro?
+Which value for `grid-auto-flow` would make new items fill columns first?
 
 #### --distractors--
 
@@ -664,29 +664,29 @@ Qual valor para `grid-auto-flow` faria com que novos itens preenchessem as colun
 
 #### --text--
 
-Qual é o propósito de `grid-template-areas`?
+What is the purpose of `grid-template-areas`?
 
 #### --distractors--
 
-Para auto-gerar faixas implícitas.
+To auto-generate implicit tracks.
 
 ---
 
-Para substituir a unidade `fr`.
+To replace the `fr` unit.
 
 ---
 
-Para definir valores de `z-index`.
+To set `z-index` values.
 
 #### --answer--
 
-Para mapear visualmente itens para áreas nomeadas da grade.
+To visually map items to named grid areas.
 
 ### --question--
 
 #### --text--
 
-Como você pode fazer um item da grade começar na linha da coluna 2 e terminar na linha da coluna 4?
+How can you make a grid item start at column line 2 and end at column line 4?
 
 #### --distractors--
 
@@ -708,29 +708,29 @@ Como você pode fazer um item da grade começar na linha da coluna 2 e terminar 
 
 #### --text--
 
-Qual é o efeito de `grid-template-columns: 1fr 2fr 1fr`?
+What is the effect of `grid-template-columns: 1fr 2fr 1fr`?
 
 #### --distractors--
 
-Cria três colunas de largura igual.
+Creates three equal-width columns.
 
 ---
 
-Torna a coluna do meio três vezes mais larga que as outras.
+Makes the middle column three times as wide as the others.
 
 ---
 
-Força todas as colunas a terem exatamente `1fr` de largura.
+Forces all columns to be exactly `1fr` wide.
 
 #### --answer--
 
-Cria três colunas onde a do meio é duas vezes mais larga que as laterais.
+Creates three columns where the middle is twice as wide as the sides.
 
 ### --question--
 
 #### --text--
 
-Como você criaria uma grade com 3 colunas iguais e um espaçamento de `20px` entre elas?
+How would you create a grid with 3 equal columns and a `20px` gap between them?
 
 #### --distractors--
 
@@ -773,73 +773,73 @@ Como você criaria uma grade com 3 colunas iguais e um espaçamento de `20px` en
 
 #### --text--
 
-O que `repeat(3, minmax(100px, 1fr))` cria quando usado com `grid-template-columns`?
+What does `repeat(3, minmax(100px, 1fr))` create when used with `grid-template-columns`?
 
 #### --distractors--
 
-Três colunas que não podem crescer além de `100px`.
+Three columns that can't grow larger than `100px`.
 
 ---
 
-Três colunas fixas de `100px`.
+Three fixed `100px` columns.
 
 ---
 
-Três linhas com altura máxima de `1fr`.
+Three rows with maximum height of `1fr`.
 
 #### --answer--
 
-Três colunas que crescem proporcionalmente mas não encolhem abaixo de `100px`.
+Three columns that grow proportionally but won't shrink below `100px`.
 
 ### --question--
 
 #### --text--
 
-Qual afirmação sobre grids implícitos é verdadeira?
+Which statement about implicit grids is true?
 
 #### --distractors--
 
-Grades implícitas ignoram a propriedade `gap`.
+Implicit grids ignore the `gap` property.
 
 ---
 
-As tracks implícitas devem ser definidas com `grid-template-areas`.
+Implicit tracks must be defined with `grid-template-areas`.
 
 ---
 
-Faixas implícitas só podem ser criadas usando a propriedade `grid-auto-flow`.
+Implicit tracks can only be created using the `grid-auto-flow` property.
 
 #### --answer--
 
-Faixas implícitas são criadas quando o conteúdo não cabe em faixas explícitas.
+Implicit tracks are created when content doesn't fit explicit tracks.
 
 ### --question--
 
 #### --text--
 
-O que a propriedade `place-items` faz no CSS Grid?
+What does the `place-items` property do in CSS Grid?
 
 #### --distractors--
 
-Define automaticamente o tamanho dos itens da grade com base no espaço disponível.
+It sets the size of grid items automatically based on available space.
 
 ---
 
-Ele controla as definições de colunas e linhas do template da grade.
+It controls the grid template's column and row definitions.
 
 ---
 
-Ele ajusta a ordem dos itens da grade dentro do contêiner.
+It adjusts the order of grid items within the container.
 
 #### --answer--
 
-É uma forma abreviada de alinhar itens da grade tanto no eixo de bloco quanto no eixo inline.
+It is a shorthand for aligning grid items in both the block and inline axes.
 
 ### --question--
 
 #### --text--
 
-O que este CSS realiza?
+What does this CSS accomplish?
 
 ```css
 .container {
@@ -849,69 +849,69 @@ O que este CSS realiza?
 
 #### --distractors--
 
-Cria colunas fixas de `150px` que transbordam o contêiner.
+Creates fixed `150px` columns that overflow the container.
 
 ---
 
-Cria colunas que têm exatamente `1fr` de largura independentemente do conteúdo.
+Creates columns that are exactly `1fr` wide regardless of content.
 
 ---
 
-Preenche cada linha com o máximo possível de colunas de `150px`, reservando faixas vazias quando não há itens suficientes para preenchê-las.
+Fills each row with as many `150px` columns as possible, reserving empty tracks when there are not enough items to fill them.
 
 #### --answer--
 
-Cria colunas flexíveis que têm pelo menos `150px` e colapsam quando o espaço é limitado.
+Creates flexible columns that are at least `150px` and collapse when space is limited.
 
 ### --question--
 
 #### --text--
 
-Como você pode criar layouts de grade assimétricos?
+How can you create asymmetric grid layouts?
 
 #### --distractors--
 
-Usando apenas unidades `fr`.
+By using only `fr` units.
 
 ---
 
-Misturando unidades de comprimento diferentes em `grid-template-columns`.
+By mixing different length units in `grid-template-columns`.
 
 ---
 
-Ao definir `grid-asymmetric: true`.
+By setting `grid-asymmetric: true`.
 
 #### --answer--
 
-Definindo tamanhos diferentes para cada track.
+By defining different sizes for each track.
 
 ### --question--
 
 #### --text--
 
-O que `grid-column-start: 2` faz em um item da grade?
+What does `grid-column-start: 2` do to a grid item?
 
 #### --distractors--
 
-Faz com que ocupe 2 colunas.
+Makes it span 2 columns.
 
 ---
 
-Desloca-o em 2 pixels.
+Offsets it by 2 pixels.
 
 ---
 
-Faz com que comece na segunda linha da linha.
+Makes it start at the second row line.
 
 #### --answer--
 
-Faz começar na linha da segunda coluna.
+Makes it start at the second column line.
 
 ### --question--
 
 #### --text--
 
-Qual propriedade você usaria para controlar o comportamento de overflow em grid tracks?
+Which property would you use to control overflow behavior in grid tracks?
 
 #### --distractors--
 
@@ -933,7 +933,7 @@ Qual propriedade você usaria para controlar o comportamento de overflow em grid
 
 #### --text--
 
-Qual será o resultado para o seguinte código?
+What will be the result for the following code?
 
 ```css
 .container {
@@ -946,25 +946,25 @@ Qual será o resultado para o seguinte código?
 
 #### --distractors--
 
-O container terá três colunas de largura igual e duas linhas com altura de `150px` cada.
+The container will have three columns of equal width, and two rows with `150px` height each.
 
 ---
 
-O container terá três colunas, todas com largura de `100px` e duas linhas com altura de `150px`.
+The container will have three columns, all with `100px` width, and two rows with `150px` height.
 
 ---
 
-O container terá duas linhas, cada uma com altura de `1fr`.
+The container will have two rows, each with a height of `1fr`.
 
 #### --answer--
 
-O container terá três colunas: 100px, `1fr` e `2fr` de largura e duas linhas: uma auto e uma com altura de `150px`.
+The container will have three columns: 100px, `1fr` and `2fr` wide and two rows: one auto and one with `150px` height.
 
 ### --question--
 
 #### --text--
 
-Como você faria um item da grade ocupar todas as linhas disponíveis?
+How would you make a grid item span all available rows?
 
 #### --distractors--
 
@@ -986,7 +986,7 @@ Como você faria um item da grade ocupar todas as linhas disponíveis?
 
 #### --text--
 
-Qual propriedade controla o alinhamento dos itens da grade ao longo do eixo do bloco?
+Which property controls the alignment of grid items along the block axis?
 
 #### --distractors--
 
@@ -1008,7 +1008,7 @@ Qual propriedade controla o alinhamento dos itens da grade ao longo do eixo do b
 
 #### --text--
 
-Como você pode garantir que um item da grade permaneça na primeira coluna independentemente das alterações na grade?
+How can you ensure a grid item stays in the first column regardless of grid changes?
 
 #### --distractors--
 

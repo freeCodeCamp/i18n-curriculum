@@ -1,31 +1,31 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: Schritt 50
+title: Step 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-Überprüfen Sie innerhalb der Schleife, ob `programValues[i].room === null` ist. Falls `true`, erhöhen Sie `programsWithoutRooms` um 1.
+Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
 
 # --hints--
 
-Ihre `if`-Anweisung sollte prüfen, ob `programValues[i].room === null` ist.
+Your `if` statement should check `programValues[i].room == null`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)/,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)/,
 );
 ```
 
-Innerhalb des `if`-Blocks sollten Sie `programsWithoutRooms` erhöhen.
+Inside the `if` block, you should increment `programsWithoutRooms`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
 );
 ```
 

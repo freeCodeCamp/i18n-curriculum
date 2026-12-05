@@ -1,13 +1,13 @@
 ---
 id: 66ed8fedf45ce3ece4053eb3
-title: CSS Grid クイズ
+title: CSS Grid Quiz
 challengeType: 8
 dashedName: quiz-css-grid
 ---
 
 # --description--
 
-クイズに合格するには、以下の20問のうち少なくとも18問に正しく答える必要があります。
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 # --quizzes--
 
@@ -17,29 +17,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-CSS Gridとは何ですか？
+What is CSS Grid?
 
 #### --distractors--
 
-ウェブサイト上でテーブルを表示するための方法。
+A method used for displaying tables on a website.
 
 ---
 
-画像をタイル状に並べるための方法。
+A method used for tiling images.
 
 ---
 
-HTML要素の周りにアウトラインを表示する方法。
+A way to display outlines around HTML elements.
 
 #### --answer--
 
-HTMLドキュメントのための二次元レイアウト。
+A two-dimensional layout for HTML documents.
 
 ### --question--
 
 #### --text--
 
-グリッドコンテナを作成する正しい方法はどれですか？
+Which of the following is the correct way to create a grid container?
 
 #### --distractors--
 
@@ -61,73 +61,73 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-template-columns` プロパティは何をしますか？
+What does the `grid-template-columns` property do?
 
 #### --distractors--
 
-グリッドコンテナに対して2列3行を定義する。
+Defines two columns and three rows for a grid container.
 
 ---
 
-グリッドレイアウトのすべての列を固定長に設定する。
+Sets all columns for the grid layout to a fixed length.
 
 ---
 
-2列のグリッドレイアウトコンテナを作成する。
+Creates a two column grid layout container.
 
 #### --answer--
 
-グリッドレイアウトの列数を定義する。
+Defines the number of columns in a grid layout.
 
 ### --question--
 
 #### --text--
 
-`grid-template-rows` プロパティは何をしますか？
+What does the `grid-template-rows` property do?
 
 #### --distractors--
 
-グリッドアイテムのサイズと位置を指定する。
+Specifies a grid item's size and location in a grid layout.
 
 ---
 
-新しいグリッド行を作成するテンプレートを作る。
+Creates a template for creating new grid rows.
 
 ---
 
-グリッドコンテナ内のデフォルトの行サイズを指定する。
+Specifies a default row size in the grid container.
 
 #### --answer--
 
-グリッドレイアウトの各行の数と高さを指定する。
+Specifies the number and height for each row in a grid layout.
 
 ### --question--
 
 #### --text--
 
-`minmax()` 関数は何をしますか？
+What does the `minmax()` function do?
 
 #### --distractors--
 
-利用可能なスペースに応じて最初と2番目の値を切り替える。
+Toggles between the first and second value, depending on available space.
 
 ---
 
-2つの入力の平均を返す。
+Returns the average of the two inputs.
 
 ---
 
-ブラウザの全画面モードで要素の最小サイズを設定する。
+Sets the minimal size of the element for browser working in full-screen mode.
 
 #### --answer--
 
-トラックの最小サイズと最大サイズを設定する。
+Sets the minimum and maximum sizes for a track.
 
 ### --question--
 
 #### --text--
 
-`column-gap` と `row-gap` プロパティの省略形は何ですか？
+What is the shorthand for the `column-gap` and `row-gap` properties?
 
 #### --distractors--
 
@@ -149,29 +149,29 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-暗黙のグリッドと明示的なグリッドの違いは何ですか？
+What is the difference between an implicit and explicit grid?
 
 #### --distractors--
 
-暗黙のグリッドは `grid-template-columns` プロパティを使い、明示的なグリッドは `grid-template-rows` プロパティを使う。
+Implicit grids use the `grid-template-columns` property, while explicit grids use the `grid-template-rows` property.
 
 ---
 
-明示的なグリッドは `grid-template-columns` プロパティを使い、暗黙のグリッドは `grid-template-rows` プロパティを使う。
+Explicit grids use the `grid-template-columns` property, while implicit grids use the `grid-template-rows` property.
 
 ---
 
-暗黙のグリッドは `grid-template-columns` または `grid-template-rows` プロパティで列を作成し、明示的なグリッドでは行と列が自動的に作成される。
+Implicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in explicit grids.
 
 #### --answer--
 
-明示的なグリッドは `grid-template-columns` または `grid-template-rows` プロパティで列を作成し、暗黙のグリッドでは行と列が自動的に作成される。
+Explicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in implicit grids.
 
 ### --question--
 
 #### --text--
 
-グリッドコンテナ内のスペースの分数を表す単位はどれですか？
+Which of the following units represents a fraction of the space within the grid container?
 
 #### --distractors--
 
@@ -193,51 +193,51 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-グリッドラインとは何ですか？
+What are grid lines?
 
 #### --distractors--
 
-行と列の省略形。
+Shorthand for rows and columns.
 
 ---
 
-グリッド要素のアウトライン。
+Outlines of a grid element.
 
 ---
 
-グリッドの列と行が作成される線。
+Lines along which grid columns and rows are created.
 
 #### --answer--
 
-各グリッドアイテムが始まりと終わりを持つ線。
+Lines on which each of the grid items begin and end.
 
 ### --question--
 
 #### --text--
 
-`grid-column` プロパティは何をしますか？
+What does the `grid-column` property do?
 
 #### --distractors--
 
-適用された要素の子として新しいグリッド要素を追加する。
+Adds a new grid element as a child of the element it's applied to.
 
 ---
 
-グリッドアイテム内のテキストを垂直方向に整列させる。
+Aligns text in the grid item vertically.
 
 ---
 
-グリッドコンテナに2列を設定する。
+Sets two columns for a grid container.
 
 #### --answer--
 
-グリッドアイテムがどのグリッドラインで始まり、終わるかを指定する。
+Tells the grid item on which grid line it should start and end at.
 
 ### --question--
 
 #### --text--
 
-幅が等しい4列を作成するにはどうしますか？
+How do you create four columns of equal width?
 
 #### --distractors--
 
@@ -259,51 +259,51 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-template-areas` プロパティは何をしますか？
+What does the `grid-template-areas` property do?
 
 #### --distractors--
 
-グリッドコンテナ内のアイテムがどのラインで始まるかを指定する。
+It is used to specify where the item begins on a line in the grid container.
 
 ---
 
-コンテナ内のトラック間のギャップを作成する。
+It is used to create gaps between tracks in the container.
 
 ---
 
-トラックリスト内のセクションを繰り返すために使う。
+It is used to repeat sections in the track listing. 
 
 #### --answer--
 
-グリッド上で位置指定するアイテムに名前を付けるために使う。
+It is used to provide a name for the items you are going to position on the grid.
 
 ### --question--
 
 #### --text--
 
-`grid-auto-flow` プロパティは何をしますか？
+What does the `grid-auto-flow` property do?
 
 #### --distractors--
 
-グリッドアイテムの表示順序を制御する。
+Controls the order in which grid items are displayed.
 
 ---
 
-グリッド要素間の間隔を調整する。
+Adjusts the spacing between the grid elements.
 
 ---
 
-要素を自動的にグリッドに合わせる。
+Automatically adjusts the element to fit in the grid.
 
 #### --answer--
 
-自動配置された要素がグリッドに挿入される方法を制御する。
+Controls how auto-placed elements get inserted to the grid.
 
 ### --question--
 
 #### --text--
 
-`grid-template-areas` プロパティを使う正しい方法はどれですか？
+Which of the following is the correct way to use the `grid-template-areas` property?
 
 #### --distractors--
 
@@ -368,7 +368,7 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-auto-flow` プロパティを使う正しい方法はどれですか？
+Which of the following is the correct way to work with the `grid-auto-flow` property?
 
 #### --distractors--
 
@@ -418,7 +418,7 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-次のうち有効なグリッドプロパティでないものはどれですか？
+Which of the following is NOT a valid grid property?
 
 #### --distractors--
 
@@ -440,7 +440,7 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-グリッド要素内のアイテムを中央に配置するために使えるプロパティはどれですか？
+Which of these properties can be used to center items inside a grid element?
 
 #### --distractors--
 
@@ -462,7 +462,7 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-auto-columns` プロパティで使える正しい値はどれですか？
+Which of the following is a correct value to use with the `grid-auto-columns` property?
 
 #### --distractors--
 
@@ -484,29 +484,29 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-グリッドトラックとは何ですか？
+What are grid tracks?
 
 #### --distractors--
 
-行と列の省略形。
+Shorthand for rows and columns.
 
 ---
 
-グリッドアイテムの動きをアニメーションできる線。
+Lines along which you can animate movement of the grid items.
 
 ---
 
-各グリッドアイテムが始まりと終わりを持つ線。
+Lines on which each of the grid items begins and ends.
 
 #### --answer--
 
-隣接する2つのグリッドライン間のスペース。
+Spaces between two adjacent grid lines.
 
 ### --question--
 
 #### --text--
 
-`minmax()` 関数を使う正しい方法はどれですか？
+Which of the following is the correct way to use the `minmax()` function?
 
 #### --distractors--
 
@@ -554,51 +554,51 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-template-areas` で定義されたレイアウト内でグリッドアイテムを配置するにはどうしますか？
+How do you position a grid item within a layout defined by `grid-template-areas`?
 
 #### --distractors--
 
-`grid-template-rows` と `grid-template-columns` を使ってアイテムのサイズと位置を直接定義する。
+By directly defining the item's size and location within the grid using `grid-template-rows` and `grid-template-columns`.
 
 ---
 
-`grid-area` プロパティを使い、行と列の開始と終了位置を指定する。
+By using the `grid-area` property and specifying both row and column start and end positions.
 
 ---
 
-`grid-area` と明示的なピクセル座標の両方を設定する。
+By setting both `grid-area` and explicit pixel coordinates.
 
 #### --answer--
 
-アイテムの `grid-area` プロパティに名前付きエリアを割り当てる。
+By assigning the named area to the item's `grid-area` property.
 
 ### --question--
 
 #### --text--
 
-`grid-auto-rows` プロパティは何を制御しますか？
+What does the `grid-auto-rows` property control?
 
 #### --distractors--
 
-明示的に定義された行の高さ。
+The height of explicitly defined rows.
 
 ---
 
-グリッド列の最大幅。
+The maximum width of grid columns.
 
 ---
 
-行間の間隔。
+The spacing between rows.
 
 #### --answer--
 
-暗黙的に作成された行のサイズ。
+The size of implicitly created rows.
 
 ### --question--
 
 #### --text--
 
-グリッドアイテムを複数行にまたがらせるにはどのプロパティを使いますか？
+Which property would you use to make a grid item span multiple rows?
 
 #### --distractors--
 
@@ -620,29 +620,29 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-明示的なグリッドを定義するものは何ですか？
+What defines an explicit grid?
 
 #### --distractors--
 
-コンテンツに合わせて自動的に作成されたトラック。
+Tracks created automatically to fit content.
 
 ---
 
-`fr` 単位で定義されたトラック。
+Tracks defined by the `fr` unit.
 
 ---
 
-`grid-auto-flow` で追加されたトラック。
+Tracks added with `grid-auto-flow`.
 
 #### --answer--
 
-`grid-template-columns` または `grid-template-rows` で明示的に設定されたトラック。
+Tracks explicitly set by `grid-template-columns` or `grid-template-rows`.
 
 ### --question--
 
 #### --text--
 
-`grid-auto-flow` のどの値が新しいアイテムを最初に列に埋めるようにしますか？
+Which value for `grid-auto-flow` would make new items fill columns first?
 
 #### --distractors--
 
@@ -664,29 +664,29 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-template-areas` の目的は何ですか？
+What is the purpose of `grid-template-areas`?
 
 #### --distractors--
 
-暗黙のトラックを自動生成するため。
+To auto-generate implicit tracks.
 
 ---
 
-`fr` 単位を置き換えるため。
+To replace the `fr` unit.
 
 ---
 
-`z-index` の値を設定するため。
+To set `z-index` values.
 
 #### --answer--
 
-名前付きグリッドエリアにアイテムを視覚的にマッピングするため。
+To visually map items to named grid areas.
 
 ### --question--
 
 #### --text--
 
-グリッドアイテムを列ライン2で開始し、列ライン4で終了させるにはどうしますか？
+How can you make a grid item start at column line 2 and end at column line 4?
 
 #### --distractors--
 
@@ -708,29 +708,29 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-template-columns: 1fr 2fr 1fr` の効果は何ですか？
+What is the effect of `grid-template-columns: 1fr 2fr 1fr`?
 
 #### --distractors--
 
-幅が等しい3列を作成する。
+Creates three equal-width columns.
 
 ---
 
-中央の列を他の列の3倍の幅にする。
+Makes the middle column three times as wide as the others.
 
 ---
 
-すべての列を正確に `1fr` の幅にする。
+Forces all columns to be exactly `1fr` wide.
 
 #### --answer--
 
-中央の列が両側の2倍の幅の3列を作成する。
+Creates three columns where the middle is twice as wide as the sides.
 
 ### --question--
 
 #### --text--
 
-3つの等しい列と `20px` のギャップを持つグリッドを作成するにはどうしますか？
+How would you create a grid with 3 equal columns and a `20px` gap between them?
 
 #### --distractors--
 
@@ -773,73 +773,73 @@ HTMLドキュメントのための二次元レイアウト。
 
 #### --text--
 
-`grid-template-columns`で使用したとき、`repeat(3, minmax(100px, 1fr))`は何を作成しますか？
+What does `repeat(3, minmax(100px, 1fr))` create when used with `grid-template-columns`?
 
 #### --distractors--
 
-`100px`より大きくならない3つのカラム。
+Three columns that can't grow larger than `100px`.
 
 ---
 
-固定幅 `100px` の3列。
+Three fixed `100px` columns.
 
 ---
 
-最大高さ `1fr` の3行。
+Three rows with maximum height of `1fr`.
 
 #### --answer--
 
-比例的に成長しつつ `100px` 以下に縮小しない3列。
+Three columns that grow proportionally but won't shrink below `100px`.
 
 ### --question--
 
 #### --text--
 
-暗黙のグリッドについて正しい説明はどれですか？
+Which statement about implicit grids is true?
 
 #### --distractors--
 
-暗黙のグリッドは `gap` プロパティを無視する。
+Implicit grids ignore the `gap` property.
 
 ---
 
-暗黙のトラックは `grid-template-areas` で定義する必要がある。
+Implicit tracks must be defined with `grid-template-areas`.
 
 ---
 
-暗黙のトラックは `grid-auto-flow` プロパティでしか作成できない。
+Implicit tracks can only be created using the `grid-auto-flow` property.
 
 #### --answer--
 
-コンテンツが明示的なトラックに収まらない場合に暗黙のトラックが作成される。
+Implicit tracks are created when content doesn't fit explicit tracks.
 
 ### --question--
 
 #### --text--
 
-CSS Gridで `place-items` プロパティは何をしますか？
+What does the `place-items` property do in CSS Grid?
 
 #### --distractors--
 
-利用可能なスペースに基づいてグリッドアイテムのサイズを自動設定する。
+It sets the size of grid items automatically based on available space.
 
 ---
 
-グリッドテンプレートの列と行の定義を制御する。
+It controls the grid template's column and row definitions.
 
 ---
 
-コンテナ内のグリッドアイテムの順序を調整する。
+It adjusts the order of grid items within the container.
 
 #### --answer--
 
-ブロック軸とインライン軸の両方でグリッドアイテムの整列を省略形で指定する。
+It is a shorthand for aligning grid items in both the block and inline axes.
 
 ### --question--
 
 #### --text--
 
-このCSSは何を実現しますか？
+What does this CSS accomplish?
 
 ```css
 .container {
@@ -849,69 +849,69 @@ CSS Gridで `place-items` プロパティは何をしますか？
 
 #### --distractors--
 
-コンテナをオーバーフローさせる固定幅 `150px` の列を作成する。
+Creates fixed `150px` columns that overflow the container.
 
 ---
 
-内容に関係なく正確に `1fr` 幅の列を作成する。
+Creates columns that are exactly `1fr` wide regardless of content.
 
 ---
 
-各行に可能な限り多くの `150px` 幅の列を配置し、アイテムが足りない場合は空のトラックを確保します。
+Fills each row with as many `150px` columns as possible, reserving empty tracks when there are not enough items to fill them.
 
 #### --answer--
 
-少なくとも `150px` の柔軟な列を作成し、スペースが限られると縮小する。
+Creates flexible columns that are at least `150px` and collapse when space is limited.
 
 ### --question--
 
 #### --text--
 
-非対称のグリッドレイアウトを作成するにはどうしますか？
+How can you create asymmetric grid layouts?
 
 #### --distractors--
 
-`fr` 単位だけを使う。
+By using only `fr` units.
 
 ---
 
-`grid-template-columns` で異なる長さの単位を混ぜる。
+By mixing different length units in `grid-template-columns`.
 
 ---
 
-`grid-asymmetric: true` を設定する。
+By setting `grid-asymmetric: true`.
 
 #### --answer--
 
-各トラックに異なるサイズを定義する。
+By defining different sizes for each track.
 
 ### --question--
 
 #### --text--
 
-`grid-column-start: 2` はグリッドアイテムに何をしますか？
+What does `grid-column-start: 2` do to a grid item?
 
 #### --distractors--
 
-2列にまたがらせる。
+Makes it span 2 columns.
 
 ---
 
-2ピクセルオフセットする。
+Offsets it by 2 pixels.
 
 ---
 
-2番目の行線から開始させます。
+Makes it start at the second row line.
 
 #### --answer--
 
-2番目の列ラインから開始させる。
+Makes it start at the second column line.
 
 ### --question--
 
 #### --text--
 
-グリッドトラックのオーバーフロー動作を制御するにはどのプロパティを使いますか？
+Which property would you use to control overflow behavior in grid tracks?
 
 #### --distractors--
 
@@ -933,7 +933,7 @@ CSS Gridで `place-items` プロパティは何をしますか？
 
 #### --text--
 
-次のコードの結果は何になりますか？
+What will be the result for the following code?
 
 ```css
 .container {
@@ -946,25 +946,25 @@ CSS Gridで `place-items` プロパティは何をしますか？
 
 #### --distractors--
 
-コンテナは幅が等しい3列と高さ `150px` の2行を持つ。
+The container will have three columns of equal width, and two rows with `150px` height each.
 
 ---
 
-コンテナは幅 `100px` の3列と高さ `150px` の2行を持つ。
+The container will have three columns, all with `100px` width, and two rows with `150px` height.
 
 ---
 
-コンテナは高さ `1fr` の2行を持つ。
+The container will have two rows, each with a height of `1fr`.
 
 #### --answer--
 
-コンテナは幅100px、`1fr`、`2fr` の3列と高さが1つは自動、もう1つは `150px` の2行を持つ。
+The container will have three columns: 100px, `1fr` and `2fr` wide and two rows: one auto and one with `150px` height.
 
 ### --question--
 
 #### --text--
 
-グリッドアイテムを利用可能なすべての行にまたがらせるにはどうしますか？
+How would you make a grid item span all available rows?
 
 #### --distractors--
 
@@ -986,7 +986,7 @@ CSS Gridで `place-items` プロパティは何をしますか？
 
 #### --text--
 
-グリッドアイテムのブロック軸方向の整列を制御するプロパティはどれですか？
+Which property controls the alignment of grid items along the block axis?
 
 #### --distractors--
 
@@ -1008,7 +1008,7 @@ CSS Gridで `place-items` プロパティは何をしますか？
 
 #### --text--
 
-グリッドの変更に関係なくグリッドアイテムを最初の列に固定するにはどうしますか？
+How can you ensure a grid item stays in the first column regardless of grid changes?
 
 #### --distractors--
 

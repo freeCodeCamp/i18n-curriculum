@@ -1,31 +1,31 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: 步驟 50
+title: Step 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-在迴圈內，檢查 `programValues[i].room === null`。如果為 `true`，將 `programsWithoutRooms` 增加 1。
+Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
 
 # --hints--
 
-你的 `if` 述語應該檢查 `programValues[i].room === null`。
+Your `if` statement should check `programValues[i].room == null`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)/,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)/,
 );
 ```
 
-在 `if` 區段內，你應該將 `programsWithoutRooms` 增加。
+Inside the `if` block, you should increment `programsWithoutRooms`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
 );
 ```
 
