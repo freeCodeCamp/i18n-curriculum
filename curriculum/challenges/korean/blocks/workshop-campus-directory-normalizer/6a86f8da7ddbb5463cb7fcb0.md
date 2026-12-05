@@ -1,31 +1,31 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: 50단계
+title: Step 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-반복문 안에서 `programValues[i].room === null`인지 확인하세요. 만약 `true`라면, `programsWithoutRooms`를 1만큼 증가시키세요.
+Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
 
 # --hints--
 
-`if` 문은 `programValues[i].room === null`을 확인해야 합니다.
+Your `if` statement should check `programValues[i].room == null`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)/,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)/,
 );
 ```
 
-`if` 블록 안에서 `programsWithoutRooms`를 증가시키세요.
+Inside the `if` block, you should increment `programsWithoutRooms`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
 );
 ```
 

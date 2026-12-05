@@ -1,28 +1,28 @@
 ---
 id: 68f1196f0fedc6f6ecc9aba6
-title: Passo 4
+title: Step 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-Em Python, uma dica de tipo de retorno indica o tipo de retorno esperado de uma função ou método. Você faz isso adicionando `-> return_type` após a lista de parâmetros na definição do método.
+In Python, a return type hint indicates the expected return type of a function or method. You do this by adding `-> return_type` after the parameter list in the method definition.
 
-Aqui está um exemplo de um método com dicas de tipo para parâmetro e tipo de retorno cujo tipo de retorno é `bool`:
+Here is an example of a method with both parameter and return type hints whose return type is `bool`:
 
 ```py
 def example_method(self, value: int) -> bool:
     pass
 ```
 
-Outros tipos de retorno que você pode usar incluem `str`, `None`, `float` e mais.
+Other return type hints you might use include `str`, `None`, `float` and more.
 
-No método `__init__` existente, adicione uma dica de tipo de retorno `None` já que o método `__init__` é um inicializador cujo valor de retorno deve ser `None`.
+In the existing `__init__` method, add a return type hint of `None` since the `__init__` method is an initializer whose return value must be `None`.
 
 # --hints--
 
-Seu método `__init__` deve ter uma dica de tipo de retorno `None`.
+Your `__init__` method should have a return type hint of `None`.
 
 ```js
 ({
@@ -43,5 +43,5 @@ class Product:
         self.price = price
 
     def __str__(self):
-        return f'{self.name} - ${self.price}'
+        return f'{self.name} - ${self.price:.2f}'
 ```

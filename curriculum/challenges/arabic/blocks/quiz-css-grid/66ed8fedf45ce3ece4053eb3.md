@@ -1,13 +1,13 @@
 ---
 id: 66ed8fedf45ce3ece4053eb3
-title: اختبار شبكة CSS
+title: CSS Grid Quiz
 challengeType: 8
 dashedName: quiz-css-grid
 ---
 
 # --description--
 
-لتجاوز الاختبار، يجب أن تجيب بشكل صحيح على 18 سؤالًا على الأقل من أصل 20 سؤالًا أدناه.
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 # --quizzes--
 
@@ -17,29 +17,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما هي شبكة CSS؟
+What is CSS Grid?
 
 #### --distractors--
 
-طريقة تُستخدم لعرض الجداول على موقع ويب.
+A method used for displaying tables on a website.
 
 ---
 
-طريقة تُستخدم لترتيب الصور بشكل متجاور.
+A method used for tiling images.
 
 ---
 
-طريقة لعرض حدود حول عناصر HTML.
+A way to display outlines around HTML elements.
 
 #### --answer--
 
-تخطيط ثنائي الأبعاد لوثائق HTML.
+A two-dimensional layout for HTML documents.
 
 ### --question--
 
 #### --text--
 
-أي مما يلي هو الطريقة الصحيحة لإنشاء حاوية شبكة؟
+Which of the following is the correct way to create a grid container?
 
 #### --distractors--
 
@@ -61,73 +61,73 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ماذا تفعل الخاصية `grid-template-columns`؟
+What does the `grid-template-columns` property do?
 
 #### --distractors--
 
-تعريف عمودين وثلاثة صفوف لحاوية الشبكة.
+Defines two columns and three rows for a grid container.
 
 ---
 
-تعيين جميع أعمدة تخطيط الشبكة إلى طول ثابت.
+Sets all columns for the grid layout to a fixed length.
 
 ---
 
-إنشاء حاوية تخطيط شبكة ذات عمودين.
+Creates a two column grid layout container.
 
 #### --answer--
 
-تعريف عدد الأعمدة في تخطيط الشبكة.
+Defines the number of columns in a grid layout.
 
 ### --question--
 
 #### --text--
 
-ماذا تفعل الخاصية `grid-template-rows`؟
+What does the `grid-template-rows` property do?
 
 #### --distractors--
 
-تحديد حجم وموقع عنصر شبكي في تخطيط الشبكة.
+Specifies a grid item's size and location in a grid layout.
 
 ---
 
-إنشاء قالب لإنشاء صفوف شبكة جديدة.
+Creates a template for creating new grid rows.
 
 ---
 
-تحديد حجم صف افتراضي في حاوية الشبكة.
+Specifies a default row size in the grid container.
 
 #### --answer--
 
-تحديد عدد وارتفاع كل صف في تخطيط الشبكة.
+Specifies the number and height for each row in a grid layout.
 
 ### --question--
 
 #### --text--
 
-ماذا تفعل الدالة `minmax()`؟
+What does the `minmax()` function do?
 
 #### --distractors--
 
-تبديل بين القيمة الأولى والثانية حسب المساحة المتاحة.
+Toggles between the first and second value, depending on available space.
 
 ---
 
-تعيد متوسط القيمتين المدخلتين.
+Returns the average of the two inputs.
 
 ---
 
-تعيين الحد الأدنى لحجم العنصر عند عمل المتصفح في وضع ملء الشاشة.
+Sets the minimal size of the element for browser working in full-screen mode.
 
 #### --answer--
 
-تعيين الحد الأدنى والحد الأقصى لأبعاد المسار.
+Sets the minimum and maximum sizes for a track.
 
 ### --question--
 
 #### --text--
 
-ما هو الاختصار الخاص بخاصيتي `column-gap` و `row-gap`؟
+What is the shorthand for the `column-gap` and `row-gap` properties?
 
 #### --distractors--
 
@@ -149,29 +149,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما الفرق بين الشبكة الضمنية والصريحة؟
+What is the difference between an implicit and explicit grid?
 
 #### --distractors--
 
-تستخدم الشبكات الضمنية الخاصية `grid-template-columns` بينما تستخدم الشبكات الصريحة الخاصية `grid-template-rows`.
+Implicit grids use the `grid-template-columns` property, while explicit grids use the `grid-template-rows` property.
 
 ---
 
-تستخدم الشبكات الصريحة الخاصية `grid-template-columns` بينما تستخدم الشبكات الضمنية الخاصية `grid-template-rows`.
+Explicit grids use the `grid-template-columns` property, while implicit grids use the `grid-template-rows` property.
 
 ---
 
-تستخدم الشبكات الضمنية الخاصيتين `grid-template-columns` أو `grid-template-rows` لإنشاء الأعمدة بينما تُنشأ الصفوف والأعمدة تلقائيًا في الشبكات الصريحة.
+Implicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in explicit grids.
 
 #### --answer--
 
-تستخدم الشبكات الصريحة الخاصيتين `grid-template-columns` أو `grid-template-rows` لإنشاء الأعمدة بينما تُنشأ الصفوف والأعمدة تلقائيًا في الشبكات الضمنية.
+Explicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in implicit grids.
 
 ### --question--
 
 #### --text--
 
-أي من الوحدات التالية تمثل كسرًا من المساحة داخل حاوية الشبكة؟
+Which of the following units represents a fraction of the space within the grid container?
 
 #### --distractors--
 
@@ -193,51 +193,51 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما هي خطوط الشبكة؟
+What are grid lines?
 
 #### --distractors--
 
-اختصار للصفوف والأعمدة.
+Shorthand for rows and columns.
 
 ---
 
-حدود عنصر الشبكة.
+Outlines of a grid element.
 
 ---
 
-خطوط تُنشأ عليها أعمدة وصفوف الشبكة.
+Lines along which grid columns and rows are created.
 
 #### --answer--
 
-خطوط تبدأ وتنتهي عندها كل عناصر الشبكة.
+Lines on which each of the grid items begin and end.
 
 ### --question--
 
 #### --text--
 
-ماذا تفعل الخاصية `grid-column`؟
+What does the `grid-column` property do?
 
 #### --distractors--
 
-تضيف عنصر شبكة جديد كطفل للعنصر الذي تُطبق عليه.
+Adds a new grid element as a child of the element it's applied to.
 
 ---
 
-تُحاذي النص عموديًا داخل عنصر الشبكة.
+Aligns text in the grid item vertically.
 
 ---
 
-تعيين عمودين لحاوية الشبكة.
+Sets two columns for a grid container.
 
 #### --answer--
 
-تحدد لعنصر الشبكة خط الشبكة الذي يبدأ وينتهي عنده.
+Tells the grid item on which grid line it should start and end at.
 
 ### --question--
 
 #### --text--
 
-كيف تنشئ أربعة أعمدة متساوية العرض؟
+How do you create four columns of equal width?
 
 #### --distractors--
 
@@ -259,51 +259,51 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ماذا تفعل الخاصية `grid-template-areas`؟
+What does the `grid-template-areas` property do?
 
 #### --distractors--
 
-تُستخدم لتحديد مكان بداية العنصر على خط في حاوية الشبكة.
+It is used to specify where the item begins on a line in the grid container.
 
 ---
 
-تُستخدم لإنشاء فجوات بين المسارات في الحاوية.
+It is used to create gaps between tracks in the container.
 
 ---
 
-تُستخدم لتكرار أقسام في قائمة المسارات.
+It is used to repeat sections in the track listing. 
 
 #### --answer--
 
-تُستخدم لتوفير اسم للعناصر التي ستوضع على الشبكة.
+It is used to provide a name for the items you are going to position on the grid.
 
 ### --question--
 
 #### --text--
 
-ماذا تفعل الخاصية `grid-auto-flow`؟
+What does the `grid-auto-flow` property do?
 
 #### --distractors--
 
-تتحكم في ترتيب عرض عناصر الشبكة.
+Controls the order in which grid items are displayed.
 
 ---
 
-تضبط المسافات بين عناصر الشبكة.
+Adjusts the spacing between the grid elements.
 
 ---
 
-تُعدل العنصر تلقائيًا ليتناسب مع الشبكة.
+Automatically adjusts the element to fit in the grid.
 
 #### --answer--
 
-تتحكم في كيفية إدخال العناصر التي تُوضع تلقائيًا في الشبكة.
+Controls how auto-placed elements get inserted to the grid.
 
 ### --question--
 
 #### --text--
 
-أي مما يلي هو الطريقة الصحيحة لاستخدام الخاصية `grid-template-areas`؟
+Which of the following is the correct way to use the `grid-template-areas` property?
 
 #### --distractors--
 
@@ -368,7 +368,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-أي مما يلي هو الطريقة الصحيحة للعمل مع الخاصية `grid-auto-flow`؟
+Which of the following is the correct way to work with the `grid-auto-flow` property?
 
 #### --distractors--
 
@@ -418,7 +418,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-أي مما يلي ليس خاصية شبكة صحيحة؟
+Which of the following is NOT a valid grid property?
 
 #### --distractors--
 
@@ -440,7 +440,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-أي من هذه الخصائص يمكن استخدامها لمركزة العناصر داخل عنصر شبكي؟
+Which of these properties can be used to center items inside a grid element?
 
 #### --distractors--
 
@@ -462,7 +462,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-أي من القيم التالية صحيحة للاستخدام مع الخاصية `grid-auto-columns`؟
+Which of the following is a correct value to use with the `grid-auto-columns` property?
 
 #### --distractors--
 
@@ -484,29 +484,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما هي مسارات الشبكة؟
+What are grid tracks?
 
 #### --distractors--
 
-اختصار للصفوف والأعمدة.
+Shorthand for rows and columns.
 
 ---
 
-خطوط يمكن تحريك حركة عناصر الشبكة عليها.
+Lines along which you can animate movement of the grid items.
 
 ---
 
-خطوط تبدأ وتنتهي عندها كل عناصر الشبكة.
+Lines on which each of the grid items begins and ends.
 
 #### --answer--
 
-المساحات بين خطي شبكة متجاورين.
+Spaces between two adjacent grid lines.
 
 ### --question--
 
 #### --text--
 
-أي مما يلي هو الطريقة الصحيحة لاستخدام الدالة `minmax()`؟
+Which of the following is the correct way to use the `minmax()` function?
 
 #### --distractors--
 
@@ -554,51 +554,51 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-كيف تحدد موقع عنصر شبكي داخل تخطيط معرف بـ `grid-template-areas`؟
+How do you position a grid item within a layout defined by `grid-template-areas`?
 
 #### --distractors--
 
-بتحديد حجم وموقع العنصر مباشرة داخل الشبكة باستخدام `grid-template-rows` و `grid-template-columns`.
+By directly defining the item's size and location within the grid using `grid-template-rows` and `grid-template-columns`.
 
 ---
 
-باستخدام الخاصية `grid-area` وتحديد بداية ونهاية الصف والعمود.
+By using the `grid-area` property and specifying both row and column start and end positions.
 
 ---
 
-بتعيين كل من `grid-area` والإحداثيات الصريحة بالبكسل.
+By setting both `grid-area` and explicit pixel coordinates.
 
 #### --answer--
 
-بتعيين المنطقة المسماة إلى الخاصية `grid-area` للعنصر.
+By assigning the named area to the item's `grid-area` property.
 
 ### --question--
 
 #### --text--
 
-ماذا تتحكم الخاصية `grid-auto-rows`؟
+What does the `grid-auto-rows` property control?
 
 #### --distractors--
 
-ارتفاع الصفوف المعرفة صراحةً.
+The height of explicitly defined rows.
 
 ---
 
-العرض الأقصى لأعمدة الشبكة.
+The maximum width of grid columns.
 
 ---
 
-المسافة بين الصفوف.
+The spacing between rows.
 
 #### --answer--
 
-حجم الصفوف التي تُنشأ ضمنيًا.
+The size of implicitly created rows.
 
 ### --question--
 
 #### --text--
 
-أي خاصية تستخدم لجعل عنصر الشبكة يمتد عبر عدة صفوف؟
+Which property would you use to make a grid item span multiple rows?
 
 #### --distractors--
 
@@ -620,29 +620,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما الذي يحدد الشبكة الصريحة؟
+What defines an explicit grid?
 
 #### --distractors--
 
-المسارات التي تُنشأ تلقائيًا لتناسب المحتوى.
+Tracks created automatically to fit content.
 
 ---
 
-المسارات المعرفة بوحدة `fr`.
+Tracks defined by the `fr` unit.
 
 ---
 
-المسارات المضافة باستخدام `grid-auto-flow`.
+Tracks added with `grid-auto-flow`.
 
 #### --answer--
 
-المسارات المعرفة صراحةً بواسطة `grid-template-columns` أو `grid-template-rows`.
+Tracks explicitly set by `grid-template-columns` or `grid-template-rows`.
 
 ### --question--
 
 #### --text--
 
-أي قيمة لـ `grid-auto-flow` تجعل العناصر الجديدة تملأ الأعمدة أولًا؟
+Which value for `grid-auto-flow` would make new items fill columns first?
 
 #### --distractors--
 
@@ -664,29 +664,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما هو الغرض من `grid-template-areas`؟
+What is the purpose of `grid-template-areas`?
 
 #### --distractors--
 
-لإنشاء مسارات ضمنية تلقائيًا.
+To auto-generate implicit tracks.
 
 ---
 
-لاستبدال وحدة `fr`.
+To replace the `fr` unit.
 
 ---
 
-لتعيين قيم `z-index`.
+To set `z-index` values.
 
 #### --answer--
 
-لرسم خريطة بصرية للعناصر إلى مناطق شبكة مسماة.
+To visually map items to named grid areas.
 
 ### --question--
 
 #### --text--
 
-كيف تجعل عنصر الشبكة يبدأ عند خط العمود 2 وينتهي عند خط العمود 4؟
+How can you make a grid item start at column line 2 and end at column line 4?
 
 #### --distractors--
 
@@ -708,29 +708,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما تأثير `grid-template-columns: 1fr 2fr 1fr`؟
+What is the effect of `grid-template-columns: 1fr 2fr 1fr`?
 
 #### --distractors--
 
-ينشئ ثلاثة أعمدة متساوية العرض.
+Creates three equal-width columns.
 
 ---
 
-يجعل العمود الأوسط أعرض بثلاث مرات من الأعمدة الأخرى.
+Makes the middle column three times as wide as the others.
 
 ---
 
-يجبر كل الأعمدة على أن تكون بعرض `1fr` بالضبط.
+Forces all columns to be exactly `1fr` wide.
 
 #### --answer--
 
-ينشئ ثلاثة أعمدة حيث يكون العمود الأوسط ضعف عرض الجانبين.
+Creates three columns where the middle is twice as wide as the sides.
 
 ### --question--
 
 #### --text--
 
-كيف تنشئ شبكة بثلاثة أعمدة متساوية وفجوة `20px` بينها؟
+How would you create a grid with 3 equal columns and a `20px` gap between them?
 
 #### --distractors--
 
@@ -773,73 +773,73 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ماذا يُنشئ التعبير `repeat(3, minmax(100px, 1fr))` عند استخدامه مع الخاصية `grid-template-columns`؟
+What does `repeat(3, minmax(100px, 1fr))` create when used with `grid-template-columns`?
 
 #### --distractors--
 
-ثلاثة أعمدة لا يمكن أن تنمو لتتجاوز `100px`.
+Three columns that can't grow larger than `100px`.
 
 ---
 
-ثلاثة أعمدة ثابتة بعرض `100px`.
+Three fixed `100px` columns.
 
 ---
 
-ثلاثة صفوف بارتفاع أقصى `1fr`.
+Three rows with maximum height of `1fr`.
 
 #### --answer--
 
-ثلاثة أعمدة تنمو تناسبيًا لكنها لا تقل عن `100px`.
+Three columns that grow proportionally but won't shrink below `100px`.
 
 ### --question--
 
 #### --text--
 
-أي عبارة عن الشبكات الضمنية صحيحة؟
+Which statement about implicit grids is true?
 
 #### --distractors--
 
-تتجاهل الشبكات الضمنية الخاصية `gap`.
+Implicit grids ignore the `gap` property.
 
 ---
 
-يجب تعريف المسارات الضمنية باستخدام `grid-template-areas`.
+Implicit tracks must be defined with `grid-template-areas`.
 
 ---
 
-يمكن إنشاء المسارات الضمنية فقط باستخدام الخاصية `grid-auto-flow`.
+Implicit tracks can only be created using the `grid-auto-flow` property.
 
 #### --answer--
 
-تُنشأ المسارات الضمنية عندما لا يتناسب المحتوى مع المسارات الصريحة.
+Implicit tracks are created when content doesn't fit explicit tracks.
 
 ### --question--
 
 #### --text--
 
-ما وظيفة الخاصية `place-items` في CSS Grid؟
+What does the `place-items` property do in CSS Grid?
 
 #### --distractors--
 
-تحدد حجم عناصر الشبكة تلقائيًا بناءً على المساحة المتاحة.
+It sets the size of grid items automatically based on available space.
 
 ---
 
-تتحكم في تعريف أعمدة وصفوف قالب الشبكة.
+It controls the grid template's column and row definitions.
 
 ---
 
-تضبط ترتيب عناصر الشبكة داخل الحاوية.
+It adjusts the order of grid items within the container.
 
 #### --answer--
 
-هي اختصار لمحاذاة عناصر الشبكة في المحورين العمودي والمضمّن.
+It is a shorthand for aligning grid items in both the block and inline axes.
 
 ### --question--
 
 #### --text--
 
-ماذا يحقق هذا الكود CSS؟
+What does this CSS accomplish?
 
 ```css
 .container {
@@ -849,69 +849,69 @@ dashedName: quiz-css-grid
 
 #### --distractors--
 
-تنشئ أعمدة ثابتة بعرض `150px` تتجاوز سعة الحاوية.
+Creates fixed `150px` columns that overflow the container.
 
 ---
 
-تنشئ أعمدة بعرض `1fr` بالضبط بغض النظر عن المحتوى.
+Creates columns that are exactly `1fr` wide regardless of content.
 
 ---
 
-يملأ كل صف بأكبر عدد ممكن من الأعمدة بعرض `150px`، مع تخصيص مسارات فارغة عندما لا يكون هناك عدد كافٍ من العناصر لملئها.
+Fills each row with as many `150px` columns as possible, reserving empty tracks when there are not enough items to fill them.
 
 #### --answer--
 
-تنشئ أعمدة مرنة لا يقل عرضها عن `150px` وتنهار عند ضيق المساحة.
+Creates flexible columns that are at least `150px` and collapse when space is limited.
 
 ### --question--
 
 #### --text--
 
-كيف يمكنك إنشاء تخطيطات شبكية غير متماثلة؟
+How can you create asymmetric grid layouts?
 
 #### --distractors--
 
-باستخدام وحدات `fr` فقط.
+By using only `fr` units.
 
 ---
 
-بخلط وحدات طول مختلفة في `grid-template-columns`.
+By mixing different length units in `grid-template-columns`.
 
 ---
 
-بتعيين `grid-asymmetric: true`.
+By setting `grid-asymmetric: true`.
 
 #### --answer--
 
-بتحديد أحجام مختلفة لكل مسار.
+By defining different sizes for each track.
 
 ### --question--
 
 #### --text--
 
-ما تأثير `grid-column-start: 2` على عنصر الشبكة؟
+What does `grid-column-start: 2` do to a grid item?
 
 #### --distractors--
 
-يجعله يمتد عبر عمودين.
+Makes it span 2 columns.
 
 ---
 
-يزاح بمقدار 2 بكسل.
+Offsets it by 2 pixels.
 
 ---
 
-يجعل العنصر يبدأ عند خط الصف الثاني.
+Makes it start at the second row line.
 
 #### --answer--
 
-يجعله يبدأ عند خط العمود الثاني.
+Makes it start at the second column line.
 
 ### --question--
 
 #### --text--
 
-أي خاصية تستخدم للتحكم في سلوك تجاوز السعة في مسارات الشبكة؟
+Which property would you use to control overflow behavior in grid tracks?
 
 #### --distractors--
 
@@ -933,7 +933,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-ما النتيجة للكود التالي؟
+What will be the result for the following code?
 
 ```css
 .container {
@@ -946,25 +946,25 @@ dashedName: quiz-css-grid
 
 #### --distractors--
 
-ستحتوي الحاوية على ثلاثة أعمدة متساوية العرض وصفين بارتفاع `150px` لكل منهما.
+The container will have three columns of equal width, and two rows with `150px` height each.
 
 ---
 
-ستحتوي الحاوية على ثلاثة أعمدة، كل منها بعرض `100px`، وصفين بارتفاع `150px`.
+The container will have three columns, all with `100px` width, and two rows with `150px` height.
 
 ---
 
-ستحتوي الحاوية على صفين، كل منهما بارتفاع `1fr`.
+The container will have two rows, each with a height of `1fr`.
 
 #### --answer--
 
-ستحتوي الحاوية على ثلاثة أعمدة بعرض 100px و`1fr` و`2fr`، وصفين: واحد تلقائي والآخر بارتفاع `150px`.
+The container will have three columns: 100px, `1fr` and `2fr` wide and two rows: one auto and one with `150px` height.
 
 ### --question--
 
 #### --text--
 
-كيف تجعل عنصر الشبكة يمتد عبر كل الصفوف المتاحة؟
+How would you make a grid item span all available rows?
 
 #### --distractors--
 
@@ -986,7 +986,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-أي خاصية تتحكم في محاذاة عناصر الشبكة على المحور العمودي؟
+Which property controls the alignment of grid items along the block axis?
 
 #### --distractors--
 
@@ -1008,7 +1008,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-كيف تضمن بقاء عنصر الشبكة في العمود الأول بغض النظر عن تغييرات الشبكة؟
+How can you ensure a grid item stays in the first column regardless of grid changes?
 
 #### --distractors--
 

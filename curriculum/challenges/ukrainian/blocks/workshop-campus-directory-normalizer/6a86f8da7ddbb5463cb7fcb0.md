@@ -1,31 +1,31 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: Крок 50
+title: Step 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-У циклі перевірте, чи `programValues[i].room === null`. Якщо це `true`, збільшіть `programsWithoutRooms` на 1.
+Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
 
 # --hints--
 
-Ваша інструкція `if` має перевіряти `programValues[i].room === null`.
+Your `if` statement should check `programValues[i].room == null`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)/,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)/,
 );
 ```
 
-У блоці `if` потрібно збільшити `programsWithoutRooms`.
+Inside the `if` block, you should increment `programsWithoutRooms`.
 
 ```js
 assert.match(
   __helpers.removeJSComments(code),
-  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*===\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
+  /if\s*\(\s*programValues\s*\[\s*i\s*\]\s*\.\s*room\s*==\s*null\s*\)\s*(?:\{\s*)?(?:\+\+\s*programsWithoutRooms\b|programsWithoutRooms\s*(?:\+\+|\+=\s*1(?=\s*[;}]|\s*$)|=\s*programsWithoutRooms\s*\+\s*1(?=\s*[;}]|\s*$)|=\s*1\s*\+\s*programsWithoutRooms\b))/m,
 );
 ```
 

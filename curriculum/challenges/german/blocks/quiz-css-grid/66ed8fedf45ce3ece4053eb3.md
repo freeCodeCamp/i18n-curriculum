@@ -1,13 +1,13 @@
 ---
 id: 66ed8fedf45ce3ece4053eb3
-title: CSS-Grid-Quiz
+title: CSS Grid Quiz
 challengeType: 8
 dashedName: quiz-css-grid
 ---
 
 # --description--
 
-Um das Quiz zu bestehen, müssen Sie mindestens 18 der 20 untenstehenden Fragen richtig beantworten.
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 # --quizzes--
 
@@ -17,29 +17,29 @@ Um das Quiz zu bestehen, müssen Sie mindestens 18 der 20 untenstehenden Fragen 
 
 #### --text--
 
-Was ist CSS Grid?
+What is CSS Grid?
 
 #### --distractors--
 
-Eine Methode, um Tabellen auf einer Website darzustellen.
+A method used for displaying tables on a website.
 
 ---
 
-Eine Methode, um Bilder zu kacheln.
+A method used for tiling images.
 
 ---
 
-Eine Möglichkeit, Umrisse um HTML-Elemente anzuzeigen.
+A way to display outlines around HTML elements.
 
 #### --answer--
 
-Ein zweidimensionales Layout für HTML-Dokumente.
+A two-dimensional layout for HTML documents.
 
 ### --question--
 
 #### --text--
 
-Welche der folgenden Möglichkeiten ist der richtige Weg, um einen Grid-Container zu erstellen?
+Which of the following is the correct way to create a grid container?
 
 #### --distractors--
 
@@ -61,73 +61,73 @@ Welche der folgenden Möglichkeiten ist der richtige Weg, um einen Grid-Containe
 
 #### --text--
 
-Was bewirkt die `grid-template-columns`-Eigenschaft?
+What does the `grid-template-columns` property do?
 
 #### --distractors--
 
-Definiert zwei Spalten und drei Reihen für einen Grid-Container.
+Defines two columns and three rows for a grid container.
 
 ---
 
-Setzt alle Spalten für das Grid-Layout auf eine feste Länge.
+Sets all columns for the grid layout to a fixed length.
 
 ---
 
-Erstellt einen Grid-Container mit zwei Spalten.
+Creates a two column grid layout container.
 
 #### --answer--
 
-Definiert die Anzahl der Spalten in einem Grid-Layout.
+Defines the number of columns in a grid layout.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt die `grid-template-rows`-Eigenschaft?
+What does the `grid-template-rows` property do?
 
 #### --distractors--
 
-Gibt die Größe und Position eines Grid-Elements in einem Grid-Layout an.
+Specifies a grid item's size and location in a grid layout.
 
 ---
 
-Erstellt eine Vorlage für neue Grid-Reihen.
+Creates a template for creating new grid rows.
 
 ---
 
-Legt eine Standardreihengröße im Grid-Container fest.
+Specifies a default row size in the grid container.
 
 #### --answer--
 
-Gibt die Anzahl und Höhe jeder Reihe in einem Grid-Layout an.
+Specifies the number and height for each row in a grid layout.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt die `minmax()`-Funktion?
+What does the `minmax()` function do?
 
 #### --distractors--
 
-Wechselt zwischen dem ersten und zweiten Wert, abhängig vom verfügbaren Platz.
+Toggles between the first and second value, depending on available space.
 
 ---
 
-Gibt den Durchschnitt der beiden Eingaben zurück.
+Returns the average of the two inputs.
 
 ---
 
-Setzt die minimale Größe des Elements für den Browser im Vollbildmodus.
+Sets the minimal size of the element for browser working in full-screen mode.
 
 #### --answer--
 
-Setzt die minimalen und maximalen Größen für eine Spur.
+Sets the minimum and maximum sizes for a track.
 
 ### --question--
 
 #### --text--
 
-Was ist die Kurzschreibweise für die `column-gap`- und `row-gap`-Eigenschaften?
+What is the shorthand for the `column-gap` and `row-gap` properties?
 
 #### --distractors--
 
@@ -149,29 +149,29 @@ Was ist die Kurzschreibweise für die `column-gap`- und `row-gap`-Eigenschaften?
 
 #### --text--
 
-Was ist der Unterschied zwischen einem impliziten und einem expliziten Grid?
+What is the difference between an implicit and explicit grid?
 
 #### --distractors--
 
-Implizite Grids verwenden die `grid-template-columns`-Eigenschaft, während explizite Grids die `grid-template-rows`-Eigenschaft verwenden.
+Implicit grids use the `grid-template-columns` property, while explicit grids use the `grid-template-rows` property.
 
 ---
 
-Explizite Grids verwenden die `grid-template-columns`-Eigenschaft, während implizite Grids die `grid-template-rows`-Eigenschaft verwenden.
+Explicit grids use the `grid-template-columns` property, while implicit grids use the `grid-template-rows` property.
 
 ---
 
-Implizite Grids verwenden die `grid-template-columns`- oder `grid-template-rows`-Eigenschaften, um Spalten zu erstellen, während Reihen und Spalten in expliziten Grids automatisch erstellt werden.
+Implicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in explicit grids.
 
 #### --answer--
 
-Explizite Grids verwenden die `grid-template-columns`- oder `grid-template-rows`-Eigenschaften, um Spalten zu erstellen, während Reihen und Spalten in impliziten Grids automatisch erstellt werden.
+Explicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in implicit grids.
 
 ### --question--
 
 #### --text--
 
-Welche der folgenden Einheiten stellt einen Bruch des Raums innerhalb des Grid-Containers dar?
+Which of the following units represents a fraction of the space within the grid container?
 
 #### --distractors--
 
@@ -193,51 +193,51 @@ Welche der folgenden Einheiten stellt einen Bruch des Raums innerhalb des Grid-C
 
 #### --text--
 
-Was sind Gitterlinien?
+What are grid lines?
 
 #### --distractors--
 
-Kurzschreibweise für Reihen und Spalten.
+Shorthand for rows and columns.
 
 ---
 
-Umrisse eines Grid-Elements.
+Outlines of a grid element.
 
 ---
 
-Linien, entlang derer Grid-Spalten und -Reihen erstellt werden.
+Lines along which grid columns and rows are created.
 
 #### --answer--
 
-Linien, an denen jedes der Grid-Elemente beginnt und endet.
+Lines on which each of the grid items begin and end.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt die `grid-column`-Eigenschaft?
+What does the `grid-column` property do?
 
 #### --distractors--
 
-Fügt ein neues Grid-Element als Kind des Elements hinzu, auf das sie angewendet wird.
+Adds a new grid element as a child of the element it's applied to.
 
 ---
 
-Richtet den Text im Grid-Element vertikal aus.
+Aligns text in the grid item vertically.
 
 ---
 
-Setzt zwei Spalten für einen Grid-Container.
+Sets two columns for a grid container.
 
 #### --answer--
 
-Gibt dem Grid-Element an, an welcher Gitterlinie es beginnen und enden soll.
+Tells the grid item on which grid line it should start and end at.
 
 ### --question--
 
 #### --text--
 
-Wie erstellen Sie vier Spalten mit gleicher Breite?
+How do you create four columns of equal width?
 
 #### --distractors--
 
@@ -259,51 +259,51 @@ Wie erstellen Sie vier Spalten mit gleicher Breite?
 
 #### --text--
 
-Was bewirkt die `grid-template-areas`-Eigenschaft?
+What does the `grid-template-areas` property do?
 
 #### --distractors--
 
-Sie wird verwendet, um anzugeben, wo das Element in einer Linie im Grid-Container beginnt.
+It is used to specify where the item begins on a line in the grid container.
 
 ---
 
-Sie wird verwendet, um Abstände zwischen Spuren im Container zu erzeugen.
+It is used to create gaps between tracks in the container.
 
 ---
 
-Sie wird verwendet, um Abschnitte in der Spurauflistung zu wiederholen.
+It is used to repeat sections in the track listing. 
 
 #### --answer--
 
-Sie wird verwendet, um den Elementenamen für die Positionierung im Grid zu vergeben.
+It is used to provide a name for the items you are going to position on the grid.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt die `grid-auto-flow`-Eigenschaft?
+What does the `grid-auto-flow` property do?
 
 #### --distractors--
 
-Steuert die Reihenfolge, in der Grid-Elemente angezeigt werden.
+Controls the order in which grid items are displayed.
 
 ---
 
-Passt den Abstand zwischen den Grid-Elementen an.
+Adjusts the spacing between the grid elements.
 
 ---
 
-Passt das Element automatisch an, um in das Grid zu passen.
+Automatically adjusts the element to fit in the grid.
 
 #### --answer--
 
-Steuert, wie automatisch platzierte Elemente in das Grid eingefügt werden.
+Controls how auto-placed elements get inserted to the grid.
 
 ### --question--
 
 #### --text--
 
-Welche der folgenden Möglichkeiten ist der richtige Weg, die `grid-template-areas`-Eigenschaft zu verwenden?
+Which of the following is the correct way to use the `grid-template-areas` property?
 
 #### --distractors--
 
@@ -368,7 +368,7 @@ Welche der folgenden Möglichkeiten ist der richtige Weg, die `grid-template-are
 
 #### --text--
 
-Welche der folgenden Möglichkeiten ist der richtige Weg, mit der `grid-auto-flow`-Eigenschaft zu arbeiten?
+Which of the following is the correct way to work with the `grid-auto-flow` property?
 
 #### --distractors--
 
@@ -418,7 +418,7 @@ Welche der folgenden Möglichkeiten ist der richtige Weg, mit der `grid-auto-flo
 
 #### --text--
 
-Welche der folgenden Eigenschaften ist KEINE gültige Grid-Eigenschaft?
+Which of the following is NOT a valid grid property?
 
 #### --distractors--
 
@@ -440,7 +440,7 @@ Welche der folgenden Eigenschaften ist KEINE gültige Grid-Eigenschaft?
 
 #### --text--
 
-Welche dieser Eigenschaften kann verwendet werden, um Elemente innerhalb eines Grid-Elements zu zentrieren?
+Which of these properties can be used to center items inside a grid element?
 
 #### --distractors--
 
@@ -462,7 +462,7 @@ Welche dieser Eigenschaften kann verwendet werden, um Elemente innerhalb eines G
 
 #### --text--
 
-Welcher der folgenden Werte ist ein korrekter Wert für die `grid-auto-columns`-Eigenschaft?
+Which of the following is a correct value to use with the `grid-auto-columns` property?
 
 #### --distractors--
 
@@ -484,29 +484,29 @@ Welcher der folgenden Werte ist ein korrekter Wert für die `grid-auto-columns`-
 
 #### --text--
 
-Was sind Grid-Spuren?
+What are grid tracks?
 
 #### --distractors--
 
-Kurzschreibweise für Reihen und Spalten.
+Shorthand for rows and columns.
 
 ---
 
-Linien, entlang derer Sie die Bewegung der Grid-Elemente animieren können.
+Lines along which you can animate movement of the grid items.
 
 ---
 
-Linien, an denen jedes der Grid-Elemente beginnt und endet.
+Lines on which each of the grid items begins and ends.
 
 #### --answer--
 
-Bereiche zwischen zwei benachbarten Gitterlinien.
+Spaces between two adjacent grid lines.
 
 ### --question--
 
 #### --text--
 
-Wie verwenden Sie die `minmax()`-Funktion korrekt?
+Which of the following is the correct way to use the `minmax()` function?
 
 #### --distractors--
 
@@ -554,51 +554,51 @@ Wie verwenden Sie die `minmax()`-Funktion korrekt?
 
 #### --text--
 
-Wie positionieren Sie ein Grid-Element innerhalb eines Layouts, das durch `grid-template-areas` definiert ist?
+How do you position a grid item within a layout defined by `grid-template-areas`?
 
 #### --distractors--
 
-Indem Sie die Größe und Position des Elements direkt im Grid mit `grid-template-rows` und `grid-template-columns` definieren.
+By directly defining the item's size and location within the grid using `grid-template-rows` and `grid-template-columns`.
 
 ---
 
-Indem Sie die `grid-area`-Eigenschaft verwenden und sowohl Start- als auch Endpositionen für Reihen und Spalten angeben.
+By using the `grid-area` property and specifying both row and column start and end positions.
 
 ---
 
-Indem Sie sowohl `grid-area` als auch explizite Pixelkoordinaten setzen.
+By setting both `grid-area` and explicit pixel coordinates.
 
 #### --answer--
 
-Indem Sie den benannten Bereich der `grid-area`-Eigenschaft des Elements zuweisen.
+By assigning the named area to the item's `grid-area` property.
 
 ### --question--
 
 #### --text--
 
-Was steuert die `grid-auto-rows`-Eigenschaft?
+What does the `grid-auto-rows` property control?
 
 #### --distractors--
 
-Die Höhe explizit definierter Reihen.
+The height of explicitly defined rows.
 
 ---
 
-Die maximale Breite von Grid-Spalten.
+The maximum width of grid columns.
 
 ---
 
-Den Abstand zwischen Reihen.
+The spacing between rows.
 
 #### --answer--
 
-Die Größe implizit erstellter Reihen.
+The size of implicitly created rows.
 
 ### --question--
 
 #### --text--
 
-Welche Eigenschaft würden Sie verwenden, um ein Grid-Element mehrere Reihen überspannen zu lassen?
+Which property would you use to make a grid item span multiple rows?
 
 #### --distractors--
 
@@ -620,29 +620,29 @@ Welche Eigenschaft würden Sie verwenden, um ein Grid-Element mehrere Reihen üb
 
 #### --text--
 
-Was definiert ein explizites Grid?
+What defines an explicit grid?
 
 #### --distractors--
 
-Spuren, die automatisch erstellt werden, um den Inhalt anzupassen.
+Tracks created automatically to fit content.
 
 ---
 
-Spuren, die durch die `fr`-Einheit definiert sind.
+Tracks defined by the `fr` unit.
 
 ---
 
-Spuren, die mit `grid-auto-flow` hinzugefügt werden.
+Tracks added with `grid-auto-flow`.
 
 #### --answer--
 
-Spuren, die explizit mit `grid-template-columns` oder `grid-template-rows` gesetzt werden.
+Tracks explicitly set by `grid-template-columns` or `grid-template-rows`.
 
 ### --question--
 
 #### --text--
 
-Welcher Wert für `grid-auto-flow` sorgt dafür, dass neue Elemente zuerst Spalten füllen?
+Which value for `grid-auto-flow` would make new items fill columns first?
 
 #### --distractors--
 
@@ -664,29 +664,29 @@ Welcher Wert für `grid-auto-flow` sorgt dafür, dass neue Elemente zuerst Spalt
 
 #### --text--
 
-Was ist der Zweck von `grid-template-areas`?
+What is the purpose of `grid-template-areas`?
 
 #### --distractors--
 
-Automatisches Erzeugen impliziter Spuren.
+To auto-generate implicit tracks.
 
 ---
 
-Ersetzen der `fr`-Einheit.
+To replace the `fr` unit.
 
 ---
 
-Setzen von `z-index`-Werten.
+To set `z-index` values.
 
 #### --answer--
 
-Visuelles Zuordnen von Elementen zu benannten Grid-Bereichen.
+To visually map items to named grid areas.
 
 ### --question--
 
 #### --text--
 
-Wie können Sie ein Grid-Element so positionieren, dass es an der Spaltenlinie 2 beginnt und an der Spaltenlinie 4 endet?
+How can you make a grid item start at column line 2 and end at column line 4?
 
 #### --distractors--
 
@@ -708,29 +708,29 @@ Wie können Sie ein Grid-Element so positionieren, dass es an der Spaltenlinie 2
 
 #### --text--
 
-Was bewirkt `grid-template-columns: 1fr 2fr 1fr`?
+What is the effect of `grid-template-columns: 1fr 2fr 1fr`?
 
 #### --distractors--
 
-Erstellt drei Spalten mit gleicher Breite.
+Creates three equal-width columns.
 
 ---
 
-Macht die mittlere Spalte dreimal so breit wie die anderen.
+Makes the middle column three times as wide as the others.
 
 ---
 
-Erzwingt, dass alle Spalten genau `1fr` breit sind.
+Forces all columns to be exactly `1fr` wide.
 
 #### --answer--
 
-Erstellt drei Spalten, wobei die mittlere doppelt so breit ist wie die seitlichen.
+Creates three columns where the middle is twice as wide as the sides.
 
 ### --question--
 
 #### --text--
 
-Wie würden Sie ein Grid mit 3 gleichen Spalten und einem `20px`-Abstand zwischen ihnen erstellen?
+How would you create a grid with 3 equal columns and a `20px` gap between them?
 
 #### --distractors--
 
@@ -773,73 +773,73 @@ Wie würden Sie ein Grid mit 3 gleichen Spalten und einem `20px`-Abstand zwische
 
 #### --text--
 
-Was erzeugt `repeat(3, minmax(100px, 1fr))`, wenn es mit `grid-template-columns` verwendet wird?
+What does `repeat(3, minmax(100px, 1fr))` create when used with `grid-template-columns`?
 
 #### --distractors--
 
-Drei Spalten, die nicht größer als `100px` werden können.
+Three columns that can't grow larger than `100px`.
 
 ---
 
-Drei feste `100px`-Spalten.
+Three fixed `100px` columns.
 
 ---
 
-Drei Reihen mit maximaler Höhe von `1fr`.
+Three rows with maximum height of `1fr`.
 
 #### --answer--
 
-Drei Spalten, die proportional wachsen, aber nicht unter `100px` schrumpfen.
+Three columns that grow proportionally but won't shrink below `100px`.
 
 ### --question--
 
 #### --text--
 
-Welche Aussage über implizite Grids ist richtig?
+Which statement about implicit grids is true?
 
 #### --distractors--
 
-Implizite Grids ignorieren die `gap`-Eigenschaft.
+Implicit grids ignore the `gap` property.
 
 ---
 
-Implizite Spuren müssen mit `grid-template-areas` definiert werden.
+Implicit tracks must be defined with `grid-template-areas`.
 
 ---
 
-Implizite Spuren können nur mit der `grid-auto-flow`-Eigenschaft erstellt werden.
+Implicit tracks can only be created using the `grid-auto-flow` property.
 
 #### --answer--
 
-Implizite Spuren werden erstellt, wenn der Inhalt nicht in explizite Spuren passt.
+Implicit tracks are created when content doesn't fit explicit tracks.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt die `place-items`-Eigenschaft in CSS Grid?
+What does the `place-items` property do in CSS Grid?
 
 #### --distractors--
 
-Sie setzt die Größe der Grid-Elemente automatisch basierend auf verfügbarem Platz.
+It sets the size of grid items automatically based on available space.
 
 ---
 
-Sie steuert die Spalten- und Reihen-Definitionen der Grid-Vorlage.
+It controls the grid template's column and row definitions.
 
 ---
 
-Sie passt die Reihenfolge der Grid-Elemente im Container an.
+It adjusts the order of grid items within the container.
 
 #### --answer--
 
-Sie ist eine Kurzschreibweise, um Grid-Elemente sowohl in der Block- als auch in der Inline-Achse auszurichten.
+It is a shorthand for aligning grid items in both the block and inline axes.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt dieser CSS-Code?
+What does this CSS accomplish?
 
 ```css
 .container {
@@ -849,69 +849,69 @@ Was bewirkt dieser CSS-Code?
 
 #### --distractors--
 
-Erstellt feste `150px`-Spalten, die den Container überlaufen.
+Creates fixed `150px` columns that overflow the container.
 
 ---
 
-Erstellt Spalten, die unabhängig vom Inhalt genau `1fr` breit sind.
+Creates columns that are exactly `1fr` wide regardless of content.
 
 ---
 
-Füllt jede Reihe mit so vielen `150px` Spalten wie möglich und reserviert leere Spuren, wenn nicht genügend Elemente vorhanden sind, um sie zu füllen.
+Fills each row with as many `150px` columns as possible, reserving empty tracks when there are not enough items to fill them.
 
 #### --answer--
 
-Erstellt flexible Spalten, die mindestens `150px` breit sind und bei Platzmangel zusammenfallen.
+Creates flexible columns that are at least `150px` and collapse when space is limited.
 
 ### --question--
 
 #### --text--
 
-Wie können Sie asymmetrische Grid-Layouts erstellen?
+How can you create asymmetric grid layouts?
 
 #### --distractors--
 
-Indem Sie nur `fr`-Einheiten verwenden.
+By using only `fr` units.
 
 ---
 
-Indem Sie verschiedene Längeneinheiten in `grid-template-columns` mischen.
+By mixing different length units in `grid-template-columns`.
 
 ---
 
-Indem Sie `grid-asymmetric: true` setzen.
+By setting `grid-asymmetric: true`.
 
 #### --answer--
 
-Indem Sie für jede Spur unterschiedliche Größen definieren.
+By defining different sizes for each track.
 
 ### --question--
 
 #### --text--
 
-Was bewirkt `grid-column-start: 2` bei einem Grid-Element?
+What does `grid-column-start: 2` do to a grid item?
 
 #### --distractors--
 
-Lässt es 2 Spalten überspannen.
+Makes it span 2 columns.
 
 ---
 
-Versetzt es um 2 Pixel.
+Offsets it by 2 pixels.
 
 ---
 
-Lässt es an der zweiten Zeilenlinie beginnen.
+Makes it start at the second row line.
 
 #### --answer--
 
-Lässt es an der zweiten Spaltenlinie beginnen.
+Makes it start at the second column line.
 
 ### --question--
 
 #### --text--
 
-Welche Eigenschaft würden Sie verwenden, um das Überlaufverhalten in Grid-Spuren zu steuern?
+Which property would you use to control overflow behavior in grid tracks?
 
 #### --distractors--
 
@@ -933,7 +933,7 @@ Welche Eigenschaft würden Sie verwenden, um das Überlaufverhalten in Grid-Spur
 
 #### --text--
 
-Was wird das Ergebnis des folgenden Codes sein?
+What will be the result for the following code?
 
 ```css
 .container {
@@ -946,25 +946,25 @@ Was wird das Ergebnis des folgenden Codes sein?
 
 #### --distractors--
 
-Der Container hat drei Spalten gleicher Breite und zwei Reihen mit jeweils `150px` Höhe.
+The container will have three columns of equal width, and two rows with `150px` height each.
 
 ---
 
-Der Container hat drei Spalten, alle mit `100px` Breite, und zwei Reihen mit `150px` Höhe.
+The container will have three columns, all with `100px` width, and two rows with `150px` height.
 
 ---
 
-Der Container hat zwei Reihen, jeweils mit einer Höhe von `1fr`.
+The container will have two rows, each with a height of `1fr`.
 
 #### --answer--
 
-Der Container hat drei Spalten: 100px, `1fr` und `2fr` breit und zwei Reihen: eine auto und eine mit `150px` Höhe.
+The container will have three columns: 100px, `1fr` and `2fr` wide and two rows: one auto and one with `150px` height.
 
 ### --question--
 
 #### --text--
 
-Wie lassen Sie ein Grid-Element alle verfügbaren Reihen überspannen?
+How would you make a grid item span all available rows?
 
 #### --distractors--
 
@@ -986,7 +986,7 @@ Wie lassen Sie ein Grid-Element alle verfügbaren Reihen überspannen?
 
 #### --text--
 
-Welche Eigenschaft steuert die Ausrichtung von Grid-Elementen entlang der Block-Achse?
+Which property controls the alignment of grid items along the block axis?
 
 #### --distractors--
 
@@ -1008,7 +1008,7 @@ Welche Eigenschaft steuert die Ausrichtung von Grid-Elementen entlang der Block-
 
 #### --text--
 
-Wie stellen Sie sicher, dass ein Grid-Element immer in der ersten Spalte bleibt, unabhängig von Änderungen im Grid?
+How can you ensure a grid item stays in the first column regardless of grid changes?
 
 #### --distractors--
 

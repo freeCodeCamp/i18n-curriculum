@@ -1,13 +1,13 @@
 ---
 id: 66ed8fedf45ce3ece4053eb3
-title: Тест з CSS сітки
+title: CSS Grid Quiz
 challengeType: 8
 dashedName: quiz-css-grid
 ---
 
 # --description--
 
-Щоб пройти тест, ви повинні правильно відповісти щонайменше на 18 із 20 запитань нижче.
+To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 # --quizzes--
 
@@ -17,29 +17,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що таке CSS сітка?
+What is CSS Grid?
 
 #### --distractors--
 
-Метод, який використовується для відображення таблиць на вебсайті.
+A method used for displaying tables on a website.
 
 ---
 
-Метод, який використовується для укладання зображень у плитку.
+A method used for tiling images.
 
 ---
 
-Спосіб відображення обрисів навколо HTML-елементів.
+A way to display outlines around HTML elements.
 
 #### --answer--
 
-Двовимірний макет для HTML-документів.
+A two-dimensional layout for HTML documents.
 
 ### --question--
 
 #### --text--
 
-Який із наведених способів є правильним для створення контейнера сітки?
+Which of the following is the correct way to create a grid container?
 
 #### --distractors--
 
@@ -61,73 +61,73 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що робить властивість `grid-template-columns`?
+What does the `grid-template-columns` property do?
 
 #### --distractors--
 
-Визначає дві колонки і три рядки для контейнера сітки.
+Defines two columns and three rows for a grid container.
 
 ---
 
-Встановлює всі колонки макету сітки з фіксованою довжиною.
+Sets all columns for the grid layout to a fixed length.
 
 ---
 
-Створює контейнер макету сітки з двома колонками.
+Creates a two column grid layout container.
 
 #### --answer--
 
-Визначає кількість колонок у макеті сітки.
+Defines the number of columns in a grid layout.
 
 ### --question--
 
 #### --text--
 
-Що робить властивість `grid-template-rows`?
+What does the `grid-template-rows` property do?
 
 #### --distractors--
 
-Вказує розмір і розташування елемента сітки в макеті сітки.
+Specifies a grid item's size and location in a grid layout.
 
 ---
 
-Створює шаблон для створення нових рядків сітки.
+Creates a template for creating new grid rows.
 
 ---
 
-Вказує розмір рядка за замовчуванням у контейнері сітки.
+Specifies a default row size in the grid container.
 
 #### --answer--
 
-Вказує кількість і висоту кожного рядка в макеті сітки.
+Specifies the number and height for each row in a grid layout.
 
 ### --question--
 
 #### --text--
 
-Що робить функція `minmax()`?
+What does the `minmax()` function do?
 
 #### --distractors--
 
-Перемикається між першим і другим значенням залежно від доступного простору.
+Toggles between the first and second value, depending on available space.
 
 ---
 
-Повертає середнє значення двох вхідних даних.
+Returns the average of the two inputs.
 
 ---
 
-Встановлює мінімальний розмір елемента для браузера в повноекранному режимі.
+Sets the minimal size of the element for browser working in full-screen mode.
 
 #### --answer--
 
-Встановлює мінімальні та максимальні розміри для треку.
+Sets the minimum and maximum sizes for a track.
 
 ### --question--
 
 #### --text--
 
-Який скорочений запис для властивостей `column-gap` і `row-gap`?
+What is the shorthand for the `column-gap` and `row-gap` properties?
 
 #### --distractors--
 
@@ -149,29 +149,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-У чому різниця між неявною та явною сіткою?
+What is the difference between an implicit and explicit grid?
 
 #### --distractors--
 
-Неявні сітки використовують властивість `grid-template-columns`, тоді як явні сітки використовують властивість `grid-template-rows`.
+Implicit grids use the `grid-template-columns` property, while explicit grids use the `grid-template-rows` property.
 
 ---
 
-Явні сітки використовують властивість `grid-template-columns`, тоді як неявні сітки використовують властивість `grid-template-rows`.
+Explicit grids use the `grid-template-columns` property, while implicit grids use the `grid-template-rows` property.
 
 ---
 
-Неявні сітки використовують властивості `grid-template-columns` або `grid-template-rows` для створення колонок, тоді як рядки і колонки створюються автоматично в явних сітках.
+Implicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in explicit grids.
 
 #### --answer--
 
-Явні сітки використовують властивості `grid-template-columns` або `grid-template-rows` для створення колонок, тоді як рядки і колонки створюються автоматично в неявних сітках.
+Explicit grids use the `grid-template-columns` or `grid-template-rows` properties to create columns and rows, while additional columns and rows are automatically created in implicit grids.
 
 ### --question--
 
 #### --text--
 
-Яка одиниця виміру представляє дріб простору всередині контейнера сітки?
+Which of the following units represents a fraction of the space within the grid container?
 
 #### --distractors--
 
@@ -193,51 +193,51 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що таке лінії сітки?
+What are grid lines?
 
 #### --distractors--
 
-Скорочення для рядків і колонок.
+Shorthand for rows and columns.
 
 ---
 
-Обриси елемента сітки.
+Outlines of a grid element.
 
 ---
 
-Лінії, вздовж яких створюються колонки і рядки сітки.
+Lines along which grid columns and rows are created.
 
 #### --answer--
 
-Лінії, на яких починаються і закінчуються кожен елемент сітки.
+Lines on which each of the grid items begin and end.
 
 ### --question--
 
 #### --text--
 
-Що робить властивість `grid-column`?
+What does the `grid-column` property do?
 
 #### --distractors--
 
-Додає новий елемент сітки як дочірній елемент до елемента, до якого застосована.
+Adds a new grid element as a child of the element it's applied to.
 
 ---
 
-Вирівнює текст у елементі сітки по вертикалі.
+Aligns text in the grid item vertically.
 
 ---
 
-Встановлює дві колонки для контейнера сітки.
+Sets two columns for a grid container.
 
 #### --answer--
 
-Вказує, на якій лінії сітки елемент сітки повинен починатися і закінчуватися.
+Tells the grid item on which grid line it should start and end at.
 
 ### --question--
 
 #### --text--
 
-Як створити чотири колонки однакової ширини?
+How do you create four columns of equal width?
 
 #### --distractors--
 
@@ -259,51 +259,51 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що робить властивість `grid-template-areas`?
+What does the `grid-template-areas` property do?
 
 #### --distractors--
 
-Використовується для вказівки, де елемент починається на лінії в контейнері сітки.
+It is used to specify where the item begins on a line in the grid container.
 
 ---
 
-Використовується для створення розривів між треками в контейнері.
+It is used to create gaps between tracks in the container.
 
 ---
 
-Використовується для повторення секцій у списку треків.
+It is used to repeat sections in the track listing. 
 
 #### --answer--
 
-Використовується для надання імені елементам, які ви збираєтеся розміщувати на сітці.
+It is used to provide a name for the items you are going to position on the grid.
 
 ### --question--
 
 #### --text--
 
-Що робить властивість `grid-auto-flow`?
+What does the `grid-auto-flow` property do?
 
 #### --distractors--
 
-Керує порядком відображення елементів сітки.
+Controls the order in which grid items are displayed.
 
 ---
 
-Регулює відстань між елементами сітки.
+Adjusts the spacing between the grid elements.
 
 ---
 
-Автоматично підлаштовує елемент під сітку.
+Automatically adjusts the element to fit in the grid.
 
 #### --answer--
 
-Керує тим, як елементи, розміщені автоматично, вставляються в сітку.
+Controls how auto-placed elements get inserted to the grid.
 
 ### --question--
 
 #### --text--
 
-Який із наведених способів є правильним для використання властивості `grid-template-areas`?
+Which of the following is the correct way to use the `grid-template-areas` property?
 
 #### --distractors--
 
@@ -368,7 +368,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Який із наведених способів є правильним для роботи з властивістю `grid-auto-flow`?
+Which of the following is the correct way to work with the `grid-auto-flow` property?
 
 #### --distractors--
 
@@ -418,7 +418,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Яка з наведених властивостей НЕ є дійсною властивістю сітки?
+Which of the following is NOT a valid grid property?
 
 #### --distractors--
 
@@ -440,7 +440,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Яку з цих властивостей можна використати для центрування елементів всередині елемента сітки?
+Which of these properties can be used to center items inside a grid element?
 
 #### --distractors--
 
@@ -462,7 +462,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Яке з наведених значень є правильним для використання з властивістю `grid-auto-columns`?
+Which of the following is a correct value to use with the `grid-auto-columns` property?
 
 #### --distractors--
 
@@ -484,29 +484,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що таке треки сітки?
+What are grid tracks?
 
 #### --distractors--
 
-Скорочення для рядків і колонок.
+Shorthand for rows and columns.
 
 ---
 
-Лінії, вздовж яких можна анімувати рух елементів сітки.
+Lines along which you can animate movement of the grid items.
 
 ---
 
-Лінії, на яких починаються і закінчуються кожен елемент сітки.
+Lines on which each of the grid items begins and ends.
 
 #### --answer--
 
-Пробіли між двома суміжними лініями сітки.
+Spaces between two adjacent grid lines.
 
 ### --question--
 
 #### --text--
 
-Який із наведених способів є правильним для використання функції `minmax()`?
+Which of the following is the correct way to use the `minmax()` function?
 
 #### --distractors--
 
@@ -554,51 +554,51 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Як розмістити елемент сітки в макеті, визначеному `grid-template-areas`?
+How do you position a grid item within a layout defined by `grid-template-areas`?
 
 #### --distractors--
 
-Безпосередньо визначити розмір і розташування елемента в сітці за допомогою `grid-template-rows` і `grid-template-columns`.
+By directly defining the item's size and location within the grid using `grid-template-rows` and `grid-template-columns`.
 
 ---
 
-Використати властивість `grid-area` і вказати початкові та кінцеві позиції рядка і колонки.
+By using the `grid-area` property and specifying both row and column start and end positions.
 
 ---
 
-Встановити одночасно `grid-area` і явні піксельні координати.
+By setting both `grid-area` and explicit pixel coordinates.
 
 #### --answer--
 
-Призначити іменовану область властивості `grid-area` елемента.
+By assigning the named area to the item's `grid-area` property.
 
 ### --question--
 
 #### --text--
 
-Що контролює властивість `grid-auto-rows`?
+What does the `grid-auto-rows` property control?
 
 #### --distractors--
 
-Висоту явно визначених рядків.
+The height of explicitly defined rows.
 
 ---
 
-Максимальну ширину колонок сітки.
+The maximum width of grid columns.
 
 ---
 
-Відстань між рядками.
+The spacing between rows.
 
 #### --answer--
 
-Розмір неявно створених рядків.
+The size of implicitly created rows.
 
 ### --question--
 
 #### --text--
 
-Яку властивість ви використали б, щоб елемент сітки займав кілька рядків?
+Which property would you use to make a grid item span multiple rows?
 
 #### --distractors--
 
@@ -620,29 +620,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що визначає явну сітку?
+What defines an explicit grid?
 
 #### --distractors--
 
-Треки, створені автоматично для підлаштування вмісту.
+Tracks created automatically to fit content.
 
 ---
 
-Треки, визначені одиницею `fr`.
+Tracks defined by the `fr` unit.
 
 ---
 
-Треки, додані за допомогою `grid-auto-flow`.
+Tracks added with `grid-auto-flow`.
 
 #### --answer--
 
-Треки, явно встановлені властивостями `grid-template-columns` або `grid-template-rows`.
+Tracks explicitly set by `grid-template-columns` or `grid-template-rows`.
 
 ### --question--
 
 #### --text--
 
-Яке значення для `grid-auto-flow` змусить нові елементи спочатку заповнювати колонки?
+Which value for `grid-auto-flow` would make new items fill columns first?
 
 #### --distractors--
 
@@ -664,29 +664,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Яка мета `grid-template-areas`?
+What is the purpose of `grid-template-areas`?
 
 #### --distractors--
 
-Автоматично створювати неявні треки.
+To auto-generate implicit tracks.
 
 ---
 
-Замінити одиницю `fr`.
+To replace the `fr` unit.
 
 ---
 
-Встановити значення `z-index`.
+To set `z-index` values.
 
 #### --answer--
 
-Візуально спроєктувати елементи на іменовані області сітки.
+To visually map items to named grid areas.
 
 ### --question--
 
 #### --text--
 
-Як зробити, щоб елемент сітки починався на другій лінії колонки і закінчувався на четвертій?
+How can you make a grid item start at column line 2 and end at column line 4?
 
 #### --distractors--
 
@@ -708,29 +708,29 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Який ефект має `grid-template-columns: 1fr 2fr 1fr`?
+What is the effect of `grid-template-columns: 1fr 2fr 1fr`?
 
 #### --distractors--
 
-Створює три колонки однакової ширини.
+Creates three equal-width columns.
 
 ---
 
-Робить середню колонку втричі ширшою за інші.
+Makes the middle column three times as wide as the others.
 
 ---
 
-Змушує всі колонки бути точно `1fr` шириною.
+Forces all columns to be exactly `1fr` wide.
 
 #### --answer--
 
-Створює три колонки, де середня вдвічі ширша за бокові.
+Creates three columns where the middle is twice as wide as the sides.
 
 ### --question--
 
 #### --text--
 
-Як створити сітку з 3 однаковими колонками і `20px` розривом між ними?
+How would you create a grid with 3 equal columns and a `20px` gap between them?
 
 #### --distractors--
 
@@ -773,73 +773,73 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Що створює `repeat(3, minmax(100px, 1fr))`, коли його використовують з `grid-template-columns`?
+What does `repeat(3, minmax(100px, 1fr))` create when used with `grid-template-columns`?
 
 #### --distractors--
 
-Три колонки, які не можуть бути більшими за `100px`.
+Three columns that can't grow larger than `100px`.
 
 ---
 
-Три фіксовані колонки `100px`.
+Three fixed `100px` columns.
 
 ---
 
-Три рядки з максимальною висотою `1fr`.
+Three rows with maximum height of `1fr`.
 
 #### --answer--
 
-Три колонки, які пропорційно ростуть, але не зменшуються менше за `100px`.
+Three columns that grow proportionally but won't shrink below `100px`.
 
 ### --question--
 
 #### --text--
 
-Яке твердження про неявні сітки є правильним?
+Which statement about implicit grids is true?
 
 #### --distractors--
 
-Неявні сітки ігнорують властивість `gap`.
+Implicit grids ignore the `gap` property.
 
 ---
 
-Неявні треки мають бути визначені властивістю `grid-template-areas`.
+Implicit tracks must be defined with `grid-template-areas`.
 
 ---
 
-Неявні треки можна створювати лише за допомогою властивості `grid-auto-flow`.
+Implicit tracks can only be created using the `grid-auto-flow` property.
 
 #### --answer--
 
-Неявні треки створюються, коли вміст не поміщається в явні треки.
+Implicit tracks are created when content doesn't fit explicit tracks.
 
 ### --question--
 
 #### --text--
 
-Що робить властивість `place-items` у CSS сітці?
+What does the `place-items` property do in CSS Grid?
 
 #### --distractors--
 
-Автоматично встановлює розмір елементів сітки залежно від доступного простору.
+It sets the size of grid items automatically based on available space.
 
 ---
 
-Керує визначеннями колонок і рядків шаблону сітки.
+It controls the grid template's column and row definitions.
 
 ---
 
-Регулює порядок елементів сітки в контейнері.
+It adjusts the order of grid items within the container.
 
 #### --answer--
 
-Це скорочений запис для вирівнювання елементів сітки по обох осях — блочній і рядковій.
+It is a shorthand for aligning grid items in both the block and inline axes.
 
 ### --question--
 
 #### --text--
 
-Що робить цей CSS?
+What does this CSS accomplish?
 
 ```css
 .container {
@@ -849,69 +849,69 @@ dashedName: quiz-css-grid
 
 #### --distractors--
 
-Створює фіксовані колонки `150px`, які виходять за межі контейнера.
+Creates fixed `150px` columns that overflow the container.
 
 ---
 
-Створює колонки точно `1fr` шириною незалежно від вмісту.
+Creates columns that are exactly `1fr` wide regardless of content.
 
 ---
 
-Заповнює кожен рядок максимально можливою кількістю колонок шириною `150px`, резервуючи порожні треки, якщо елементів недостатньо для їх заповнення.
+Fills each row with as many `150px` columns as possible, reserving empty tracks when there are not enough items to fill them.
 
 #### --answer--
 
-Створює гнучкі колонки, які мають мінімум `150px` і стискаються, коли простору мало.
+Creates flexible columns that are at least `150px` and collapse when space is limited.
 
 ### --question--
 
 #### --text--
 
-Як створити асиметричні макети сітки?
+How can you create asymmetric grid layouts?
 
 #### --distractors--
 
-Використовуючи лише одиниці `fr`.
+By using only `fr` units.
 
 ---
 
-Змішуючи різні одиниці довжини в `grid-template-columns`.
+By mixing different length units in `grid-template-columns`.
 
 ---
 
-Встановлюючи `grid-asymmetric: true`.
+By setting `grid-asymmetric: true`.
 
 #### --answer--
 
-Визначаючи різні розміри для кожного треку.
+By defining different sizes for each track.
 
 ### --question--
 
 #### --text--
 
-Що робить `grid-column-start: 2` з елементом сітки?
+What does `grid-column-start: 2` do to a grid item?
 
 #### --distractors--
 
-Змушує його займати 2 колонки.
+Makes it span 2 columns.
 
 ---
 
-Компенсує його на 2 пікселі.
+Offsets it by 2 pixels.
 
 ---
 
-Змушує починатися з другої лінії рядка.
+Makes it start at the second row line.
 
 #### --answer--
 
-Змушує його починатися на другій лінії колонки.
+Makes it start at the second column line.
 
 ### --question--
 
 #### --text--
 
-Яку властивість ви використали б для керування поведінкою переповнення в треках сітки?
+Which property would you use to control overflow behavior in grid tracks?
 
 #### --distractors--
 
@@ -933,7 +933,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Яким буде результат для наступного коду?
+What will be the result for the following code?
 
 ```css
 .container {
@@ -946,25 +946,25 @@ dashedName: quiz-css-grid
 
 #### --distractors--
 
-Контейнер матиме три колонки однакової ширини і два рядки висотою `150px` кожен.
+The container will have three columns of equal width, and two rows with `150px` height each.
 
 ---
 
-Контейнер матиме три колонки, усі шириною `100px`, і два рядки висотою `150px`.
+The container will have three columns, all with `100px` width, and two rows with `150px` height.
 
 ---
 
-Контейнер матиме два рядки, кожен висотою `1fr`.
+The container will have two rows, each with a height of `1fr`.
 
 #### --answer--
 
-Контейнер матиме три колонки: 100px, `1fr` і `2fr` шириною та два рядки: один авто і один висотою `150px`.
+The container will have three columns: 100px, `1fr` and `2fr` wide and two rows: one auto and one with `150px` height.
 
 ### --question--
 
 #### --text--
 
-Як зробити, щоб елемент сітки займав усі доступні рядки?
+How would you make a grid item span all available rows?
 
 #### --distractors--
 
@@ -986,7 +986,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Яка властивість керує вирівнюванням елементів сітки вздовж блочної осі?
+Which property controls the alignment of grid items along the block axis?
 
 #### --distractors--
 
@@ -1008,7 +1008,7 @@ dashedName: quiz-css-grid
 
 #### --text--
 
-Як забезпечити, щоб елемент сітки залишався в першій колонці незалежно від змін сітки?
+How can you ensure a grid item stays in the first column regardless of grid changes?
 
 #### --distractors--
 

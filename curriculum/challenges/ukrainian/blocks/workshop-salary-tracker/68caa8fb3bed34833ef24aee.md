@@ -1,19 +1,19 @@
 ---
 id: 68caa8fb3bed34833ef24aee
-title: Крок 33
+title: Step 33
 challengeType: 20
 dashedName: step-33
 ---
 
 # --description--
 
-Коли рівень змінюється, потрібно також оновити зарплату.
+When the level is modified, you need to update the salary as well.
 
-Перед тим, як встановити `self._level`, встановіть `self._salary` на базову зарплату для нового рівня.
+After setting `self._level`, set `self._salary` to the base salary for the new level.
 
 # --hints--
 
-Ви повинні встановити `self._salary` на базову зарплату для нового рівня.
+You should set `self._salary` to the base salary for the new level.
 
 ```js
 ({ test: () => runPython(`
@@ -58,7 +58,6 @@ class Employee:
         if not isinstance(new_name, str):
             raise TypeError("'name' must be a string.")
         self._name = new_name
-        print(f"'name' updated to '{self.name}'.")
 
     @property
     def level(self):
@@ -70,14 +69,15 @@ class Employee:
             raise TypeError("'level' must be a string.")
         if new_level not in Employee._base_salaries:
             raise ValueError(f"Invalid value '{new_level}' for 'level' attribute.")
-        if hasattr(self, '_level') and new_level == self.level:
-            raise ValueError(f"'{self.level}' is already the selected level.")
-        if hasattr(self, '_level') and Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
-            raise ValueError("Cannot change to lower level.")
+        if hasattr(self, '_level'):
+            if new_level == self.level:
+                raise ValueError(f"'{self.level}' is already the selected level.")
+            if Employee._base_salaries[new_level] < Employee._base_salaries[self.level]:
+                raise ValueError("Cannot change to lower level.")
+        self._level = new_level
 --fcc-editable-region--
         
 --fcc-editable-region--
-        self._level = new_level
 
     @property
     def salary(self):
@@ -85,6 +85,6 @@ class Employee:
 
 charlie_brown = Employee('Charlie Brown', 'trainee')
 print(charlie_brown)
-print(f'Base salary: ${charlie_brown.salary}')
+print(f'Base salary: ${charlie_brown.salary:.2f}')
 
 ```

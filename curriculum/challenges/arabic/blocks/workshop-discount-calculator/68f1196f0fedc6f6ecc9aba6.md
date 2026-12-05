@@ -1,28 +1,28 @@
 ---
 id: 68f1196f0fedc6f6ecc9aba6
-title: الخطوة 4
+title: Step 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-في Python، يشير تلميح نوع الإرجاع إلى نوع القيمة المتوقع إرجاعها من دالة أو طريقة. تفعل ذلك بإضافة `-> return_type` بعد قائمة المعلمات في تعريف الطريقة.
+In Python, a return type hint indicates the expected return type of a function or method. You do this by adding `-> return_type` after the parameter list in the method definition.
 
-إليك مثالًا على طريقة تحتوي على تلميحات لكل من المعلمات ونوع الإرجاع، حيث يكون نوع الإرجاع `bool`:
+Here is an example of a method with both parameter and return type hints whose return type is `bool`:
 
 ```py
 def example_method(self, value: int) -> bool:
     pass
 ```
 
-تلميحات أنواع الإرجاع الأخرى التي قد تستخدمها تشمل `str`، `None`، `float` والمزيد.
+Other return type hints you might use include `str`, `None`, `float` and more.
 
-في الطريقة `__init__` الموجودة، أضف تلميح نوع الإرجاع `None` لأن طريقة `__init__` هي مهيئ ويجب أن تكون قيمة الإرجاع الخاصة بها `None`.
+In the existing `__init__` method, add a return type hint of `None` since the `__init__` method is an initializer whose return value must be `None`.
 
 # --hints--
 
-يجب أن تحتوي طريقتك `__init__` على تلميح نوع إرجاع `None`.
+Your `__init__` method should have a return type hint of `None`.
 
 ```js
 ({
@@ -43,5 +43,5 @@ class Product:
         self.price = price
 
     def __str__(self):
-        return f'{self.name} - ${self.price}'
+        return f'{self.name} - ${self.price:.2f}'
 ```
