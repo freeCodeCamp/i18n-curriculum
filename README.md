@@ -1,7 +1,21 @@
-# FreeCodeCamp Curriculum Translations
+# freeCodeCamp curriculum translations
 
-This repository holds the translations for freeCodeCamp's curriculum. It's designed to be used as a submodule of the main freeCodeCamp repo.
+This repository holds the translations of the freeCodeCamp curriculum. The [freeCodeCamp repository](https://github.com/freeCodeCamp/freeCodeCamp) uses it as the `curriculum/i18n-curriculum` submodule.
 
-The "Download i18n Curriculum" and "Merge curriculum updates and update i18n-curriculum submodule" actions run automically. They download the curriculum from crowdin, make a PR to this repo with the updates, merge the PR, and then create a PR to the freeCodeCamp repo to update the submodule.
+## GHA workflows
 
-You can also run the [Update i18n-curriculum submodule action](https://github.com/freeCodeCamp/i18n-curriculum/actions/workflows/update-submodule.yml) manually to update the freeCodeCamp repo to the latest version of this submodule.
+### Sync i18n with English curriculum
+
+The [Sync curriculum with freeCodeCamp main](https://github.com/freeCodeCamp/i18n-curriculum/actions/workflows/sync-curriculum-with-fcc-main.yml) workflow copies English challenge changes from freeCodeCamp `main` into every locale. It then opens and merges a pull request in this repository, and runs the Update i18n-curriculum submodule workflow.
+
+Run it manually when an English challenge change on freeCodeCamp `main` needs to reach the locales, such as adding, removing, or reordering steps.
+
+By default, the workflow starts from the last checkpoint: the freeCodeCamp `main` commit in the camperbot commit message of the last merged sync pull request.
+
+To start from a different `main` commit, enter its full 40-character SHA in the `english_start_commit` input. Use this when English changes were synced by hand after the last camperbot sync. In that case, the checkpoint in the camperbot commit message is older than the locales.
+
+### Submodule update in freeCodeCamp
+
+The [Update i18n-curriculum submodule](https://github.com/freeCodeCamp/i18n-curriculum/actions/workflows/update-submodule.yml) workflow opens a pull request in freeCodeCamp that updates the `curriculum/i18n-curriculum` submodule to the latest commit in this repository.
+
+The sync workflow runs it automatically after each sync. You can also run it manually whenever you want to bring the latest changes in this repository into freeCodeCamp, such as after merging a translation pull request.
