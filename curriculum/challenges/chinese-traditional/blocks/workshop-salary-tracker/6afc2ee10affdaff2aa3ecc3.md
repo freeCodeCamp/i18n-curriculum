@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: 步驟 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+現在，是時候為 `charlie_brown` 加薪了。在你的程式碼底部，將 `charlie_brown.salary` 設為 `2550.5`。接著，列印 `New salary: $`，後面接著以兩位小數格式顯示的 `charlie_brown` 薪水。
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+完成後，看看終端機。你會看到 `New salary: $2550.50`，而不是 `New salary: $2550.5`，因為 `.2f` 總是顯示兩位小數。
 
-With that, your salary tracker workshop is complete!
+這樣，你的薪資追蹤工作坊就完成了！
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+你應該在程式碼底部將 `charlie_brown.salary` 設為 `2550.5`。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+`charlie_brown` 的薪資在層級變更為 `junior` 後應該是 `2550.5`。
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+在設定完後，你應該列印 `New salary: $`，後面接著以兩位小數格式顯示的 `charlie_brown` 薪水。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

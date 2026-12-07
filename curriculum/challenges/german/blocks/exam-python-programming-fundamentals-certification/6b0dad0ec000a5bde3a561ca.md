@@ -1,6 +1,6 @@
 ---
 id: 6b0dad0ec000a5bde3a561ca
-title: Python Programming Fundamentals Certification Exam
+title: Zertifizierungsprüfung zu den Grundlagen der Python-Programmierung
 challengeType: 30
 isExam: true
 dashedName: exam-python-programming-fundamentals-certification
@@ -8,7 +8,7 @@ dashedName: exam-python-programming-fundamentals-certification
 
 # --description--
 
-Start your exam in the exam environment app.
+Starten Sie Ihre Prüfung in der Prüfungsumgebung-App.
 
 # --instructions--
 

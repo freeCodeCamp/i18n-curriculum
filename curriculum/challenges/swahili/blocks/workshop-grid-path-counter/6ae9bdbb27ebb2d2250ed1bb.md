@@ -1,19 +1,19 @@
 ---
 id: 6ae9bdbb27ebb2d2250ed1bb
-title: Step 4
+title: Hatua 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-You'll also need a floor with no boxes, so you can compare results.
+Pia utahitaji sakafu isiyo na masanduku, ili uweze kulinganisha matokeo.
 
-Below `warehouse`, create a variable named `open_floor` that holds four rows of four `0` values each.
+Chini ya `warehouse`, tengeneza kigezo kinachoitwa `open_floor` kinachoshikilia safu nne za thamani nne za `0` kila moja.
 
 # --hints--
 
-You should have a variable named `open_floor`.
+Unapaswa kuwa na kigezo kinachoitwa `open_floor`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a variable named `open_floor`.
 })
 ```
 
-Your `open_floor` variable should have four rows of four `0` values each.
+Kigezo chako cha `open_floor` kinapaswa kuwa na safu nne za thamani nne za `0` kila moja.
 
 ```js
 ({
@@ -36,7 +36,7 @@ Your `open_floor` variable should have four rows of four `0` values each.
 })
 ```
 
-Your `open_floor` variable should contain only `0` values.
+Kigezo chako cha `open_floor` kinapaswa kuwa na thamani za `0` pekee.
 
 ```js
 ({

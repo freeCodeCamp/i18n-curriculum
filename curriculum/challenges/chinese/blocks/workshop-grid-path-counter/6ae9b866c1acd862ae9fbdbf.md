@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: 第 1 步
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+在本次工作坊中，你将构建一个网格路径计数器。
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+首先创建一个名为 `warehouse` 的变量，并赋值为空列表。
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+这个列表表现仓库地面为一个网格。列表中的每一项都是一个表现行的列表。
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+每一行包含数字，其中 `0` 表示开放的平方，`1` 表示被箱子阻挡且路径无法通过的平方。
 
 # --hints--
 
-You should have a variable named `warehouse`.
+你应该有一个名为 `warehouse` 的变量。
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+你的 `warehouse` 变量应该是一个空列表。
 
 ```js
 ({

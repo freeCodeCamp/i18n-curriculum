@@ -749,6 +749,12 @@
       "exit-modal-yes": "是，我想離開測驗",
       "exit-modal-no": "否，我想繼續測驗"
     },
+    "exit-project-modal": {
+      "header": "離開此專案？",
+      "body": "離開前請確定你已經儲存程式碼。你確定要離開此專案嗎？",
+      "yes": "離開",
+      "no": "留下"
+    },
     "exam": {
       "qualified": "恭喜，你已完成所有考試資格要求。",
       "not-qualified": "你尚未符合考試資格。請完成以下挑戰以取得資格：",

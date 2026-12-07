@@ -1,19 +1,19 @@
 ---
 id: 6ae9bdbb27ebb2d2250ed1bb
-title: Step 4
+title: Крок 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-You'll also need a floor with no boxes, so you can compare results.
+Вам також знадобиться підлога без блоків, щоб ви могли порівнювати результати.
 
-Below `warehouse`, create a variable named `open_floor` that holds four rows of four `0` values each.
+Під `warehouse` створіть змінну з назвою `open_floor`, яка містить чотири рядки по чотири `0` у кожному.
 
 # --hints--
 
-You should have a variable named `open_floor`.
+У вас має бути змінна з назвою `open_floor`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a variable named `open_floor`.
 })
 ```
 
-Your `open_floor` variable should have four rows of four `0` values each.
+Ваша змінна `open_floor` має містити чотири рядки по чотири `0` у кожному.
 
 ```js
 ({
@@ -36,7 +36,7 @@ Your `open_floor` variable should have four rows of four `0` values each.
 })
 ```
 
-Your `open_floor` variable should contain only `0` values.
+Ваша змінна `open_floor` має містити лише `0`.
 
 ```js
 ({

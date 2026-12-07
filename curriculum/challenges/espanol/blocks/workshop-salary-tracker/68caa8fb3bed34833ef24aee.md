@@ -1,19 +1,19 @@
 ---
 id: 68caa8fb3bed34833ef24aee
-title: Step 33
+title: Paso 33
 challengeType: 20
 dashedName: step-33
 ---
 
 # --description--
 
-When the level is modified, you need to update the salary as well.
+Cuando se modifica el nivel, también necesitas actualizar el salario.
 
-After setting `self._level`, set `self._salary` to the base salary for the new level.
+Después de establecer `self._level`, asigna `self._salary` al salario base para el nuevo nivel.
 
 # --hints--
 
-You should set `self._salary` to the base salary for the new level.
+Debes establecer `self._salary` al salario base para el nuevo nivel.
 
 ```js
 ({ test: () => runPython(`

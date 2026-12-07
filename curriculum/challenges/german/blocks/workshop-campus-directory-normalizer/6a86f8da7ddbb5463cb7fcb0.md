@@ -1,17 +1,17 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: Step 50
+title: Schritt 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
+Überprüfen Sie innerhalb der Schleife, ob `programValues[i].room == null` ist. Falls `true`, erhöhen Sie `programsWithoutRooms` um 1.
 
 # --hints--
 
-Your `if` statement should check `programValues[i].room == null`.
+Ihre `if`-Anweisung sollte prüfen, ob `programValues[i].room == null` ist.
 
 ```js
 assert.match(
@@ -20,7 +20,7 @@ assert.match(
 );
 ```
 
-Inside the `if` block, you should increment `programsWithoutRooms`.
+Innerhalb des `if`-Blocks sollten Sie `programsWithoutRooms` erhöhen.
 
 ```js
 assert.match(

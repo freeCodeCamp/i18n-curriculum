@@ -1,17 +1,17 @@
 ---
 id: 6ae9ed17085b9b5bae7bdec9
-title: Step 30
+title: Passaggio 30
 challengeType: 20
 dashedName: step-30
 ---
 
 # --description--
 
-Inside the `else` clause, below `from_left`, store the total for the current square by assigning `from_above + from_left` to `table[r][c]`.
+All'interno della clausola `else`, sotto `from_left`, archivia il totale per la casella corrente assegnando `from_above + from_left` a `table[r][c]`.
 
 # --hints--
 
-You should assign `from_above + from_left` to `table[r][c]`.
+Dovresti assegnare `from_above + from_left` a `table[r][c]`.
 
 ```js
 ({

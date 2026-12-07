@@ -1,24 +1,24 @@
 ---
 id: 6b009970bbf38fae6ceac3cc
-title: Step 4
+title: 4단계
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-To access a value in a dictionary, write the name of the dictionary followed by the key inside square brackets:
+사전에서 값을 접근하려면, 사전 이름 다음에 대괄호 안에 키를 작성하세요:
 
 ```py
 my_dict = {'name': 'Ada', 'age': 36}
 print(my_dict['name'])  # Ada
 ```
 
-Print the value of the `email` key of `contact`.
+`contact`의 `email` 키 값을 출력하세요.
 
 # --hints--
 
-You should print `contact['email']`.
+`contact['email']`을 출력하세요.
 
 ```js
 ({ test: () => runPython(`

@@ -1,17 +1,17 @@
 ---
 id: 6ae9ed17085b9b5bae7bdec9
-title: Step 30
+title: الخطوة 30
 challengeType: 20
 dashedName: step-30
 ---
 
 # --description--
 
-Inside the `else` clause, below `from_left`, store the total for the current square by assigning `from_above + from_left` to `table[r][c]`.
+داخل بند `else`، أسفل `from_left`، خزّن المجموع للمربع الحالي بتعيين `from_above + from_left` إلى `table[r][c]`.
 
 # --hints--
 
-You should assign `from_above + from_left` to `table[r][c]`.
+يجب تعيين `from_above + from_left` إلى `table[r][c]`.
 
 ```js
 ({

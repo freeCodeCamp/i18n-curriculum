@@ -1,19 +1,19 @@
 ---
 id: 6ae8a44f6bba235d1fc5ad4d
-title: Step 9
+title: 9단계
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-A number can't appear twice in the same column either.
+숫자는 같은 열에 두 번 나타날 수 없습니다.
 
-Create a `for` loop that iterates over `range(9)` using `r` as the loop variable. Inside the loop, check if `board[r][col]` is equal to `num`, and return `False` if it is.
+`r`을 반복 변수로 사용하여 `range(9)`를 반복하는 `for` 루프를 만드세요. 루프 안에서 `board[r][col]`이 `num`과 같은지 확인하고 같으면 `False`를 반환하세요.
 
 # --hints--
 
-You should have a `for` loop that iterates over `range(9)` using `r` as the loop variable inside `is_valid`.
+`is_valid` 안에 `r`을 반복 변수로 사용하여 `range(9)`를 반복하는 `for` 루프가 있어야 합니다.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop that iterates over `range(9)` using `r` as the loop
 })
 ```
 
-You should have an `if` statement that checks if `board[r][col] == num` inside your `for` loop.
+`for` 루프 안에 `board[r][col] == num`을 확인하는 `if` 문이 있어야 합니다.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement that checks if `board[r][col] == num` inside y
 })
 ```
 
-You should return `False` inside your `if` statement.
+`False` 문 안에서 `if`를 반환해야 합니다.
 
 ```js
 ({

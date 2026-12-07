@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: Passo 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+Agora, é hora de dar um aumento para `charlie_brown`. No final do seu código, defina `charlie_brown.salary` como `2550.5`. Depois, imprima `New salary: $` seguido do salário de `charlie_brown` formatado com duas casas decimais.
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+Depois disso, dê uma olhada no terminal. Você verá `New salary: $2550.50` em vez de `New salary: $2550.5`, porque `.2f` sempre mostra duas casas decimais.
 
-With that, your salary tracker workshop is complete!
+Com isso, sua oficina de rastreamento de salário está completa!
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+Você deve definir `charlie_brown.salary` como `2550.5` no final do seu código.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+O salário de `charlie_brown` deve ser `2550.5` após a mudança de nível para `junior`.
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+Você deve imprimir `New salary: $` seguido do salário de `charlie_brown` formatado com duas casas decimais depois de defini-lo.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

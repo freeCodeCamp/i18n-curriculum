@@ -1,19 +1,19 @@
 ---
 id: 6ae9bdbb27ebb2d2250ed1bb
-title: Step 4
+title: 4단계
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-You'll also need a floor with no boxes, so you can compare results.
+결과를 비교할 수 있도록 상자가 없는 바닥도 필요합니다.
 
-Below `warehouse`, create a variable named `open_floor` that holds four rows of four `0` values each.
+`warehouse` 아래에 네 줄로 이루어진 각 줄마다 네 개의 `0` 값을 가진 `open_floor`라는 변수를 만드세요.
 
 # --hints--
 
-You should have a variable named `open_floor`.
+`open_floor`라는 변수가 있어야 합니다.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a variable named `open_floor`.
 })
 ```
 
-Your `open_floor` variable should have four rows of four `0` values each.
+`open_floor` 변수는 네 줄로 이루어져 있고 각 줄마다 네 개의 `0` 값을 가져야 합니다.
 
 ```js
 ({
@@ -36,7 +36,7 @@ Your `open_floor` variable should have four rows of four `0` values each.
 })
 ```
 
-Your `open_floor` variable should contain only `0` values.
+`open_floor` 변수에는 오직 `0` 값만 포함되어야 합니다.
 
 ```js
 ({

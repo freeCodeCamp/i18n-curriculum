@@ -1,17 +1,17 @@
 ---
 id: 6ae9ed17085b9b5bae7bdec9
-title: Step 30
+title: Hatua 30
 challengeType: 20
 dashedName: step-30
 ---
 
 # --description--
 
-Inside the `else` clause, below `from_left`, store the total for the current square by assigning `from_above + from_left` to `table[r][c]`.
+Ndani ya kifungu cha `else`, chini ya `from_left`, hifadhi jumla ya mraba wa sasa kwa kuweka thamani ya `from_above + from_left` katika `table[r][c]`.
 
 # --hints--
 
-You should assign `from_above + from_left` to `table[r][c]`.
+Unapaswa kuweka thamani ya `from_above + from_left` katika `table[r][c]`.
 
 ```js
 ({

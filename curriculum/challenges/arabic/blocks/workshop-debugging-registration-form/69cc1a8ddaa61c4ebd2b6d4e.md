@@ -1,21 +1,21 @@
 ---
 id: 69cc1a8ddaa61c4ebd2b6d4e
-title: Step 13
+title: الخطوة 13
 challengeType: 0
 dashedName: step-13
 ---
 
 # --description--
 
-Now that all the input data has been validated, you can store it for further use.
+بما أن جميع بيانات المُدخَل قد تم التحقق منها، يمكنك تخزينها لاستخدامها لاحقًا.
 
-In JavaScript, objects are used to group related data together. In this case, the user's name and age both belong to the same user, so it makes sense to store them in a single object.
+في JavaScript، تُستخدم الكائنات لتجميع البيانات المرتبطة معًا. في هذه الحالة، ينتمي اسم المستخدم وعمره لنفس المستخدم، لذا من المنطقي تخزينهما في كائن واحد.
 
-Inside the `try` block, declare a `const` object called `user` with `name` and `age` as its properties. This way, `user` will only be created upon successful input validation.
+داخل كتلة `try`، أعلن عن كائن `const` يسمى `user` يحتوي على خاصيتي `name` و `age`. بهذه الطريقة، يُنشأ `user` فقط عند نجاح التحقق من المُدخَل.
 
 # --hints--
 
-You should declare `user` as a `const` set to an object, inside the `try` block.
+يجب إعلان `user` كـ `const` مُعيّن لكائن، داخل كتلة `try`.
 
 ```js
 assert.match(
@@ -24,7 +24,7 @@ assert.match(
 );
 ```
 
-Your `user` object should include a `"name"` property with the value of the `name` variable.
+يجب أن يتضمن كائن `user` خاصية `"name"` بقيمة المتغير `name`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)
@@ -39,7 +39,7 @@ const obj = new Function("name", "age", "return " + objectMatch[1])("Alice", "20
 assert.strictEqual(obj.name, "Alice");
 ```
 
-Your `user` object should include an `"age"` property with the value of the `age` variable.
+يجب أن يتضمن كائن `user` خاصية `"age"` بقيمة المتغير `age`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)

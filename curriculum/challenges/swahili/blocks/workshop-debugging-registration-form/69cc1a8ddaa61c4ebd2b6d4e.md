@@ -1,21 +1,21 @@
 ---
 id: 69cc1a8ddaa61c4ebd2b6d4e
-title: Step 13
+title: Hatua 13
 challengeType: 0
 dashedName: step-13
 ---
 
 # --description--
 
-Now that all the input data has been validated, you can store it for further use.
+Sasa baada ya data zote za ingizo kuthibitishwa, unaweza kuzihifadhi kwa matumizi zaidi.
 
-In JavaScript, objects are used to group related data together. In this case, the user's name and age both belong to the same user, so it makes sense to store them in a single object.
+Katika JavaScript, vitu hutumika kuunganisha data zinazohusiana pamoja. Katika kesi hii, jina na umri wa mtumizi wote ni wa mtumizi mmoja, hivyo ni busara kuzihifadhi katika kitu kimoja.
 
-Inside the `try` block, declare a `const` object called `user` with `name` and `age` as its properties. This way, `user` will only be created upon successful input validation.
+Ndani ya sehemu ya `try`, tangaza kitu cha `const` kinachoitwa `user` chenye sifa za `name` na `age`. Kwa njia hii, `user` itaundwa tu baada ya uthibitisho wa ingizo kufanikiwa.
 
 # --hints--
 
-You should declare `user` as a `const` set to an object, inside the `try` block.
+Unapaswa kutangaza `user` kama `const` iliyowekwa kuwa kitu, ndani ya sehemu ya `try`.
 
 ```js
 assert.match(
@@ -24,7 +24,7 @@ assert.match(
 );
 ```
 
-Your `user` object should include a `"name"` property with the value of the `name` variable.
+Kitu chako cha `user` kinapaswa kujumuisha sifa ya `"name"` yenye thamani ya kigezo cha `name`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)
@@ -39,7 +39,7 @@ const obj = new Function("name", "age", "return " + objectMatch[1])("Alice", "20
 assert.strictEqual(obj.name, "Alice");
 ```
 
-Your `user` object should include an `"age"` property with the value of the `age` variable.
+Kitu chako cha `user` kinapaswa kujumuisha sifa ya `"age"` yenye thamani ya kigezo cha `age`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)

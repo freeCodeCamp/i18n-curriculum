@@ -749,6 +749,12 @@
       "exit-modal-yes": "Sim, quero sair do quiz",
       "exit-modal-no": "Não, quero continuar o quiz"
     },
+    "exit-project-modal": {
+      "header": "Sair deste projeto?",
+      "body": "Antes de sair, certifique-se de que salvou seu código. Deseja sair deste projeto?",
+      "yes": "Sair",
+      "no": "Ficar"
+    },
     "exam": {
       "qualified": "Parabéns, você completou todos os requisitos para se qualificar para o exame.",
       "not-qualified": "Você não cumpriu os requisitos para ser elegível ao exame. Para se qualificar, por favor complete os seguintes desafios:",

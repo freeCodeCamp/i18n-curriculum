@@ -1,21 +1,21 @@
 ---
 id: 69cc1a8ddaa61c4ebd2b6d4e
-title: Step 13
+title: Крок 13
 challengeType: 0
 dashedName: step-13
 ---
 
 # --description--
 
-Now that all the input data has been validated, you can store it for further use.
+Тепер, коли всі вхідні дані пройшли валідацію, ви можете зберегти їх для подальшого використання.
 
-In JavaScript, objects are used to group related data together. In this case, the user's name and age both belong to the same user, so it makes sense to store them in a single object.
+В JavaScript об’єкти використовують, щоб групувати пов’язані дані разом. У цьому випадку ім’я та вік користувача належать одному й тому ж користувачу, тому логічно зберігати їх в одному об’єкті.
 
-Inside the `try` block, declare a `const` object called `user` with `name` and `age` as its properties. This way, `user` will only be created upon successful input validation.
+Всередині блоку `try` оголосіть `const` об’єкт з назвою `user` з властивостями `name` та `age`. Таким чином, `user` буде створений лише після успішної валідації вхідних даних.
 
 # --hints--
 
-You should declare `user` as a `const` set to an object, inside the `try` block.
+Ви повинні оголосити `user` як `const`, встановлений в об’єкт, всередині блоку `try`.
 
 ```js
 assert.match(
@@ -24,7 +24,7 @@ assert.match(
 );
 ```
 
-Your `user` object should include a `"name"` property with the value of the `name` variable.
+Ваш об’єкт `user` має містити властивість `"name"` зі значенням змінної `name`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)
@@ -39,7 +39,7 @@ const obj = new Function("name", "age", "return " + objectMatch[1])("Alice", "20
 assert.strictEqual(obj.name, "Alice");
 ```
 
-Your `user` object should include an `"age"` property with the value of the `age` variable.
+Ваш об’єкт `user` має містити властивість `"age"` зі значенням змінної `age`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)

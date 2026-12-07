@@ -1,33 +1,33 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Step 34
+title: الخطوة 34
 challengeType: 20
 dashedName: step-34
 ---
 
 # --description--
 
-It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
+حان الوقت لاختبار الـ setter الجديد. جرّب تعيين قيم غير صالحة مثل سلسلة نصية عشوائية أو المستوى الحالي (`trainee`) إلى `charlie_brown.level` وشاهد رسائل الخطأ في الطرفية.
 
-Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+بعد أن تنتهي من ذلك، احذف الأسطر التي تُرجع أخطاء واضبط `charlie_brown.level` على السلسلة النصية `junior`.
 
-Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
+ثم، اطبع `charlie_brown` مرة أخرى وكما فعلت سابقًا، اطبع `Base salary: $` متبوعًا براتب `charlie_brown` منسقًا إلى منزلتين عشريتين. بهذه الطريقة، يمكنك رؤية المستوى الجديد والراتب الجديد في الطرفية.
 
 # --hints--
 
-You should set `charlie_brown.level` to the string `junior`.
+يجب تعيين `charlie_brown.level` إلى السلسلة النصية `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
 ```
 
-You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+يجب أن تطبع `charlie_brown` بعد تعيين `charlie_brown.level` إلى `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
 ```
 
-You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+يجب أن تطبع `Base salary: $` متبوعًا براتب `charlie_brown` منسقًا إلى منزلتين عشريتين بعد تعيين `charlie_brown.level` إلى `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })

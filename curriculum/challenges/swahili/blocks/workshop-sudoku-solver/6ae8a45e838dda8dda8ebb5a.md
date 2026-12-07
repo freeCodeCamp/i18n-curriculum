@@ -1,19 +1,19 @@
 ---
 id: 6ae8a45e838dda8dda8ebb5a
-title: Step 24
+title: Hatua 24
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to solve the real puzzle. Remove `small_puzzle` and the three calls that use it.
+Sasa ni wakati wa kutatua fumbo halisi. Ondoa `small_puzzle` na wito tatu zinazotumia.
 
-Then, call `print` with the string `Puzzle to solve:`, and call `print_board` with `puzzle`.
+Kisha, fanya wito wa `print` ukiwa na mfuatano wa herufi `Puzzle to solve:`, na fanya wito wa `print_board` ukiwa na `puzzle`.
 
 # --hints--
 
-You should not have `small_puzzle` in your code.
+Haupaswi kuwa na `small_puzzle` katika msimbo wako.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `small_puzzle` in your code.
 })
 ```
 
-You should not call `solve(small_puzzle)`.
+Haupaswi kuita `solve(small_puzzle)`.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should not call `solve(small_puzzle)`.
 })
 ```
 
-You should not call `print_board(small_puzzle)`.
+Haupaswi kuita `print_board(small_puzzle)`.
 
 ```js
 ({
@@ -46,7 +46,7 @@ You should not call `print_board(small_puzzle)`.
 })
 ```
 
-You should call `print('Puzzle to solve:')` before `print_board(puzzle)`.
+Unapaswa kuita `print('Puzzle to solve:')` kabla ya `print_board(puzzle)`.
 
 ```js
 ({

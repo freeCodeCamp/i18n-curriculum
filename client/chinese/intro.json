@@ -5485,6 +5485,12 @@
           "你将创建一个图书馆图书查找应用，并使用 <code>try...catch...finally</code> 块以及 <code>throw</code> 语句来捕获和管理自定义误差。"
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "调试注册表单",
+        "intro": [
+          "在本工作坊中，你将探索浏览器控制台来调试用户注册表单。"
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "调试随机背景色切换器",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "2026 年晚些时候推出",
+        "note": "开发中",
         "intro": [
           "此考试将测试你在之前六个认证中学到的内容。"
         ]
@@ -10504,7 +10510,8 @@
       "完成必修项目并通过考试即可获得 Python 编程基础认证。"
     ],
     "chapters": {
-      "python-programming-fundamentals": "Python 编程基础"
+      "python-programming-fundamentals": "Python 编程基础",
+      "python-programming-fundamentals-certification-exam": "Python 编程基础认证考试"
     },
     "modules": {
       "python-basics": "Python 基础",
@@ -10519,22 +10526,25 @@
       "lab-budget-app": "创建预算应用",
       "python-object-oriented-programming": "面向对象编程（OOP）",
       "lab-polygon-area-calculator": "创建多边形面积计算器",
-      "review-python-programming-fundamentals": "Python 复习"
+      "review-python-programming-fundamentals": "Python 复习",
+      "python-programming-fundamentals-certification-exam": "Python 编程基础认证考试"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "开发中",
+        "intro": [
+          "通过此考试以获得你的 Python 编程基础认证。"
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "创建你的第一个 Python 程序",
+      "workshop-python-photo-gallery": {
+        "title": "创建 Python 照片库",
         "intro": [
-          "在本工作坊中，你将创建你的第一个 Python 程序。"
+          "在本工作坊中，你将练习使用字串、变量和打印函数，在终端中用 Python 显示照片库。"
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Python 入门",
-        "intro": [
-          "在这些课程中，你将了解 Python 是什么以及其在行业中的常见用途。"
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "理解变量和数据类型",
         "intro": [
           "在这些课程中，你将学习 Python 中的变量和数据类型。"
@@ -10546,8 +10556,8 @@
           "在本工作坊中，你将通过创建和打印简单成绩单的数据来练习使用 Python 的原语数据类型。"
         ]
       },
-      "lecture-introduction-to-python-strings": {
-        "title": "字串入门",
+      "lecture-introduction-to-python-strings-v2": {
+        "title": "字串简介",
         "intro": ["在这些课程中，你将学习 Python 中的字串。"]
       },
       "workshop-employee-profile-generator": {
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "使用字典",
         "intro": ["在这些课程中学习如何使用字典。"]
+      },
+      "workshop-contact-book": {
+        "title": "创建联系人簿",
+        "intro": [
+          "在本工作坊中，你将通过创建一个可以储存、显示、重命名、查找和统计联系人的联系人簿来练习使用字典。"
+        ]
       },
       "lecture-working-with-sets": {
         "title": "使用集合",
@@ -10880,15 +10896,21 @@
           "通过此测验测试你对 Python 面向对象编程的掌握。"
         ]
       },
-      "lab-polygon-area-calculator": {
+      "lab-polygon-area-calculator-v2": {
         "title": "创建多边形面积计算器",
         "intro": [
-          "在本实验中，你将使用面向对象编程计算不同多边形（如正方形和矩形）的面积。"
+          "在本实验中，你将使用面向对象编程计算不同多边形如正方形和矩形的面积。"
         ]
       },
       "review-python": {
         "title": "Python 编程基础复习",
         "intro": ["复习 Python 概念，为即将到来的考试做准备。"]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Python 编程基础认证考试",
+        "intro": [
+          "通过此考试以获得你的 Python 编程基础认证"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "完成必修项目并通过考试，即可获得算法与数据结构认证。"
     ],
     "chapters": {
-      "algorithms-and-data-structures": "算法与数据结构"
+      "algorithms-and-data-structures": "算法与数据结构",
+      "algorithms-and-data-structures-certification-exam": "算法和数据结构认证考试"
     },
     "modules": {
       "python-algorithms": "算法",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "创建油漆桶工具",
       "python-dynamic-programming": "动态规划",
       "lab-knapsack-algorithm": "实现背包算法",
-      "review-python-algorithms-and-data-structures": "算法与数据结构复习"
+      "review-python-algorithms-and-data-structures": "算法与数据结构复习",
+      "algorithms-and-data-structures-certification-exam": "算法和数据结构认证考试"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "2026 年推出",
-        "intro": [
-          "在本实验中，你将创建一个循环队列，这是一种固定大小的队列，可以循环利用空槽。"
-        ]
-      },
       "python-recursion": {
         "intro": [
           "在本模块中，你将学习递归和调用栈在 Python 中的工作原理。"
@@ -10936,6 +10954,12 @@
         "note": "2026 年推出",
         "intro": [
           "在本实验中，你将使用动态规划解决背包问题。"
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "开发中",
+        "intro": [
+          "通过此考试以获得你的算法和数据结构认证"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "在本实验中，你将实现快速排序算法来排序一组整数。"
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "理解回溯算法",
+        "intro": [
+          "在本课中，你将学习回溯算法及其与暴力破解方法的区别。"
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "创建数独解题器",
+        "intro": [
+          "在本工作坊中，你将使用递归和回溯来创建一个解决数独谜题的程序。"
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "复习递归",
         "intro": [
@@ -11207,10 +11243,22 @@
           "在本课中，你将学习动态规划，这是一种通过将复杂问题分解为更简单子问题来高效解决问题的算法技术。"
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "创建网格路径计数器",
+        "intro": [
+          "在本工作坊中，你将使用自顶向下备忘录和自底向上表格法来创建网格路径计数器。"
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "构建第 N 个斐波那契数计算器",
         "intro": [
           "在本实验中，你将使用动态规划方法实现斐波那契数列计算器。"
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "创建班次调度器",
+        "intro": [
+          "在本实验中，你将使用动态规划规划工作班次以获得最高薪酬。"
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "算法和数据结构复习",
         "intro": [
           "复习算法和数据结构概念，为即将到来的考试做准备。"
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "算法和数据结构认证考试",
+        "intro": [
+          "通过此考试以获得你的算法和数据结构认证"
         ]
       }
     }

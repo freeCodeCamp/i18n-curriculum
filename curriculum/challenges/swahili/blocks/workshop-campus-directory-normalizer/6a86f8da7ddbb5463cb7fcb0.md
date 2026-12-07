@@ -1,17 +1,17 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: Step 50
+title: Hatua 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
+Ndani ya mzunguko, hakikisha kama `programValues[i].room == null`. Ikiwa ni `true`, ongeza `programsWithoutRooms` kwa 1.
 
 # --hints--
 
-Your `if` statement should check `programValues[i].room == null`.
+Sentensi yako ya `if` inapaswa kuangalia `programValues[i].room == null`.
 
 ```js
 assert.match(
@@ -20,7 +20,7 @@ assert.match(
 );
 ```
 
-Inside the `if` block, you should increment `programsWithoutRooms`.
+Ndani ya sehemu ya `if`, unapaswa kuongeza `programsWithoutRooms`.
 
 ```js
 assert.match(

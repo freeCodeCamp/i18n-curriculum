@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: Passaggio 5
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+Successivamente, creerai una funzione che conta i percorsi verso qualsiasi quadrato. Un percorso può muoversi solo a destra o verso il basso, quindi può entrare in un quadrato solo dall'alto o da sinistra. Questo significa che il numero di percorsi verso un quadrato è la somma dei percorsi verso il quadrato sopra di esso e quello a sinistra.
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+Per farlo, crea una funzione chiamata `count_paths_top_down` con `grid`, `row` e `col` come parametri. Aggiungi `pass` al suo corpo per ora.
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+Dovresti definire una funzione chiamata `count_paths_top_down`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+La tua funzione `count_paths_top_down` dovrebbe avere `grid`, `row` e `col` come parametri.
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+Dovresti aggiungere `pass` al corpo della tua funzione `count_paths_top_down`.
 
 ```js
 ({

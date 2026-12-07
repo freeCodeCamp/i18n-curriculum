@@ -1,19 +1,19 @@
 ---
 id: 6ae9e3c4e3bebd0cb6f3051f
-title: Step 24
+title: ステップ 24
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to fill `table`.
+今、`table` を埋める時です。
 
-Between the `table` assignment and the `return` statement, add a `for` loop that uses `r` to loop over `range(row + 1)`. Add `pass` to its body for now.
+`table` の代入と `return` 文の間に、`r` を使って `range(row + 1)` を繰り返す `for` ループを追加してください。今はその本体に `pass` を追加してください。
 
 # --hints--
 
-You should have a `for` loop with `r` as the loop variable.
+`r` をループ変数とする `for` ループが必要です。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop with `r` as the loop variable.
 })
 ```
 
-Your `for` loop should iterate over `range(row + 1)`.
+`for` ループは `range(row + 1)` を繰り返す必要があります。
 
 ```js
 ({
@@ -35,7 +35,7 @@ Your `for` loop should iterate over `range(row + 1)`.
 })
 ```
 
-Your `for` loop should come after the `table` assignment and before the `return` statement.
+`for` ループは `table` の代入の後、`return` 文の前に置いてください。
 
 ```js
 ({
@@ -49,7 +49,7 @@ Your `for` loop should come after the `table` assignment and before the `return`
 })
 ```
 
-You should add `pass` to the body of your `for` loop.
+`for` ループの本体に `pass` を追加してください。
 
 ```js
 ({

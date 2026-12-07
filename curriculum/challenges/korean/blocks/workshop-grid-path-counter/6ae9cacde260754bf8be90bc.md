@@ -1,19 +1,19 @@
 ---
 id: 6ae9cacde260754bf8be90bc
-title: Step 14
+title: 14단계
 challengeType: 20
 dashedName: step-14
 ---
 
 # --description--
 
-Your function works, but it does a lot of repeated work.
+함수가 작동하지만, 많은 반복 작업을 수행하고 있습니다.
 
-To see that in action, add `print(row, col)` as the first line of the function body and take a look at the terminal.
+이를 확인하려면 함수 본문의 첫 줄에 `print(row, col)`을 추가하고 터미널을 확인하세요.
 
 # --hints--
 
-Your `count_paths_top_down` function should have `print(row, col)` as its first line.
+당신의 `count_paths_top_down` 함수는 첫 줄에 `print(row, col)`을 포함해야 합니다.
 
 ```js
 ({

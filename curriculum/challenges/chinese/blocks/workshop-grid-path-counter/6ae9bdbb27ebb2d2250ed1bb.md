@@ -1,19 +1,19 @@
 ---
 id: 6ae9bdbb27ebb2d2250ed1bb
-title: Step 4
+title: 第 4 步
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-You'll also need a floor with no boxes, so you can compare results.
+你还需要一个没有箱子的地板，这样你才能比较结果。
 
-Below `warehouse`, create a variable named `open_floor` that holds four rows of four `0` values each.
+在 `warehouse` 下面，创建一个名为 `open_floor` 的变量，它包含四行，每行有四个 `0` 值。
 
 # --hints--
 
-You should have a variable named `open_floor`.
+你应该有一个名为 `open_floor` 的变量。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a variable named `open_floor`.
 })
 ```
 
-Your `open_floor` variable should have four rows of four `0` values each.
+你的 `open_floor` 变量应该有四行，每行有四个 `0` 值。
 
 ```js
 ({
@@ -36,7 +36,7 @@ Your `open_floor` variable should have four rows of four `0` values each.
 })
 ```
 
-Your `open_floor` variable should contain only `0` values.
+你的 `open_floor` 变量应该只包含 `0` 值。
 
 ```js
 ({

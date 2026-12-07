@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: Крок 5
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+Далі ви створите функцію, яка рахує шляхи до будь-якої клітинки. Шлях може рухатися лише вправо або вниз, тому він може увійти в клітинку лише зверху або зліва. Це означає, що кількість шляхів до клітинки дорівнює сумі шляхів до клітинки зверху та клітинки зліва.
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+Для цього створіть функцію з назвою `count_paths_top_down` з параметрами `grid`, `row` і `col`. Наразі додайте в її тіло `pass`.
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+Ви повинні визначити функцію з назвою `count_paths_top_down`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+Ваша функція `count_paths_top_down` повинна мати параметри `grid`, `row` і `col`.
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+Ви повинні додати `pass` у тіло вашої функції `count_paths_top_down`.
 
 ```js
 ({

@@ -1,6 +1,6 @@
 ---
 id: 6afece0acf43c38cd39ad715
-title: Build a Polygon Area Calculator
+title: 构建一个多边形面积计算器
 challengeType: 27
 dashedName: build-a-polygon-area-calculator
 saveSubmissionToDB: true
@@ -8,46 +8,46 @@ saveSubmissionToDB: true
 
 # --description--
 
-In this lab, you will use object-oriented programming to create a `Rectangle` class and a `Square` class. The `Square` class should be a subclass of `Rectangle` and inherit its methods and attributes.
+在本实验中，你将使用面向对象编程来创建一个 `Rectangle` 类和一个 `Square` 类。`Square` 类应该是 `Rectangle` 的子类，并继承其方法和属性。
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**目标：**实现以下用户需求并通过所有测试以完成实验。
 
-**User Stories:**
+**用户故事：**
 
-1. You should create a `Rectangle` class.
+1. 你应该创建一个 `Rectangle` 类。
 
-2. When a `Rectangle` object is created, it should be initialized with `width` and `height` properties, backed by `_width` and `_height` attributes. Define getters using `@property` and setters using `@width.setter` and `@height.setter`. Initialize the dimensions through these setters. The class should contain the following properties and method:
+2. 当创建一个 `Rectangle` 对象时，它应该用 `width` 和 `height` 属性初始化，这些属性由 `_width` 和 `_height` 属性支持。使用 `@property` 定义 getter，使用 `@width.setter` 和 `@height.setter` 定义 setter。通过这些 setter 初始化维度。该类应包含以下属性和方法：
 
-    - `width`: Gets or sets the width of the rectangle.
-    - `height`: Gets or sets the height of the rectangle.
-    - `area`: A read-only property defined using `@property` that returns area (\\( \text{width} \times \text{height} \\)).
-    - `perimeter`: A read-only property defined using `@property` that returns perimeter \\( 2(\text{width} + \text{height}) \\).
-    - `diagonal`: A read-only property defined using `@property` that returns diagonal \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
-    - `picture`: A read-only property defined using `@property` that returns a string that represents the shape using lines of `*`. The number of lines should be equal to the height and the number of `*` in each line should be equal to the width. There should be a new line (`\n`) at the end of each line. If the width or height is larger than `50`, this should return the string: `Too big for picture.`
-    - `amount_inside`: A method that takes another shape (square or rectangle) as an argument. Returns the number of times the passed in shape could fit inside the shape (with no rotations). For instance, two squares with sides of `4` could fit inside a rectangle with a width of `4` and a height of `8`.
+    - `width`：获取或设置矩形的宽度。
+    - `height`：获取或设置矩形的高度。
+    - `area`：使用 `@property` 定义的只读属性，返回面积（\\( \text{width} \times \text{height} \\)）。
+    - `perimeter`：使用 `@property` 定义的只读属性，返回周长 \\( 2(\text{width} + \text{height}) \\)。
+    - `diagonal`：使用 `@property` 定义的只读属性，返回对角线长度 \\( \sqrt{\text{width}^2 + \text{height}^2} \\)。
+    - `picture`：使用 `@property` 定义的只读属性，返回一个用 `*` 组成的字符串来表现形状。行数应等于高度，每行的 `*` 数应等于宽度。每行末尾应有换行符（`\n`）。如果宽度或高度大于 `50`，应返回字符串：`Too big for picture.`
+    - `amount_inside`：一个方法，接受另一个形状（正方形或矩形）作为参数。返回传入形状在当前形状内能容纳的次数（不旋转）。例如，两个边长为 `4` 的正方形可以放入宽为 `4` 高为 `8` 的矩形中。
 
-3. If an instance of a `Rectangle` is represented as a string, it should look like: `Rectangle(width=5, height=10)`.
+3. 如果一个 `Rectangle` 的实例表现为字串，它应当看起来像：`Rectangle(width=5, height=10)`。
 
-4. You should create a `Square` class that subclasses `Rectangle`.
-5. When a `Square` object is created, it should be initialized with a single side length. The `__init__` method should call `super().__init__(side, side)` to initialize both dimensions through the `Rectangle` class.
-6. The `Square` class should contain the following properties with getters and setters. The `width` and `height` getters may be reused from `Rectangle` or defined in `Square`:
+4. 你应该创建一个继承自 `Rectangle` 的 `Square` 类。
+5. 当创建一个 `Square` 对象时，它应该用单个边长初始化。`__init__` 方法应调用 `super().__init__(side, side)`，通过 `Rectangle` 类初始化两个维度。
+6. `Square` 类应包含以下带有 getter 和 setter 的属性。`width` 和 `height` 的 getter 可以复用自 `Rectangle`，也可以在 `Square` 中定义：
 
-    - `width`: Returns the width. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
-    - `height`: Returns the height. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
-    - `side`: Returns the current side length. Its setter sets the height and width of the square equal to the side length. Define these using `@property` and `@side.setter`.
+    - `width`：返回宽度。它的 setter 应覆写 `Rectangle` 类的 setter，并将宽度和高度都设置为边长。
+    - `height`：返回高度。它的 setter 应覆写 `Rectangle` 类的 setter，并将宽度和高度都设置为边长。
+    - `side`：返回当前边长。它的 setter 将正方形的高度和宽度都设置为边长。使用 `@property` 和 `@side.setter` 定义这些。
 
-7. The `Square` class should inherit the `Rectangle` class calculation properties and `amount_inside` method.
-8. If an instance of a `Square` is represented as a string, it should look like: `Square(side=9)`.
+7. `Square` 类应继承 `Rectangle` 类的计算属性和 `amount_inside` 方法。
+8. 如果一个 `Square` 实例被表示为字符串，它应显示为：`Square(side=9)`。
 
-9. Dimensions must be positive integers. Apply these rules during construction and assignments to `width`, `height`, or `side`:
+9. 维度必须是正整数。在构造和赋值给 `width`、`height` 或 `side` 时应用以下规则：
 
-    - For values that are not integers, including booleans, raise a `TypeError` with the message `Dimension must be an integer.`
-    - For integers less than or equal to zero, raise a `ValueError` with the message `Dimension must be positive.`
-    - If an update is rejected, leave both existing dimensions unchanged.
+    - 对于非整数值（包括布尔值），抛出带有消息 `Dimension must be an integer.` 的 `TypeError`。
+    - 对于小于或等于零的整数，抛出带有消息 `Dimension must be positive.` 的 `ValueError`。
+    - 如果更新被拒绝，保持两个现有维度不变。
 
-10. Both classes should define `__repr__` methods that return constructor-style representations using the current dimensions. For example, `repr(Rectangle(5, 10))` should return `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
+10. 两个类都应定义 `__repr__` 方法，返回使用当前维度的构造函数风格表示。例如，`repr(Rectangle(5, 10))` 应返回 `Rectangle(5, 10)`，`repr(Square(9))` 应返回 `Square(9)`。
 
-## Usage Example
+## 使用示例
 
 ```py
 rect = Rectangle(10, 5)
@@ -69,7 +69,7 @@ rect.width = 16
 print(rect.amount_inside(sq))
 ```
 
-That code should print:
+该代码应打印：
 
 ```md
 50
@@ -92,7 +92,7 @@ Square(side=4)
 
 # --hints--
 
-You should define a `Rectangle` class.
+你应该定义一个 `Rectangle` 类。
 
 ```js
 ({ test: () => runPython(`
@@ -100,7 +100,7 @@ assert _Node(_code).has_class("Rectangle")
 `) });
 ```
 
-`Rectangle.width` should have a getter decorated with `@property` and a setter decorated with `@width.setter`.
+`Rectangle.width` 应该有一个用 `@property` 装饰的 getter 和一个用 `@width.setter` 装饰的 setter。
 
 ```js
 ({ test: () => runPython(`
@@ -112,7 +112,7 @@ assert Rectangle.width.fget is not None and Rectangle.width.fset is not None
 `) });
 ```
 
-`Rectangle.height` should have a getter decorated with `@property` and a setter decorated with `@height.setter`.
+`Rectangle.height` 应该有一个用 `@property` 装饰的 getter 和一个用 `@height.setter` 装饰的 setter。
 
 ```js
 ({ test: () => runPython(`
@@ -124,7 +124,7 @@ assert Rectangle.height.fget is not None and Rectangle.height.fset is not None
 `) });
 ```
 
-`Rectangle(3, 6)` should initialize `width` and `_width` to `3`, and `height` and `_height` to `6`.
+`Rectangle(3, 6)` 应该将 `width` 和 `_width` 初始化为 `3`，将 `height` 和 `_height` 初始化为 `6`。
 
 ```js
 ({ test: () => runPython(`
@@ -136,7 +136,7 @@ assert (rect.width, rect.height) == (3, 6)
 `) });
 ```
 
-The `Rectangle` constructor should initialize its dimensions through the property setters.
+`Rectangle` 构造函数应通过属性 setter 初始化其维度。
 
 ```js
 ({ test: () => runPython(`
@@ -155,7 +155,7 @@ assert ('width', 3) in rect.calls and ('height', 6) in rect.calls
 `) });
 ```
 
-Assigning `8` to the `width` of `Rectangle(3, 6)` should update `width` and `_width` without changing the other dimension.
+给 `Rectangle(3, 6)` 的 `width` 赋值 `8` 应该更新 `width` 和 `_width`，而不改变另一个维度。
 
 ```js
 ({ test: () => runPython(`
@@ -165,7 +165,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (8, 6, 8, 6)
 `) });
 ```
 
-Assigning `8` to the `height` of `Rectangle(3, 6)` should update `height` and `_height` without changing the other dimension.
+给 `Rectangle(3, 6)` 的 `height` 赋值 `8` 应该更新 `height` 和 `_height`，而不改变另一个维度。
 
 ```js
 ({ test: () => runPython(`
@@ -175,7 +175,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (3, 8, 3, 8)
 `) });
 ```
 
-`Rectangle(3, 6).area` should return `18` and reflect later dimension changes.
+`Rectangle(3, 6).area` 应返回 `18`，并反映后续维度的变化。
 
 ```js
 ({ test: () => runPython(`
@@ -188,7 +188,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).perimeter` should return `18` and reflect later dimension changes.
+`Rectangle(3, 6).perimeter` 应返回 `18`，并反映后续维度的变化。
 
 ```js
 ({ test: () => runPython(`
@@ -201,7 +201,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).diagonal` should return `6.708203932499369` and reflect later dimension changes.
+`Rectangle(3, 6).diagonal` 应返回 `6.708203932499369`，并反映后续维度的变化。
 
 ```js
 ({ test: () => runPython(`
@@ -214,7 +214,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle.area` should be a read-only property defined using `@property`.
+`Rectangle.area` 应是使用 `@property` 定义的只读属性。
 
 ```js
 ({ test: () => runPython(`
@@ -231,7 +231,7 @@ else:
 `) });
 ```
 
-`Rectangle.perimeter` should be a read-only property defined using `@property`.
+`Rectangle.perimeter` 应是使用 `@property` 定义的只读属性。
 
 ```js
 ({ test: () => runPython(`
@@ -248,7 +248,7 @@ else:
 `) });
 ```
 
-`Rectangle.diagonal` should be a read-only property defined using `@property`.
+`Rectangle.diagonal` 应是使用 `@property` 定义的只读属性。
 
 ```js
 ({ test: () => runPython(`
@@ -265,7 +265,7 @@ else:
 `) });
 ```
 
-`Rectangle.picture` should be a read-only property defined using `@property`.
+`Rectangle.picture` 应是使用 `@property` 定义的只读属性。
 
 ```js
 ({ test: () => runPython(`
@@ -282,7 +282,7 @@ else:
 `) });
 ```
 
-`Rectangle(3, 2).picture` should return the string `***\n***\n`.
+`Rectangle(3, 2).picture` 应返回字符串 `***\n***\n`。
 
 ```js
 ({ test: () => runPython(`
@@ -292,7 +292,7 @@ for width, height in [(1, 4), (50, 1), (1, 50), (50, 50)]:
 `) });
 ```
 
-`Rectangle(51, 1).picture` and `Rectangle(1, 51).picture` should return the string `Too big for picture.`
+`Rectangle(51, 1).picture` 和 `Rectangle(1, 51).picture` 应返回字符串 `Too big for picture.`
 
 ```js
 ({ test: () => runPython(`
@@ -301,7 +301,7 @@ for width, height in [(51, 1), (1, 51), (60, 70)]:
 `) });
 ```
 
-`Rectangle(15, 10).amount_inside(Square(5))` should return `6` without rotating either shape.
+`Rectangle(15, 10).amount_inside(Square(5))` 应返回 `6`，且不旋转任一形状。
 
 ```js
 ({ test: () => runPython(`
@@ -309,7 +309,7 @@ assert Rectangle(15, 10).amount_inside(Square(5)) == 6
 `) });
 ```
 
-`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` should return `1` without rotating either shape.
+`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` 应返回 `1`，且不旋转任一形状。
 
 ```js
 ({ test: () => runPython(`
@@ -317,7 +317,7 @@ assert Rectangle(4, 8).amount_inside(Rectangle(3, 6)) == 1
 `) });
 ```
 
-`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` should return `0` without rotating either shape.
+`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` 应返回 `0`，且不旋转任一形状。
 
 ```js
 ({ test: () => runPython(`
@@ -325,7 +325,7 @@ assert Rectangle(2, 3).amount_inside(Rectangle(3, 6)) == 0
 `) });
 ```
 
-`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` should return `0` without rotating either shape.
+`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` 应返回 `0`，且不旋转任一形状。
 
 ```js
 ({ test: () => runPython(`
@@ -333,7 +333,7 @@ assert Rectangle(3, 8).amount_inside(Rectangle(4, 2)) == 0
 `) });
 ```
 
-`Square(8).amount_inside(Rectangle(3, 2))` should return `8` without rotating either shape.
+`Square(8).amount_inside(Rectangle(3, 2))` 应返回 `8`，且不旋转任一形状。
 
 ```js
 ({ test: () => runPython(`
@@ -341,7 +341,7 @@ assert Square(8).amount_inside(Rectangle(3, 2)) == 8
 `) });
 ```
 
-`Square` should inherit from `Rectangle`.
+`Square` 应继承自 `Rectangle`。
 
 ```js
 ({ test: () => runPython(`
@@ -350,7 +350,7 @@ assert issubclass(Square, Rectangle)
 `) });
 ```
 
-`Square(5)` should call `super().__init__(5, 5)` to initialize both dimensions.
+`Square(5)` 应调用 `super().__init__(5, 5)` 来初始化两个维度。
 
 ```js
 ({ test: () => runPython(`
@@ -380,7 +380,7 @@ finally:
 `) });
 ```
 
-`Square.side` should have a getter decorated with `@property` and a setter decorated with `@side.setter`.
+`Square.side` 应有一个用 `@property` 装饰的 getter 和一个用 `@side.setter` 装饰的 setter。
 
 ```js
 ({ test: () => runPython(`
@@ -390,7 +390,7 @@ assert any(method.has_decorators("side.setter") for method in methods)
 `) });
 ```
 
-Assigning `2` to `width` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+给 `Square(5)` 的 `width` 赋值 `2` 应将 `width`、`height` 和 `side` 都设置为 `2`。
 
 ```js
 ({ test: () => runPython(`
@@ -403,7 +403,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Assigning `2` to `height` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+给 `Square(5)` 的 `height` 赋值 `2` 应将 `width`、`height` 和 `side` 都设置为 `2`。
 
 ```js
 ({ test: () => runPython(`
@@ -416,7 +416,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Assigning `2` to `side` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+给 `Square(5)` 的 `side` 赋值 `2` 应将 `width`、`height` 和 `side` 都设置为 `2`。
 
 ```js
 ({ test: () => runPython(`
@@ -429,7 +429,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square` should inherit `area`, `perimeter`, `diagonal`, `picture`, and `amount_inside` from `Rectangle`.
+`Square` 应继承 `Rectangle` 的 `area`、`perimeter`、`diagonal`、`picture` 和 `amount_inside`。
 
 ```js
 ({ test: () => runPython(`
@@ -439,7 +439,7 @@ for name in ['area', 'perimeter', 'diagonal', 'picture', 'amount_inside']:
 `) });
 ```
 
-After setting `Square(5).side` to `2`, its area should be `4`, perimeter `8`, diagonal `2.8284271247461903`, and picture `**\n**\n`.
+将 `Square(5).side` 设置为 `2` 后，其面积应为 `4`，周长为 `8`，对角线为 `2.8284271247461903`，图形为 `**\n**\n`。
 
 ```js
 ({ test: () => runPython(`
@@ -455,7 +455,7 @@ assert Square(51).picture == 'Too big for picture.'
 `) });
 ```
 
-Instantiating `Rectangle` or `Square` with non-integer values should raise a `TypeError` with the message `Dimension must be an integer.`
+用非整数值实例化 `Rectangle` 或 `Square` 应抛出带消息 `Dimension must be an integer.` 的 `TypeError`。
 
 ```js
 ({ test: () => runPython(`
@@ -470,7 +470,7 @@ for value in [1.5, "3", None, True, False]:
 `) });
 ```
 
-Assigning non-integer values to `width`, `height`, or `side` should raise a `TypeError` with the message `Dimension must be an integer.` and leave the dimensions unchanged.
+给 `width`、`height` 或 `side` 赋非整数值应抛出带消息 `Dimension must be an integer.` 的 `TypeError`，且维度保持不变。
 
 ```js
 ({ test: () => runPython(`
@@ -490,7 +490,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-Instantiating `Rectangle` or `Square` with values less than or equal to zero should raise a `ValueError` with the message `Dimension must be positive.`
+用小于或等于零的值实例化 `Rectangle` 或 `Square` 应抛出带消息 `Dimension must be positive.` 的 `ValueError`。
 
 ```js
 ({ test: () => runPython(`
@@ -505,7 +505,7 @@ for value in [0, -1, -10]:
 `) });
 ```
 
-Assigning values less than or equal to zero to `width`, `height`, or `side` should raise a `ValueError` with the message `Dimension must be positive.` and leave the dimensions unchanged.
+给 `width`、`height` 或 `side` 赋小于或等于零的值应抛出带消息 `Dimension must be positive.` 的 `ValueError`，且维度保持不变。
 
 ```js
 ({ test: () => runPython(`
@@ -525,7 +525,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-`str(Rectangle(5, 10))` should return the string `Rectangle(width=5, height=10)`, and `str(Square(9))` should return the string `Square(side=9)`.
+`str(Rectangle(5, 10))` 应返回字符串 `Rectangle(width=5, height=10)`，`str(Square(9))` 应返回字符串 `Square(side=9)`。
 
 ```js
 ({ test: () => runPython(`
@@ -534,7 +534,7 @@ assert str(Square(9)) == 'Square(side=9)'
 `) });
 ```
 
-After dimension updates, `str` should return the string `Rectangle(width=7, height=2)` for a rectangle with width `7` and height `2`, and `Square(side=4)` for a square with side `4`.
+维度更新后，`str` 应返回宽为 `7` 高为 `2` 的矩形字符串 `Rectangle(width=7, height=2)`，以及边长为 `4` 的正方形字符串 `Square(side=4)`。
 
 ```js
 ({ test: () => runPython(`
@@ -547,7 +547,7 @@ assert str(square) == 'Square(side=4)'
 `) });
 ```
 
-`repr(Rectangle(5, 10))` should return the string `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
+`repr(Rectangle(5, 10))` 应返回字符串 `Rectangle(5, 10)`，`repr(Square(9))` 应返回 `Square(9)`。
 
 ```js
 ({ test: () => runPython(`
@@ -556,7 +556,7 @@ assert repr(Square(9)) == 'Square(9)'
 `) });
 ```
 
-After dimension updates, `repr` should return the string `Rectangle(7, 2)` for a rectangle with width `7` and height `2`, and `Square(4)` for a square with side `4`.
+维度更新后，`repr` 应返回宽为 `7` 高为 `2` 的矩形字符串 `Rectangle(7, 2)`，以及边长为 `4` 的正方形字符串 `Square(4)`。
 
 ```js
 ({ test: () => runPython(`

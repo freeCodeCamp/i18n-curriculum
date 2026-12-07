@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: Paso 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+Ahora es momento de darle un aumento a `charlie_brown`. Al final de tu código, asigna `charlie_brown.salary` a `2550.5`. Luego, imprime `New salary: $` seguido del salario de `charlie_brown` formateado con dos decimales.
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+Después de hacer eso, mira la terminal. Verás `New salary: $2550.50` en lugar de `New salary: $2550.5`, porque `.2f` siempre muestra dos decimales.
 
-With that, your salary tracker workshop is complete!
+Con eso, ¡tu taller de seguimiento de salarios está completo!
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+Debes asignar `charlie_brown.salary` a `2550.5` al final de tu código.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+El salario de `charlie_brown` debe ser `2550.5` después de cambiar el nivel a `junior`.
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+Debes imprimir `New salary: $` seguido del salario de `charlie_brown` formateado con dos decimales después de asignarlo.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: 第 5 步
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+接下来，你将创建一个函数来计算到任意平方的路径数。路径只能向右或向下移动，因此只能从上方或左侧进入一个平方。这意味着到某个平方的路径数是到其上方平方和左侧平方路径数的总和。
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+为此，创建一个名为 `count_paths_top_down` 的函数，参数为 `grid`、`row` 和 `col`。暂时在函数体内添加 `pass`。
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+你应该定义一个名为 `count_paths_top_down` 的函数。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+你的 `count_paths_top_down` 函数应包含 `grid`、`row` 和 `col` 作为参数。
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+你应该在 `count_paths_top_down` 函数体内添加 `pass`。
 
 ```js
 ({

@@ -749,6 +749,12 @@
       "exit-modal-yes": "Ja, ich möchte das Quiz verlassen",
       "exit-modal-no": "Nein, ich möchte das Quiz fortsetzen"
     },
+    "exit-project-modal": {
+      "header": "Dieses Projekt verlassen?",
+      "body": "Bevor Sie das Projekt verlassen, stellen Sie sicher, dass Sie Ihren Code gespeichert haben. Möchten Sie dieses Projekt wirklich verlassen?",
+      "yes": "Verlassen",
+      "no": "Bleiben"
+    },
     "exam": {
       "qualified": "Herzlichen Glückwunsch, Sie haben alle Voraussetzungen für die Prüfung erfüllt.",
       "not-qualified": "Sie erfüllen die Voraussetzungen für die Prüfung nicht. Um sich zu qualifizieren, schließen Sie bitte die folgenden Aufgaben ab:",

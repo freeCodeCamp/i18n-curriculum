@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: Hatua 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+Sasa, ni wakati wa kumpa `charlie_brown` ongezeko la mshahara. Chini kabisa ya msimbo wako, weka `charlie_brown.salary` kuwa `2550.5`. Kisha, chapisha `New salary: $` ikifuatiwa na mshahara wa `charlie_brown` uliopangwa kwa sehemu mbili za desimali.
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+Baada ya kufanya hivyo, angalia kwenye terminal. Utaona `New salary: $2550.50` badala ya `New salary: $2550.5`, kwa sababu `.2f` daima huonyesha sehemu mbili za desimali.
 
-With that, your salary tracker workshop is complete!
+Kwa hayo, warsha yako ya kufuatilia mishahara imekamilika!
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+Unapaswa kuweka `charlie_brown.salary` kuwa `2550.5` chini kabisa ya msimbo wako.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+Mshahara wa `charlie_brown` unapaswa kuwa `2550.5` baada ya mabadiliko ya kiwango kuwa `junior`.
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+Unapaswa kuchapisha `New salary: $` ikifuatiwa na mshahara wa `charlie_brown` uliopangwa kwa sehemu mbili za desimali baada ya kuuweka.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

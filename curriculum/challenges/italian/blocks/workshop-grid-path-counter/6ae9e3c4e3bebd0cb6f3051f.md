@@ -1,19 +1,19 @@
 ---
 id: 6ae9e3c4e3bebd0cb6f3051f
-title: Step 24
+title: Passaggio 24
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to fill `table`.
+Ora è il momento di riempire la `table`.
 
-Between the `table` assignment and the `return` statement, add a `for` loop that uses `r` to loop over `range(row + 1)`. Add `pass` to its body for now.
+Tra l'assegnazione di `table` e l'istruzione `return`, aggiungi un `for` loop che usa `r` per iterare su `range(row + 1)`. Aggiungi `pass` al suo corpo per ora.
 
 # --hints--
 
-You should have a `for` loop with `r` as the loop variable.
+Dovresti avere un `for` loop con `r` come variabile del loop.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop with `r` as the loop variable.
 })
 ```
 
-Your `for` loop should iterate over `range(row + 1)`.
+Il tuo `for` loop dovrebbe iterare su `range(row + 1)`.
 
 ```js
 ({
@@ -35,7 +35,7 @@ Your `for` loop should iterate over `range(row + 1)`.
 })
 ```
 
-Your `for` loop should come after the `table` assignment and before the `return` statement.
+Il tuo `for` loop dovrebbe venire dopo l'assegnazione di `table` e prima dell'istruzione `return`.
 
 ```js
 ({
@@ -49,7 +49,7 @@ Your `for` loop should come after the `table` assignment and before the `return`
 })
 ```
 
-You should add `pass` to the body of your `for` loop.
+Dovresti aggiungere `pass` al corpo del tuo `for` loop.
 
 ```js
 ({

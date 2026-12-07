@@ -1,19 +1,19 @@
 ---
 id: 6ae8a44f6bba235d1fc5ad4d
-title: Step 9
+title: ステップ 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-A number can't appear twice in the same column either.
+同じ列に同じ数字が2回現れることもできません。
 
-Create a `for` loop that iterates over `range(9)` using `r` as the loop variable. Inside the loop, check if `board[r][col]` is equal to `num`, and return `False` if it is.
+`r`をループ変数として使い、`range(9)`を反復する`for`ループを作成してください。ループ内で`board[r][col]`が`num`と等しいかどうかを確認し、等しい場合は`False`を返してください。
 
 # --hints--
 
-You should have a `for` loop that iterates over `range(9)` using `r` as the loop variable inside `is_valid`.
+`is_valid`の中に、`r`をループ変数として`range(9)`を反復する`for`ループが必要です。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop that iterates over `range(9)` using `r` as the loop
 })
 ```
 
-You should have an `if` statement that checks if `board[r][col] == num` inside your `for` loop.
+`for`ループの中に、`board[r][col] == num`をチェックする`if`文が必要です。
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement that checks if `board[r][col] == num` inside y
 })
 ```
 
-You should return `False` inside your `if` statement.
+`False` 文の中で `if` を返すべきです。
 
 ```js
 ({

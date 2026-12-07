@@ -1,19 +1,19 @@
 ---
 id: 6ae9e3c4e3bebd0cb6f3051f
-title: Step 24
+title: Hatua 24
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to fill `table`.
+Sasa ni wakati wa kujaza `table`.
 
-Between the `table` assignment and the `return` statement, add a `for` loop that uses `r` to loop over `range(row + 1)`. Add `pass` to its body for now.
+Kati ya mgawo wa thamani wa `table` na usemi wa `return`, ongeza mzunguko wa `for` unaotumia `r` kurudia juu ya `range(row + 1)`. Ongeza `pass` kwenye mwili wake kwa sasa.
 
 # --hints--
 
-You should have a `for` loop with `r` as the loop variable.
+Unapaswa kuwa na mzunguko wa `for` wenye `r` kama kigezo cha mzunguko.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop with `r` as the loop variable.
 })
 ```
 
-Your `for` loop should iterate over `range(row + 1)`.
+Mzunguko wako wa `for` unapaswa kurudia juu ya `range(row + 1)`.
 
 ```js
 ({
@@ -35,7 +35,7 @@ Your `for` loop should iterate over `range(row + 1)`.
 })
 ```
 
-Your `for` loop should come after the `table` assignment and before the `return` statement.
+Mzunguko wako wa `for` unapaswa kuja baada ya mgawo wa thamani wa `table` na kabla ya usemi wa `return`.
 
 ```js
 ({
@@ -49,7 +49,7 @@ Your `for` loop should come after the `table` assignment and before the `return`
 })
 ```
 
-You should add `pass` to the body of your `for` loop.
+Unapaswa kuongeza `pass` kwenye mwili wa mzunguko wako wa `for`.
 
 ```js
 ({

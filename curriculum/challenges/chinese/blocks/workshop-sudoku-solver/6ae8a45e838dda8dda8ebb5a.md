@@ -1,19 +1,19 @@
 ---
 id: 6ae8a45e838dda8dda8ebb5a
-title: Step 24
+title: 步骤 24
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to solve the real puzzle. Remove `small_puzzle` and the three calls that use it.
+现在是解决真正谜题的时候了。移除 `small_puzzle` 以及使用它的三个调用。
 
-Then, call `print` with the string `Puzzle to solve:`, and call `print_board` with `puzzle`.
+然后，调用 `print` 并传入字串 `Puzzle to solve:`，再调用 `print_board` 并传入 `puzzle`。
 
 # --hints--
 
-You should not have `small_puzzle` in your code.
+你的代码中不应该包含 `small_puzzle`。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `small_puzzle` in your code.
 })
 ```
 
-You should not call `solve(small_puzzle)`.
+你不应该调用 `solve(small_puzzle)`。
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should not call `solve(small_puzzle)`.
 })
 ```
 
-You should not call `print_board(small_puzzle)`.
+你不应该调用 `print_board(small_puzzle)`。
 
 ```js
 ({
@@ -46,7 +46,7 @@ You should not call `print_board(small_puzzle)`.
 })
 ```
 
-You should call `print('Puzzle to solve:')` before `print_board(puzzle)`.
+你应该在调用 `print_board(puzzle)` 之前调用 `print('Puzzle to solve:')`。
 
 ```js
 ({

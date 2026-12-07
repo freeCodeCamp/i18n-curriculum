@@ -1,33 +1,33 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Step 34
+title: 步骤 34
 challengeType: 20
 dashedName: step-34
 ---
 
 # --description--
 
-It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
+现在是测试你新建的 setter 的时候了。尝试将无效值，比如随机字串或当前等级（`trainee`），赋值给 `charlie_brown.level`，并在终端查看错误信息。
 
-Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+完成后，删除引发误差的代码行，并将 `charlie_brown.level` 设置为字串 `junior`。
 
-Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
+然后，再次打印 `charlie_brown`，并像之前一样打印 `Base salary: $`，后面跟着格式化为两位小数的 `charlie_brown` 薪水。这样你就能在终端看到新的等级和新的薪水。
 
 # --hints--
 
-You should set `charlie_brown.level` to the string `junior`.
+你应该将 `charlie_brown.level` 设置为字串 `junior`。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
 ```
 
-You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+你应该在将 `charlie_brown.level` 赋值为 `junior` 后打印 `charlie_brown`。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
 ```
 
-You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+你应该在将 `charlie_brown.level` 赋值为 `junior` 后打印 `Base salary: $`，后面跟着格式化为两位小数的 `charlie_brown` 薪水。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })

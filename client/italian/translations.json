@@ -749,6 +749,12 @@
       "exit-modal-yes": "Sì, voglio uscire dal quiz",
       "exit-modal-no": "No, voglio continuare il quiz"
     },
+    "exit-project-modal": {
+      "header": "Lasciare questo progetto?",
+      "body": "Prima di uscire, assicurati di aver salvato il tuo codice. Vuoi lasciare questo progetto?",
+      "yes": "Esci",
+      "no": "Rimani"
+    },
     "exam": {
       "qualified": "Congratulazioni, hai completato tutti i requisiti per qualificarti all'esame.",
       "not-qualified": "Non hai soddisfatto i requisiti per essere idoneo all'esame. Per qualificarti, completa le seguenti sfide:",

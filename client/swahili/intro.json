@@ -5485,6 +5485,12 @@
           "Utajenga programu ya utaftaji wa vitabu vya maktaba na utatumia <code>try...catch...finally</code> pamoja na tamko la <code>throw</code> kushika na kusimamia makosa maalum."
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "Kurekebisha hitilafu kwenye fomu ya usajili",
+        "intro": [
+          "Katika warsha hii, utachunguza konsoli ya kivinjari ili kutafuta makosa kwenye fomu ya usajili wa mtumizi."
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "Rekebisha Hitilafu ya Kubadilisha Rangi ya Mandharinyuma kwa Nasibu",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "Inakuja mwishoni mwa 2026",
+        "note": "Inaendelea kukuzwa",
         "intro": [
           "Mtihani huu utajaribu kile ulichojifunza katika vyeti sita vilivyopita."
         ]
@@ -10504,7 +10510,8 @@
       "Kamilisha miradi inayohitajika na pita mtihani ili kupata Cheti cha Misingi ya Programu ya Python."
     ],
     "chapters": {
-      "python-programming-fundamentals": "Misingi ya programu ya Python"
+      "python-programming-fundamentals": "Misingi ya programu ya Python",
+      "python-programming-fundamentals-certification-exam": "Mtihani wa Cheti cha Misingi ya Programu ya Python"
     },
     "modules": {
       "python-basics": "Misingi ya Python",
@@ -10519,22 +10526,25 @@
       "lab-budget-app": "Jenga Programu ya Bajeti",
       "python-object-oriented-programming": "Uandishi wa programu unaotegemea vitu (OOP)",
       "lab-polygon-area-calculator": "Jenga Kihesabu cha Eneo la Mstatili",
-      "review-python-programming-fundamentals": "Kagua Python"
+      "review-python-programming-fundamentals": "Kagua Python",
+      "python-programming-fundamentals-certification-exam": "Mtihani wa Cheti cha Misingi ya Programu ya Python"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "Inaendelea kukuzwa",
+        "intro": [
+          "Pita mtihani huu ili kupata Cheti chako cha Misingi ya Programu ya Python."
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "Jenga Programu Yako ya Kwanza ya Python",
+      "workshop-python-photo-gallery": {
+        "title": "Jenga maktaba ya picha ya Python",
         "intro": [
-          "Kwa warsha hii, utajenga programu yako ya kwanza kwa Python."
+          "Katika warsha hii, utatumia mfuatano wa herufi, vigezo, na kitendakazi cha chapisha kuonyesha maktaba ya picha kwenye terminal kwa kutumia Python."
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Utangulizi wa Python",
-        "intro": [
-          "Katika mafundisho haya, utajifunza Python ni nini na matumizi yake ya kawaida katika sekta."
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "Kuelewa vigezo na aina za data",
         "intro": [
           "Katika mafundisho haya, utajifunza kuhusu vigezo na aina za data katika Python."
@@ -10546,7 +10556,7 @@
           "Katika warsha hii, utatumia kufanya kazi na aina za data za msingi katika Python kwa kuunda na kuchapisha data kwa kadi rahisi ya ripoti."
         ]
       },
-      "lecture-introduction-to-python-strings": {
+      "lecture-introduction-to-python-strings-v2": {
         "title": "Utangulizi wa mfuatano wa herufi",
         "intro": ["Katika mafundisho haya, utajifunza kuhusu mfuatano wa herufi katika Python."]
       },
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "Kufanya kazi na kamusi",
         "intro": ["Jifunze kuhusu kufanya kazi na kamusi katika mafundisho haya."]
+      },
+      "workshop-contact-book": {
+        "title": "Jenga kitabu cha mawasiliano",
+        "intro": [
+          "Katika warsha hii, utatumia kamusi kwa kujifunza jinsi ya kujenga kitabu cha mawasiliano kinachoweza kuhifadhi, kuonyesha, kubadilisha majina, kutafuta, na kuhesabu mawasiliano."
+        ]
       },
       "lecture-working-with-sets": {
         "title": "Kufanya kazi na seti",
@@ -10880,15 +10896,21 @@
           "Jaribu kile ulichojifunza kuhusu programu ya vitu katika Python kwa jaribio fupi hili."
         ]
       },
-      "lab-polygon-area-calculator": {
-        "title": "Jenga kielekezi cha eneo la mstatili",
+      "lab-polygon-area-calculator-v2": {
+        "title": "Jenga kipimo cha eneo la mstatili",
         "intro": [
-          "Katika maabara hii, utatumia uprogramaji unaozingatia vitu kukokotoa maeneo ya mstatili tofauti kama vile mraba na mstatili."
+          "Katika maabara hii, utatumia programu inayotumia vitu (object-oriented programming) kukokotoa maeneo ya mstatili tofauti kama vile mraba na mstatili."
         ]
       },
       "review-python": {
         "title": "Kagua misingi ya uprogramaji wa Python",
         "intro": ["Kagua dhana za Python kujiandaa kwa mtihani unaokuja."]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Mtihani wa Cheti cha Misingi ya Programu ya Python",
+        "intro": [
+          "Pita mtihani huu ili kupata Cheti chako cha Misingi ya Programu ya Python"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "Kamilisha miradi inayohitajika na pita mtihani kupata Cheti cha Algoriti na Miundo ya Data."
     ],
     "chapters": {
-      "algorithms-and-data-structures": "Algoriti na miundo ya data"
+      "algorithms-and-data-structures": "Algoriti na miundo ya data",
+      "algorithms-and-data-structures-certification-exam": "Mtihani wa Cheti cha Algoriti na Miundo ya Data"
     },
     "modules": {
       "python-algorithms": "Algoriti",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "Jenga chombo cha rangi ya ndoo",
       "python-dynamic-programming": "Programu inayobadilika",
       "lab-knapsack-algorithm": "Tekeleza algoriti ya mkoba",
-      "review-python-algorithms-and-data-structures": "Kagua algoriti na miundo ya data"
+      "review-python-algorithms-and-data-structures": "Kagua algoriti na miundo ya data",
+      "algorithms-and-data-structures-certification-exam": "Mtihani wa Cheti cha Algoriti na Miundo ya Data"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "Inakuja 2026",
-        "intro": [
-          "Katika maabara hii, utajenga foleni mviringo, foleni yenye ukubwa thabiti inayozunguka kutumia tena nafasi tupu."
-        ]
-      },
       "python-recursion": {
         "intro": [
           "Katika moduli hii, utajifunza jinsi kurudia na staki ya wito vinavyofanya kazi katika Python."
@@ -10936,6 +10954,12 @@
         "note": "Inakuja 2026",
         "intro": [
           "Katika maabara hii, utatumia programu inayobadilika kutatua tatizo la mkoba."
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "Inaendelea kukuzwa",
+        "intro": [
+          "Pita mtihani huu ili kupata Cheti chako cha Algoriti na Miundo ya Data"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "Katika maabara hii utatekeleza algoriti ya quicksort kupanga orodha ya nambari kamili."
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "Kuelewa algoriti ya kurudi nyuma",
+        "intro": [
+          "Katika funzo hili, utajifunza kuhusu algoriti ya kurudi nyuma na jinsi inavyotofautiana na mbinu ya nguvu ghafi."
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "Jenga programu ya kutatua Sudoku",
+        "intro": [
+          "Katika warsha hii, utatumia urudiaji na kurudi nyuma kujenga programu inayotatua fumbo la Sudoku."
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "Kagua urudiaji",
         "intro": [
@@ -11207,10 +11243,22 @@
           "Katika funzo hili, utajifunza kuhusu programu ya mabadiliko, mbinu ya algoriti inayotumika kutatua matatizo magumu kwa ufanisi kwa kuyagawa kuwa matatizo madogo rahisi."
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "Jenga kipimo cha njia za gridi",
+        "intro": [
+          "Katika warsha hii, utajenga kipimo cha njia za gridi kwa kutumia mbinu za kumbukumbu ya juu-chini na jedwali la chini-juu."
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "Jenga kalkuleta ya nambari ya Fibonacci ya N",
         "intro": [
           "Katika maabara hii utatekeleza kalkuleta ya mfululizo wa Fibonacci kwa kutumia mbinu ya programu ya mabadiliko."
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "Jenga ratiba ya zamu",
+        "intro": [
+          "Katika maabara hii, utapanga zamu za kufanya kazi ili kupata malipo makubwa zaidi kwa kutumia programu inayobadilika (dynamic programming)."
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "Kagua algoriti na miundo ya data",
         "intro": [
           "Kagua dhana za algoriti na miundo ya data kujiandaa kwa mtihani ujao."
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "Mtihani wa Cheti cha Algoriti na Miundo ya Data",
+        "intro": [
+          "Pita mtihani huu ili kupata Cheti chako cha Algoriti na Miundo ya Data"
         ]
       }
     }

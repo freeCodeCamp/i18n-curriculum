@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: ステップ 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+さて、`charlie_brown`に昇給をしましょう。コードの一番下で、`charlie_brown.salary`を`2550.5`に設定してください。その後、`New salary: $`と続けて、`charlie_brown`の給与を小数点以下2桁でフォーマットして出力してください。
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+それができたら、ターミナルを見てみましょう。`New salary: $2550.5`ではなく、`New salary: $2550.50`と表示されているはずです。これは`.2f`が常に小数点以下2桁を表示するためです。
 
-With that, your salary tracker workshop is complete!
+これで給料トラッカーのワークショップは完了です！
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+コードの一番下で`charlie_brown.salary`を`2550.5`に設定してください。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+`charlie_brown`の給料は`junior`にレベル変更した後、`2550.5`になっているはずです。
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+設定した後に、`New salary: $`と続けて、`charlie_brown`の給与を小数点以下2桁でフォーマットして出力してください。
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

@@ -1,21 +1,21 @@
 ---
 id: 69cc1a8ddaa61c4ebd2b6d4e
-title: Step 13
+title: 第 13 步驟
 challengeType: 0
 dashedName: step-13
 ---
 
 # --description--
 
-Now that all the input data has been validated, you can store it for further use.
+現在所有輸入的資料都已驗證完畢，你可以將它們儲存以供後續使用。
 
-In JavaScript, objects are used to group related data together. In this case, the user's name and age both belong to the same user, so it makes sense to store them in a single object.
+在 JavaScript 中，物件用來將相關的資料群組在一起。在這個例子中，使用者的名字和年齡都屬於同一個使用者，因此將它們存放在同一個物件中是合理的。
 
-Inside the `try` block, declare a `const` object called `user` with `name` and `age` as its properties. This way, `user` will only be created upon successful input validation.
+在 `try` 區塊內，宣告一個名為 `user` 的 `const` 物件，並以 `name` 和 `age` 作為它的屬性。這樣，`user` 只有在輸入驗證成功時才會被建立。
 
 # --hints--
 
-You should declare `user` as a `const` set to an object, inside the `try` block.
+你應該在 `try` 區塊內宣告 `user` 為一個設定為物件的 `const`。
 
 ```js
 assert.match(
@@ -24,7 +24,7 @@ assert.match(
 );
 ```
 
-Your `user` object should include a `"name"` property with the value of the `name` variable.
+你的 `user` 物件應該包含一個 `"name"` 屬性，其值為 `name` 變數的內容。
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)
@@ -39,7 +39,7 @@ const obj = new Function("name", "age", "return " + objectMatch[1])("Alice", "20
 assert.strictEqual(obj.name, "Alice");
 ```
 
-Your `user` object should include an `"age"` property with the value of the `age` variable.
+你的 `user` 物件應該包含一個 `"age"` 屬性，其值為 `age` 變數的內容。
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)

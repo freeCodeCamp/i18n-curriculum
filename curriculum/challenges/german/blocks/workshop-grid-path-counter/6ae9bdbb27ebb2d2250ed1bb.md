@@ -1,19 +1,19 @@
 ---
 id: 6ae9bdbb27ebb2d2250ed1bb
-title: Step 4
+title: Schritt 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-You'll also need a floor with no boxes, so you can compare results.
+Sie benötigen auch einen Boden ohne Kisten, damit Sie die Ergebnisse vergleichen können.
 
-Below `warehouse`, create a variable named `open_floor` that holds four rows of four `0` values each.
+Erstellen Sie unterhalb von `warehouse` eine Variable namens `open_floor`, die vier Reihen mit jeweils vier `0`-Werten enthält.
 
 # --hints--
 
-You should have a variable named `open_floor`.
+Sie sollten eine Variable namens `open_floor` haben.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a variable named `open_floor`.
 })
 ```
 
-Your `open_floor` variable should have four rows of four `0` values each.
+Ihre Variable `open_floor` sollte vier Reihen mit jeweils vier `0`-Werten enthalten.
 
 ```js
 ({
@@ -36,7 +36,7 @@ Your `open_floor` variable should have four rows of four `0` values each.
 })
 ```
 
-Your `open_floor` variable should contain only `0` values.
+Ihre Variable `open_floor` sollte nur `0`-Werte enthalten.
 
 ```js
 ({

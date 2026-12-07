@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: Schritt 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+Jetzt ist es Zeit, `charlie_brown` eine Gehaltserhöhung zu geben. Setzen Sie am Ende Ihres Codes `charlie_brown.salary` auf `2550.5`. Geben Sie dann `New salary: $` gefolgt vom Gehalt von `charlie_brown` aus, formatiert auf zwei Dezimalstellen.
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+Schauen Sie sich danach das Terminal an. Sie sehen `New salary: $2550.50` statt `New salary: $2550.5`, weil `.2f` immer zwei Dezimalstellen anzeigt.
 
-With that, your salary tracker workshop is complete!
+Damit ist Ihr Workshop zum Gehalts-Tracker abgeschlossen!
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+Sie sollten `charlie_brown.salary` am Ende Ihres Codes auf `2550.5` setzen.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+Das Gehalt von `charlie_brown` sollte nach der Änderung des Levels auf `junior` `2550.5` sein.
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+Sie sollten `New salary: $` gefolgt vom Gehalt von `charlie_brown` ausgeben, formatiert auf zwei Dezimalstellen, nachdem Sie es gesetzt haben.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

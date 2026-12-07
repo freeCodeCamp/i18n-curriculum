@@ -1,17 +1,17 @@
 ---
 id: 6ae9ed17085b9b5bae7bdec9
-title: Step 30
+title: ステップ 30
 challengeType: 20
 dashedName: step-30
 ---
 
 # --description--
 
-Inside the `else` clause, below `from_left`, store the total for the current square by assigning `from_above + from_left` to `table[r][c]`.
+`else`節の中で、`from_left`の下に、現在のマスの合計を`from_above + from_left`を`table[r][c]`に代入してストアしてください。
 
 # --hints--
 
-You should assign `from_above + from_left` to `table[r][c]`.
+`from_above + from_left`を`table[r][c]`に代入してください。
 
 ```js
 ({

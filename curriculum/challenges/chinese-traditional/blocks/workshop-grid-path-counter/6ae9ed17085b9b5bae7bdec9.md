@@ -1,17 +1,17 @@
 ---
 id: 6ae9ed17085b9b5bae7bdec9
-title: Step 30
+title: 第 30 步
 challengeType: 20
 dashedName: step-30
 ---
 
 # --description--
 
-Inside the `else` clause, below `from_left`, store the total for the current square by assigning `from_above + from_left` to `table[r][c]`.
+在 `else` 語句內，位於 `from_left` 下面，將目前方格的總和透過指定 `from_above + from_left` 給 `table[r][c]` 來儲存。
 
 # --hints--
 
-You should assign `from_above + from_left` to `table[r][c]`.
+你應該將 `from_above + from_left` 指定給 `table[r][c]`。
 
 ```js
 ({

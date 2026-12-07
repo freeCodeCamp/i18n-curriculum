@@ -1,33 +1,33 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Step 34
+title: Passaggio 34
 challengeType: 20
 dashedName: step-34
 ---
 
 # --description--
 
-It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
+È il momento di testare il tuo nuovo setter. Prova ad assegnare valori non validi come una stringa casuale o il livello attuale (`trainee`) a `charlie_brown.level` e guarda i messaggi di errore nel terminale.
 
-Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+Una volta fatto, rimuovi le righe che generano errori e imposta `charlie_brown.level` sulla stringa `junior`.
 
-Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
+Poi, stampa di nuovo `charlie_brown` e, come hai fatto prima, stampa `Base salary: $` seguito dallo stipendio di `charlie_brown` formattato con due cifre decimali. In questo modo puoi vedere il nuovo livello e il nuovo stipendio nel terminale.
 
 # --hints--
 
-You should set `charlie_brown.level` to the string `junior`.
+Dovresti impostare `charlie_brown.level` sulla stringa `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
 ```
 
-You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+Dovresti stampare `charlie_brown` dopo aver impostato `charlie_brown.level` su `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
 ```
 
-You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+Dovresti stampare `Base salary: $` seguito dallo stipendio di `charlie_brown` formattato con due cifre decimali dopo aver impostato `charlie_brown.level` su `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })

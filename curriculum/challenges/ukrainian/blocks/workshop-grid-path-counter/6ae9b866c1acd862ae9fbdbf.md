@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: Крок 1
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+У цьому практичному занятті ви створите фішку для підрахунку шляхів у сітці.
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+Почніть зі створення змінної з назвою `warehouse` та призначте їй порожній список.
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+Цей список представляє підлогу складу у вигляді сітки. Кожен елемент у ньому буде списком, який представляє рядок.
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+Кожен рядок міститиме числа, де `0` означає відкриту клітинку, а `1` — клітинку, заблоковану блоком, через яку шлях не може проходити.
 
 # --hints--
 
-You should have a variable named `warehouse`.
+У вас має бути змінна з назвою `warehouse`.
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+Ваша змінна `warehouse` має бути порожнім списком.
 
 ```js
 ({

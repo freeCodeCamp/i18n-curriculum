@@ -1,19 +1,19 @@
 ---
 id: 6ae9cacde260754bf8be90bc
-title: Step 14
+title: Passo 14
 challengeType: 20
 dashedName: step-14
 ---
 
 # --description--
 
-Your function works, but it does a lot of repeated work.
+Sua função funciona, mas faz muito trabalho repetido.
 
-To see that in action, add `print(row, col)` as the first line of the function body and take a look at the terminal.
+Para ver isso em ação, adicione `print(row, col)` como a primeira linha do corpo da função e dê uma olhada no terminal.
 
 # --hints--
 
-Your `count_paths_top_down` function should have `print(row, col)` as its first line.
+Sua função `count_paths_top_down` deve ter `print(row, col)` como sua primeira linha.
 
 ```js
 ({
