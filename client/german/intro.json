@@ -5485,6 +5485,12 @@
           "Sie erstellen eine Bibliothekssuche-Anwendung und verwenden <code>try...catch...finally</code>-Blöcke sowie die <code>throw</code>-Anweisung, um benutzerdefinierte Fehler abzufangen und zu verwalten."
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "Debugging eines Registrierungsformulars",
+        "intro": [
+          "In diesem Workshop erkunden Sie die Browser-Konsole, um ein Benutzerregistrierungsformular zu debuggen."
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "Debuggen Sie einen Zufalls-Hintergrundfarbwechsler",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "Verfügbar Ende 2026",
+        "note": "In Entwicklung",
         "intro": [
           "Diese Prüfung testet, was Sie in den vorherigen sechs Zertifizierungen gelernt haben."
         ]
@@ -10504,7 +10510,8 @@
       "Schließen Sie die erforderlichen Projekte ab und bestehen Sie die Prüfung, um die Zertifizierung für Grundlagen der Python-Programmierung zu erhalten."
     ],
     "chapters": {
-      "python-programming-fundamentals": "Grundlagen der Python-Programmierung"
+      "python-programming-fundamentals": "Grundlagen der Python-Programmierung",
+      "python-programming-fundamentals-certification-exam": "Prüfung zur Zertifizierung in den Grundlagen der Python-Programmierung"
     },
     "modules": {
       "python-basics": "Python-Grundlagen",
@@ -10519,22 +10526,25 @@
       "lab-budget-app": "Erstellen Sie eine Budget-App",
       "python-object-oriented-programming": "Objektorientierte Programmierung (OOP)",
       "lab-polygon-area-calculator": "Erstellen Sie einen Polygon-Flächenrechner",
-      "review-python-programming-fundamentals": "Python-Überblick"
+      "review-python-programming-fundamentals": "Python-Überblick",
+      "python-programming-fundamentals-certification-exam": "Prüfung zur Zertifizierung in den Grundlagen der Python-Programmierung"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "In Entwicklung",
+        "intro": [
+          "Bestehen Sie diese Prüfung, um Ihre Zertifizierung in den Grundlagen der Python-Programmierung zu erhalten."
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "Erstellen Sie Ihr erstes Python-Programm",
+      "workshop-python-photo-gallery": {
+        "title": "Erstellen Sie eine Python-Fotogalerie",
         "intro": [
-          "Für diesen Workshop erstellen Sie Ihr erstes Programm in Python."
+          "In diesem Workshop üben Sie den Umgang mit Strings, Variablen und der print-Funktion, um eine Fotogalerie im Terminal mit Python anzuzeigen."
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Einführung in Python",
-        "intro": [
-          "In diesen Lektionen lernen Sie, was Python ist und wie es in der Branche verwendet wird."
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "Variablen und Datentypen verstehen",
         "intro": [
           "In diesen Lektionen lernen Sie Variablen und Datentypen in Python kennen."
@@ -10546,7 +10556,7 @@
           "In diesem Workshop üben Sie den Umgang mit primitiven Datentypen in Python, indem Sie Daten für ein einfaches Zeugnis erstellen und ausgeben."
         ]
       },
-      "lecture-introduction-to-python-strings": {
+      "lecture-introduction-to-python-strings-v2": {
         "title": "Einführung in Strings",
         "intro": ["In diesen Lektionen lernen Sie Strings in Python kennen."]
       },
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "Arbeiten mit Dictionaries",
         "intro": ["Lernen Sie in diesen Lektionen, wie Sie mit Dictionaries arbeiten."]
+      },
+      "workshop-contact-book": {
+        "title": "Erstellen Sie ein Kontaktbuch",
+        "intro": [
+          "In diesem Workshop üben Sie den Umgang mit Dictionaries, indem Sie ein Kontaktbuch erstellen, das Kontakte speichern, anzeigen, umbenennen, suchen und zählen kann."
+        ]
       },
       "lecture-working-with-sets": {
         "title": "Arbeiten mit Sets",
@@ -10880,8 +10896,8 @@
           "Testen Sie Ihr Wissen über objektorientierte Programmierung in Python mit diesem Quiz."
         ]
       },
-      "lab-polygon-area-calculator": {
-        "title": "Erstellen Sie einen Flächenrechner für Polygone",
+      "lab-polygon-area-calculator-v2": {
+        "title": "Erstellen Sie einen Polygon-Flächenrechner",
         "intro": [
           "In diesem Labor verwenden Sie objektorientierte Programmierung, um die Flächen verschiedener Polygone wie Quadrate und Rechtecke zu berechnen."
         ]
@@ -10889,6 +10905,12 @@
       "review-python": {
         "title": "Überblick zu den Grundlagen der Python-Programmierung",
         "intro": ["Wiederholen Sie Python-Konzepte, um sich auf die bevorstehende Prüfung vorzubereiten."]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Prüfung zur Zertifizierung in den Grundlagen der Python-Programmierung",
+        "intro": [
+          "Bestehen Sie diese Prüfung, um Ihre Zertifizierung in den Grundlagen der Python-Programmierung zu erhalten"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "Schließen Sie die erforderlichen Projekte ab und bestehen Sie die Prüfung, um die Zertifizierung für Algorithmen und Datenstrukturen zu erhalten."
     ],
     "chapters": {
-      "algorithms-and-data-structures": "Algorithmen und Datenstrukturen"
+      "algorithms-and-data-structures": "Algorithmen und Datenstrukturen",
+      "algorithms-and-data-structures-certification-exam": "Prüfung zur Zertifizierung in Algorithmen und Datenstrukturen"
     },
     "modules": {
       "python-algorithms": "Algorithmen",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "Erstellen Sie ein Farbeimer-Werkzeug",
       "python-dynamic-programming": "Dynamische Programmierung",
       "lab-knapsack-algorithm": "Implementieren Sie den Rucksack-Algorithmus",
-      "review-python-algorithms-and-data-structures": "Überprüfung von Algorithmen und Datenstrukturen"
+      "review-python-algorithms-and-data-structures": "Überprüfung von Algorithmen und Datenstrukturen",
+      "algorithms-and-data-structures-certification-exam": "Prüfung zur Zertifizierung in Algorithmen und Datenstrukturen"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "Verfügbar ab 2026",
-        "intro": [
-          "In diesem Labor bauen Sie eine zirkuläre Warteschlange, eine Warteschlange mit fester Größe, die sich umschließt, um leere Plätze wiederzuverwenden."
-        ]
-      },
       "python-recursion": {
         "intro": [
           "In diesem Modul lernen Sie, wie Rekursion und der Aufrufstapel in Python funktionieren."
@@ -10936,6 +10954,12 @@
         "note": "Verfügbar ab 2026",
         "intro": [
           "In diesem Labor verwenden Sie dynamische Programmierung, um das Rucksackproblem zu lösen."
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "In Entwicklung",
+        "intro": [
+          "Bestehen Sie diese Prüfung, um Ihre Zertifizierung in Algorithmen und Datenstrukturen zu erhalten"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "In diesem Labor implementieren Sie den Quicksort-Algorithmus, um eine Liste ganzer Zahlen zu sortieren."
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "Backtracking verstehen",
+        "intro": [
+          "In dieser Lektion lernen Sie den Backtracking-Algorithmus kennen und wie er sich vom Brute-Force-Ansatz unterscheidet."
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "Erstellen Sie einen Sudoku-Löser",
+        "intro": [
+          "In diesem Workshop verwenden Sie Rekursion und Backtracking, um ein Programm zu erstellen, das Sudoku-Rätsel löst."
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "Rekursion überprüfen",
         "intro": [
@@ -11207,10 +11243,22 @@
           "In dieser Lektion lernen Sie dynamische Programmierung kennen, eine algorithmische Technik, mit der komplexe Probleme effizient gelöst werden, indem sie in einfachere Teilprobleme zerlegt werden."
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "Erstellen Sie einen Zähler für Gitterwege",
+        "intro": [
+          "In diesem Workshop erstellen Sie einen Zähler für Gitterwege mit sowohl Top-down-Memoisierung als auch Bottom-up-Tabellierung."
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "Erstellen Sie einen Rechner für die n-te Fibonacci-Zahl",
         "intro": [
           "In diesem Labor implementieren Sie einen Fibonacci-Folgen-Rechner mit einem dynamischen Programmieransatz."
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "Erstellen Sie einen Schichtplaner",
+        "intro": [
+          "In diesem Labor planen Sie, welche Schichten Sie arbeiten, um mit dynamischer Programmierung den höchsten Lohn zu erzielen."
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "Überprüfung von Algorithmen und Datenstrukturen",
         "intro": [
           "Überprüfen Sie Konzepte zu Algorithmen und Datenstrukturen, um sich auf die bevorstehende Prüfung vorzubereiten."
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "Prüfung zur Zertifizierung in Algorithmen und Datenstrukturen",
+        "intro": [
+          "Bestehen Sie diese Prüfung, um Ihre Zertifizierung in Algorithmen und Datenstrukturen zu erhalten"
         ]
       }
     }

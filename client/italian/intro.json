@@ -5485,6 +5485,12 @@
           "Costruirai un'applicazione di ricerca libri in biblioteca e userai i blocchi <code>try...catch...finally</code>, insieme all'istruzione <code>throw</code>, per intercettare e gestire errori personalizzati."
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "Eseguire il debug di un modulo di registrazione",
+        "intro": [
+          "In questo workshop esplorerai la console del browser per eseguire il debug di un modulo di registrazione utente."
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "Esegui il debug di un cambiacolori di sfondo casuale",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "In arrivo a fine 2026",
+        "note": "In sviluppo",
         "intro": [
           "Questo esame testerà ciò che hai imparato durante le sei certificazioni precedenti."
         ]
@@ -10504,7 +10510,8 @@
       "Completa i progetti richiesti e supera l'esame per ottenere la certificazione Fondamenti di programmazione Python."
     ],
     "chapters": {
-      "python-programming-fundamentals": "Fondamenti di programmazione Python"
+      "python-programming-fundamentals": "Fondamenti di programmazione Python",
+      "python-programming-fundamentals-certification-exam": "Esame di certificazione sulle basi della programmazione Python"
     },
     "modules": {
       "python-basics": "Basi di Python",
@@ -10519,25 +10526,28 @@
       "lab-budget-app": "Crea un'app per il budget",
       "python-object-oriented-programming": "Programmazione orientata agli oggetti (OOP)",
       "lab-polygon-area-calculator": "Crea un calcolatore dell'area di un poligono",
-      "review-python-programming-fundamentals": "Revisione di Python"
+      "review-python-programming-fundamentals": "Revisione di Python",
+      "python-programming-fundamentals-certification-exam": "Esame di certificazione sulle basi della programmazione Python"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "In sviluppo",
+        "intro": [
+          "Supera questo esame per ottenere la certificazione sulle basi della programmazione Python."
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "Crea il tuo primo programma Python",
+      "workshop-python-photo-gallery": {
+        "title": "Crea una galleria fotografica in Python",
         "intro": [
-          "Per questo workshop costruirai il tuo primo programma in Python."
+          "In questo workshop eserciterai l'uso di stringhe, variabili e della funzione print per mostrare una galleria fotografica nel terminale usando Python."
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Introduzione a Python",
-        "intro": [
-          "In queste lezioni imparerai cos'è Python e i suoi usi comuni nell'industria."
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "Comprendere variabili e tipi di dati",
         "intro": [
-          "In queste lezioni imparerai variabili e tipi di dati in Python."
+          "In queste lezioni imparerai a conoscere variabili e tipi di dati in Python."
         ]
       },
       "workshop-report-card-printer": {
@@ -10546,9 +10556,9 @@
           "In questo workshop praticherai l'uso dei tipi di dati primitivi in Python creando e stampando dati per una semplice pagella."
         ]
       },
-      "lecture-introduction-to-python-strings": {
+      "lecture-introduction-to-python-strings-v2": {
         "title": "Introduzione alle stringhe",
-        "intro": ["In queste lezioni imparerai le stringhe in Python."]
+        "intro": ["In queste lezioni imparerai a conoscere le stringhe in Python."]
       },
       "workshop-employee-profile-generator": {
         "title": "Crea un generatore di profili dipendenti",
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "Lavorare con i dizionari",
         "intro": ["Impara a lavorare con i dizionari in queste lezioni."]
+      },
+      "workshop-contact-book": {
+        "title": "Crea un rubrica",
+        "intro": [
+          "In questo workshop eserciterai l'uso dei dizionari costruendo una rubrica che può salvare, mostrare, rinominare, cercare e contare i contatti."
+        ]
       },
       "lecture-working-with-sets": {
         "title": "Lavorare con gli insiemi",
@@ -10880,15 +10896,21 @@
           "Metti alla prova ciò che hai imparato sulla programmazione orientata agli oggetti in Python con questo quiz."
         ]
       },
-      "lab-polygon-area-calculator": {
+      "lab-polygon-area-calculator-v2": {
         "title": "Crea un calcolatore di area di poligoni",
         "intro": [
-          "In questo laboratorio userai la programmazione orientata agli oggetti per calcolare le aree di diversi poligoni come quadrati e rettangoli."
+          "In questo laboratorio userai la programmazione orientata agli oggetti per calcolare l'area di diversi poligoni come quadrati e rettangoli."
         ]
       },
       "review-python": {
         "title": "Revisione dei fondamenti di programmazione Python",
         "intro": ["Rivedi i concetti di Python per prepararti all'esame imminente."]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Esame di certificazione sulle basi della programmazione Python",
+        "intro": [
+          "Supera questo esame per ottenere la certificazione sulle basi della programmazione Python"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "Completa i progetti richiesti e supera l'esame per ottenere la certificazione in algoritmi e strutture dati."
     ],
     "chapters": {
-      "algorithms-and-data-structures": "Algoritmi e strutture dati"
+      "algorithms-and-data-structures": "Algoritmi e strutture dati",
+      "algorithms-and-data-structures-certification-exam": "Esame di certificazione su algoritmi e strutture dati"
     },
     "modules": {
       "python-algorithms": "Algoritmi",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "Costruisci uno strumento secchiello di vernice",
       "python-dynamic-programming": "Programmazione dinamica",
       "lab-knapsack-algorithm": "Implementa l'algoritmo dello zaino",
-      "review-python-algorithms-and-data-structures": "Revisione di algoritmi e strutture dati"
+      "review-python-algorithms-and-data-structures": "Revisione di algoritmi e strutture dati",
+      "algorithms-and-data-structures-certification-exam": "Esame di certificazione su algoritmi e strutture dati"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "In arrivo nel 2026",
-        "intro": [
-          "In questo laboratorio costruirai una coda circolare, una coda a dimensione fissa che si riavvolge per riutilizzare gli spazi vuoti."
-        ]
-      },
       "python-recursion": {
         "intro": [
           "In questo modulo imparerai come funzionano la ricorsione e lo stack delle chiamate in Python."
@@ -10936,6 +10954,12 @@
         "note": "In arrivo nel 2026",
         "intro": [
           "In questo laboratorio userai la programmazione dinamica per risolvere il problema dello zaino."
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "In sviluppo",
+        "intro": [
+          "Supera questo esame per ottenere la certificazione su algoritmi e strutture dati"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "In questo laboratorio implementerai l'algoritmo quicksort per ordinare una lista di numeri interi."
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "Comprendere il backtracking",
+        "intro": [
+          "In questa lezione imparerai l'algoritmo di backtracking e come si differenzia dall'approccio brute force."
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "Crea un risolutore di Sudoku",
+        "intro": [
+          "In questo workshop userai la ricorsione e il backtracking per costruire un programma che risolve i puzzle Sudoku."
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "Revisione della ricorsione",
         "intro": [
@@ -11207,10 +11243,22 @@
           "In questa lezione imparerai la programmazione dinamica, una tecnica algoritmica usata per risolvere problemi complessi in modo efficiente scomponendoli in sottoproblemi più semplici."
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "Crea un contatore di percorsi in griglia",
+        "intro": [
+          "In questo workshop costruirai un contatore di percorsi in griglia usando sia la memoizzazione top-down sia la tabulazione bottom-up."
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "Costruisci un calcolatore del numero di Fibonacci n-esimo",
         "intro": [
           "In questo laboratorio implementerai un calcolatore della sequenza di Fibonacci usando un approccio di programmazione dinamica."
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "Crea un pianificatore di turni",
+        "intro": [
+          "In questo laboratorio pianificherai quali turni lavorare per guadagnare di più, usando la programmazione dinamica."
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "Revisione di algoritmi e strutture dati",
         "intro": [
           "Rivedi i concetti di algoritmi e strutture dati per prepararti all'esame imminente."
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "Esame di certificazione su algoritmi e strutture dati",
+        "intro": [
+          "Supera questo esame per ottenere la certificazione su algoritmi e strutture dati"
         ]
       }
     }

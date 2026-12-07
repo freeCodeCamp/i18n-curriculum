@@ -1,17 +1,17 @@
 ---
 id: 6ae9edc71b3caca10ba38b7c
-title: Step 31
+title: Passaggio 31
 challengeType: 20
 dashedName: step-31
 ---
 
 # --description--
 
-Print the result of `count_paths_bottom_up(warehouse, 3, 3)`. It should match the top-down answer of `3`.
+Stampa il risultato di `count_paths_bottom_up(warehouse, 3, 3)`. Dovrebbe corrispondere alla risposta top-down di `3`.
 
 # --hints--
 
-You should print `count_paths_bottom_up(warehouse, 3, 3)`.
+Dovresti stampare `count_paths_bottom_up(warehouse, 3, 3)`.
 
 ```js
 ({
@@ -22,7 +22,7 @@ You should print `count_paths_bottom_up(warehouse, 3, 3)`.
 })
 ```
 
-Your terminal should show `3` for `count_paths_bottom_up(warehouse, 3, 3)`.
+Il tuo terminale dovrebbe mostrare `3` per `count_paths_bottom_up(warehouse, 3, 3)`.
 
 ```js
 ({

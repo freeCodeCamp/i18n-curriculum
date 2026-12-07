@@ -1,19 +1,19 @@
 ---
 id: 6ae9cacde260754bf8be90bc
-title: Step 14
+title: ステップ 14
 challengeType: 20
 dashedName: step-14
 ---
 
 # --description--
 
-Your function works, but it does a lot of repeated work.
+関数は動作しますが、多くの繰り返し処理をしています。
 
-To see that in action, add `print(row, col)` as the first line of the function body and take a look at the terminal.
+実際にそれを確認するには、関数本体の最初の行に `print(row, col)` を追加して、ターミナルを見てください。
 
 # --hints--
 
-Your `count_paths_top_down` function should have `print(row, col)` as its first line.
+あなたの `count_paths_top_down` 関数は、最初の行に `print(row, col)` を入れてください。
 
 ```js
 ({

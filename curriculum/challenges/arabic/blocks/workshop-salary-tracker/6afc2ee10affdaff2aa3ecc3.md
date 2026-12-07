@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: الخطوة 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+حان الوقت الآن لمنح `charlie_brown` زيادة في الراتب. في أسفل الكود، عرّف `charlie_brown.salary` بقيمة `2550.5`. ثم اطبع `New salary: $` متبوعًا براتب `charlie_brown` مُنسقًا إلى منزلتين عشريتين.
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+بعد ذلك، ألقِ نظرة على الطرفية. سترى `New salary: $2550.50` بدلًا من `New salary: $2550.5`، لأن `.2f` يعرض دائمًا منزلتين عشريتين.
 
-With that, your salary tracker workshop is complete!
+بهذا، تكتمل ورشة عمل متتبع الراتب الخاصة بك!
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+يجب أن تعرّف `charlie_brown.salary` بقيمة `2550.5` في أسفل الكود الخاص بك.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+يجب أن يكون راتب `charlie_brown` هو `2550.5` بعد تغيير المستوى إلى `junior`.
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+يجب أن تطبع `New salary: $` متبوعًا براتب `charlie_brown` مُنسقًا إلى منزلتين عشريتين بعد تعيينه.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

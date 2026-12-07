@@ -1,17 +1,17 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: Step 50
+title: 50단계
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
+루프 안에서 `programValues[i].room == null`인지 확인하세요. 만약 `true`라면, `programsWithoutRooms`를 1만큼 증가시키세요.
 
 # --hints--
 
-Your `if` statement should check `programValues[i].room == null`.
+`if` 문은 `programValues[i].room == null`을 확인해야 합니다.
 
 ```js
 assert.match(
@@ -20,7 +20,7 @@ assert.match(
 );
 ```
 
-Inside the `if` block, you should increment `programsWithoutRooms`.
+`if` 블록 안에서 `programsWithoutRooms`를 증가시키세요.
 
 ```js
 assert.match(

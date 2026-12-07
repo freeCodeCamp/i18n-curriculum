@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: Hatua 5
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+Ifuatayo, utaunda kitendakazi kinachohesabu njia za kufikia mraba wowote. Njia inaweza kusogea tu kulia au chini, kwa hivyo inaweza kuingia mraba kutoka juu au kutoka kushoto tu. Hii inamaanisha idadi ya njia za kufikia mraba ni jumla ya njia za kufikia mraba lililopo juu yake na mraba uliopo kushoto yake.
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+Ili kufanya hivi, unda kitendakazi kinachoitwa `count_paths_top_down` chenye `grid`, `row` na `col` kama vigezo. Ongeza `pass` mwilini kwa sasa.
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+Unapaswa kufafanua kitendakazi kinachoitwa `count_paths_top_down`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+Kitendakazi chako cha `count_paths_top_down` kinapaswa kuwa na `grid`, `row` na `col` kama vigezo vyake.
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+Unapaswa kuongeza `pass` mwilini mwa kitendakazi chako cha `count_paths_top_down`.
 
 ```js
 ({

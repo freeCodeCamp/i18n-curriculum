@@ -5485,6 +5485,12 @@
           "도서관 도서 검색 애플리케이션을 만들고 <code>try...catch...finally</code> 블록과 <code>throw</code> 문을 사용해 사용자 정의 오류를 잡고 관리하세요."
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "등록 양식 디버깅하기",
+        "intro": [
+          "이 워크숍에서는 브라우저 콘솔을 탐색하며 사용자 등록 양식을 디버깅합니다."
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "무작위 배경색 변경기 디버깅하기",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "2026년 말 예정",
+        "note": "개발 중입니다",
         "intro": [
           "이 시험은 이전 여섯 개 인증에서 배운 내용을 평가합니다."
         ]
@@ -10504,7 +10510,8 @@
       "필수 프로젝트를 완료하고 시험에 합격하면 Python 프로그래밍 기초 인증서를 받으세요."
     ],
     "chapters": {
-      "python-programming-fundamentals": "Python 프로그래밍 기초"
+      "python-programming-fundamentals": "Python 프로그래밍 기초",
+      "python-programming-fundamentals-certification-exam": "파이썬 프로그래밍 기초 인증 시험"
     },
     "modules": {
       "python-basics": "Python 기초",
@@ -10519,25 +10526,28 @@
       "lab-budget-app": "예산 앱 만들기",
       "python-object-oriented-programming": "객체지향 프로그래밍 (OOP)",
       "lab-polygon-area-calculator": "다각형 넓이 계산기 만들기",
-      "review-python-programming-fundamentals": "Python 복습"
+      "review-python-programming-fundamentals": "Python 복습",
+      "python-programming-fundamentals-certification-exam": "파이썬 프로그래밍 기초 인증 시험"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "개발 중입니다",
+        "intro": [
+          "이 시험에 합격하면 파이썬 프로그래밍 기초 인증서를 받습니다."
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "첫 Python 프로그램 만들기",
+      "workshop-python-photo-gallery": {
+        "title": "파이썬 사진 갤러리 만들기",
         "intro": [
-          "이 워크숍에서 첫 Python 프로그램을 만드세요."
+          "이 워크숍에서는 문자열, 변수, 출력 함수로 터미널에 사진 갤러리를 표시하는 연습을 합니다."
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Python 소개",
-        "intro": [
-          "이 수업에서 Python이 무엇인지와 업계에서의 일반적인 용도를 배우세요."
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "변수와 데이터 유형 이해하기",
         "intro": [
-          "이 수업에서 Python의 변수와 데이터 유형에 대해 배우세요."
+          "이 수업들에서 파이썬의 변수와 데이터 유형에 대해 배웁니다."
         ]
       },
       "workshop-report-card-printer": {
@@ -10546,9 +10556,9 @@
           "이 워크숍에서 간단한 성적표 데이터를 만들고 출력하며 Python의 원시 데이터 유형을 연습하세요."
         ]
       },
-      "lecture-introduction-to-python-strings": {
+      "lecture-introduction-to-python-strings-v2": {
         "title": "문자열 소개",
-        "intro": ["이 수업에서 Python의 문자열에 대해 배우세요."]
+        "intro": ["이 수업들에서 파이썬의 문자열에 대해 배웁니다."]
       },
       "workshop-employee-profile-generator": {
         "title": "직원 프로필 생성기 만들기",
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "사전 다루기",
         "intro": ["이 수업에서 사전 다루는 법을 배우세요."]
+      },
+      "workshop-contact-book": {
+        "title": "연락처 책 만들기",
+        "intro": [
+          "이 워크숍에서는 연락처를 저장, 표시, 이름 변경, 검색, 개수 세기가 가능한 연락처 책을 만들어 딕셔너리 작업을 연습합니다."
+        ]
       },
       "lecture-working-with-sets": {
         "title": "집합 다루기",
@@ -10880,15 +10896,21 @@
           "이 퀴즈로 Python 객체지향 프로그래밍에 대해 배운 내용을 테스트하세요."
         ]
       },
-      "lab-polygon-area-calculator": {
-        "title": "다각형 면적 계산기 만들기",
+      "lab-polygon-area-calculator-v2": {
+        "title": "다각형 영역 계산기 만들기",
         "intro": [
-          "이 실습에서 객체 지향 프로그래밍을 사용해 정사각형, 직사각형 같은 다양한 다각형의 면적을 계산하세요."
+          "이 실습에서는 객체지향 프로그래밍을 사용해 정사각형과 직사각형 같은 다양한 다각형의 영역을 계산합니다."
         ]
       },
       "review-python": {
         "title": "Python 프로그래밍 기초 복습",
         "intro": ["다가오는 시험을 준비하기 위해 Python 개념을 복습하세요."]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "파이썬 프로그래밍 기초 인증 시험",
+        "intro": [
+          "이 시험에 합격하면 파이썬 프로그래밍 기초 인증서를 받습니다."
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "필수 프로젝트를 완료하고 시험에 합격하면 알고리즘 및 자료 구조 인증서를 받습니다."
     ],
     "chapters": {
-      "algorithms-and-data-structures": "알고리즘 및 자료 구조"
+      "algorithms-and-data-structures": "알고리즘 및 자료 구조",
+      "algorithms-and-data-structures-certification-exam": "알고리즘과 자료 구조 인증 시험"
     },
     "modules": {
       "python-algorithms": "알고리즘",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "페인트 버킷 도구 만들기",
       "python-dynamic-programming": "동적 프로그래밍",
       "lab-knapsack-algorithm": "배낭 문제 알고리즘 구현하기",
-      "review-python-algorithms-and-data-structures": "알고리즘 및 자료 구조 복습"
+      "review-python-algorithms-and-data-structures": "알고리즘 및 자료 구조 복습",
+      "algorithms-and-data-structures-certification-exam": "알고리즘과 자료 구조 인증 시험"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "2026년 출시 예정",
-        "intro": [
-          "이 실습에서는 빈 슬롯을 재사용하기 위해 감싸는 고정 크기 원형 큐를 만듭니다."
-        ]
-      },
       "python-recursion": {
         "intro": [
           "이 모듈에서는 재귀와 호출 스택이 Python에서 어떻게 작동하는지 배웁니다."
@@ -10936,6 +10954,12 @@
         "note": "2026년 출시 예정",
         "intro": [
           "이 실습에서는 동적 프로그래밍을 사용해 배낭 문제를 해결합니다."
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "개발 중입니다",
+        "intro": [
+          "이 시험에 합격하면 알고리즘과 자료 구조 인증서를 받습니다."
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "이 실습에서는 정수 목록을 정렬하기 위해 퀵정렬 알고리즘을 구현합니다."
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "백트래킹 이해하기",
+        "intro": [
+          "이 수업에서는 백트래킹 알고리즘과 무차별 대입법과의 차이를 배웁니다."
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "스도쿠 해결기 만들기",
+        "intro": [
+          "이 워크숍에서는 재귀와 백트래킹을 사용해 스도쿠 퍼즐을 푸는 프로그램을 만듭니다."
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "재귀 복습",
         "intro": [
@@ -11207,10 +11243,22 @@
           "이 수업에서는 복잡한 문제를 더 단순한 하위 문제로 나누어 효율적으로 해결하는 알고리즘 기법인 동적 프로그래밍에 대해 배웁니다."
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "격자 경로 계산기 만들기",
+        "intro": [
+          "이 워크숍에서는 상향식 표와 하향식 메모이제이션을 모두 사용해 격자 경로 계산기를 만듭니다."
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "Nth 피보나치 수 계산기 만들기",
         "intro": [
           "이 실습에서는 동적 프로그래밍 방식을 사용해 피보나치 수열 계산기를 구현합니다."
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "근무 교대 일정표 만들기",
+        "intro": [
+          "이 실습에서는 동적 프로그래밍을 사용해 가장 많은 급여를 받을 수 있는 근무 교대를 계획합니다."
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "알고리즘과 자료 구조 복습",
         "intro": [
           "다가오는 시험을 준비하기 위해 알고리즘과 자료 구조 개념을 복습하세요."
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "알고리즘과 자료 구조 인증 시험",
+        "intro": [
+          "이 시험에 합격하면 알고리즘과 자료 구조 인증서를 받습니다."
         ]
       }
     }

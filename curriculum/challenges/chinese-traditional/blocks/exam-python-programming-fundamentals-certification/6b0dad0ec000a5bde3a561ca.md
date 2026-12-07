@@ -1,6 +1,6 @@
 ---
 id: 6b0dad0ec000a5bde3a561ca
-title: Python Programming Fundamentals Certification Exam
+title: Python 程式設計基礎認證考試
 challengeType: 30
 isExam: true
 dashedName: exam-python-programming-fundamentals-certification
@@ -8,7 +8,7 @@ dashedName: exam-python-programming-fundamentals-certification
 
 # --description--
 
-Start your exam in the exam environment app.
+在考試環境應用程式中開始你的考試。
 
 # --instructions--
 

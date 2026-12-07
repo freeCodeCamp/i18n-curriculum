@@ -1,33 +1,33 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Step 34
+title: Paso 34
 challengeType: 20
 dashedName: step-34
 ---
 
 # --description--
 
-It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
+Es hora de probar tu nuevo setter. Intenta asignar valores inválidos como una cadena aleatoria o el nivel actual (`trainee`) a `charlie_brown.level` y observa los mensajes de error en la terminal.
 
-Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+Una vez que hayas hecho eso, elimina las líneas que generan errores y asigna a `charlie_brown.level` la cadena `junior`.
 
-Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
+Luego, imprime `charlie_brown` de nuevo y, como hiciste antes, imprime `Base salary: $` seguido del salario de `charlie_brown` formateado a dos decimales. Así podrás ver el nuevo nivel y el nuevo salario en la terminal.
 
 # --hints--
 
-You should set `charlie_brown.level` to the string `junior`.
+Debes establecer `charlie_brown.level` en la cadena `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
 ```
 
-You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+Debes imprimir `charlie_brown` después de asignar `charlie_brown.level` a `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
 ```
 
-You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+Debes imprimir `Base salary: $` seguido del salario de `charlie_brown` formateado a dos decimales después de asignar `charlie_brown.level` a `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })

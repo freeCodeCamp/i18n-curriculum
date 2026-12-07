@@ -1,24 +1,24 @@
 ---
 id: 6b009970bbf38fae6ceac3cc
-title: Step 4
+title: Hatua 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-To access a value in a dictionary, write the name of the dictionary followed by the key inside square brackets:
+Ili kupata thamani katika kamusi, andika jina la kamusi ikifuatiwa na ufunguo ndani ya mabano ya mraba:
 
 ```py
 my_dict = {'name': 'Ada', 'age': 36}
 print(my_dict['name'])  # Ada
 ```
 
-Print the value of the `email` key of `contact`.
+Chapisha thamani ya ufunguo wa `email` wa `contact`.
 
 # --hints--
 
-You should print `contact['email']`.
+Unapaswa kuchapisha `contact['email']`.
 
 ```js
 ({ test: () => runPython(`

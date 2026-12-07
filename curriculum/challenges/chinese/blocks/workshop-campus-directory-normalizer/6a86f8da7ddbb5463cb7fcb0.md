@@ -1,17 +1,17 @@
 ---
 id: 6a86f8da7ddbb5463cb7fcb0
-title: Step 50
+title: 步骤 50
 challengeType: 1
 dashedName: step-50
 ---
 
 # --description--
 
-Inside the loop, check if `programValues[i].room == null`. If `true`, increment `programsWithoutRooms` by 1.
+在循环中，查看 `programValues[i].room == null` 是否成立。如果为 `true`，将 `programsWithoutRooms` 增加 1。
 
 # --hints--
 
-Your `if` statement should check `programValues[i].room == null`.
+你的 `if` 语句应该查看 `programValues[i].room == null`。
 
 ```js
 assert.match(
@@ -20,7 +20,7 @@ assert.match(
 );
 ```
 
-Inside the `if` block, you should increment `programsWithoutRooms`.
+在 `if` 块内，你应该增加 `programsWithoutRooms`。
 
 ```js
 assert.match(

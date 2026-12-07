@@ -1,19 +1,19 @@
 ---
 id: 6ae9cacde260754bf8be90bc
-title: Step 14
+title: 步骤14
 challengeType: 20
 dashedName: step-14
 ---
 
 # --description--
 
-Your function works, but it does a lot of repeated work.
+你的函数能正常工作，但它做了很多重复的工作。
 
-To see that in action, add `print(row, col)` as the first line of the function body and take a look at the terminal.
+为了观察这一点，在函数体的第一行添加 `print(row, col)`，然后查看终端。
 
 # --hints--
 
-Your `count_paths_top_down` function should have `print(row, col)` as its first line.
+你的 `count_paths_top_down` 函数应该以 `print(row, col)` 作为第一行。
 
 ```js
 ({

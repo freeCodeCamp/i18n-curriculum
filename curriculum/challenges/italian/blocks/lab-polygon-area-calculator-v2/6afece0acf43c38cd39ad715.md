@@ -1,6 +1,6 @@
 ---
 id: 6afece0acf43c38cd39ad715
-title: Build a Polygon Area Calculator
+title: Costruisci un calcolatore di area di un poligono
 challengeType: 27
 dashedName: build-a-polygon-area-calculator
 saveSubmissionToDB: true
@@ -8,46 +8,46 @@ saveSubmissionToDB: true
 
 # --description--
 
-In this lab, you will use object-oriented programming to create a `Rectangle` class and a `Square` class. The `Square` class should be a subclass of `Rectangle` and inherit its methods and attributes.
+In questo laboratorio userai la programmazione orientata agli oggetti per creare una classe `Rectangle` e una classe `Square`. La classe `Square` dovrebbe essere una sottoclasse di `Rectangle` e ereditare i suoi metodi e attributi.
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**Obiettivo:** Completa le storie utente qui sotto e fai passare tutti i test per completare il laboratorio.
 
-**User Stories:**
+**Storie utente:**
 
-1. You should create a `Rectangle` class.
+1. Dovresti creare una classe `Rectangle`.
 
-2. When a `Rectangle` object is created, it should be initialized with `width` and `height` properties, backed by `_width` and `_height` attributes. Define getters using `@property` and setters using `@width.setter` and `@height.setter`. Initialize the dimensions through these setters. The class should contain the following properties and method:
+2. Quando viene creato un oggetto `Rectangle`, dovrebbe essere inizializzato con le proprietà `width` e `height`, supportate dagli attributi `_width` e `_height`. Definisci i getter usando `@property` e i setter usando `@width.setter` e `@height.setter`. Inizializza le dimensioni tramite questi setter. La classe dovrebbe contenere le seguenti proprietà e metodo:
 
-    - `width`: Gets or sets the width of the rectangle.
-    - `height`: Gets or sets the height of the rectangle.
-    - `area`: A read-only property defined using `@property` that returns area (\\( \text{width} \times \text{height} \\)).
-    - `perimeter`: A read-only property defined using `@property` that returns perimeter \\( 2(\text{width} + \text{height}) \\).
-    - `diagonal`: A read-only property defined using `@property` that returns diagonal \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
-    - `picture`: A read-only property defined using `@property` that returns a string that represents the shape using lines of `*`. The number of lines should be equal to the height and the number of `*` in each line should be equal to the width. There should be a new line (`\n`) at the end of each line. If the width or height is larger than `50`, this should return the string: `Too big for picture.`
-    - `amount_inside`: A method that takes another shape (square or rectangle) as an argument. Returns the number of times the passed in shape could fit inside the shape (with no rotations). For instance, two squares with sides of `4` could fit inside a rectangle with a width of `4` and a height of `8`.
+    - `width`: Ottiene o assegna la larghezza del rettangolo.
+    - `height`: Ottiene o assegna l'altezza del rettangolo.
+    - `area`: Una proprietà di sola lettura definita usando `@property` che restituisce l'area (\\( \text{width} \times \text{height} \\)).
+    - `perimeter`: Una proprietà di sola lettura definita usando `@property` che restituisce il perimetro \\( 2(\text{width} + \text{height}) \\).
+    - `diagonal`: Una proprietà di sola lettura definita usando `@property` che restituisce la diagonale \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
+    - `picture`: Una proprietà di sola lettura definita usando `@property` che restituisce una stringa che rappresenta la forma usando righe di `*`. Il numero di righe deve essere uguale all'altezza e il numero di `*` in ogni riga deve essere uguale alla larghezza. Alla fine di ogni riga deve esserci un a capo (`\n`). Se la larghezza o l'altezza sono maggiori di `50`, deve restituire la stringa: `Too big for picture.`
+    - `amount_inside`: Un metodo che prende un'altra forma (quadrato o rettangolo) come argomento. Restituisce quante volte la forma passata può entrare nella forma (senza rotazioni). Per esempio, due quadrati con lati di `4` possono entrare in un rettangolo con larghezza `4` e altezza `8`.
 
-3. If an instance of a `Rectangle` is represented as a string, it should look like: `Rectangle(width=5, height=10)`.
+3. Se un'istanza di `Rectangle` viene rappresentata come stringa, dovrebbe apparire così: `Rectangle(width=5, height=10)`.
 
-4. You should create a `Square` class that subclasses `Rectangle`.
-5. When a `Square` object is created, it should be initialized with a single side length. The `__init__` method should call `super().__init__(side, side)` to initialize both dimensions through the `Rectangle` class.
-6. The `Square` class should contain the following properties with getters and setters. The `width` and `height` getters may be reused from `Rectangle` or defined in `Square`:
+4. Devi creare una classe `Square` che sia sottoclasse di `Rectangle`.
+5. Quando viene creato un oggetto `Square`, deve essere inizializzato con una singola lunghezza del lato. Il metodo `__init__` deve chiamare `super().__init__(side, side)` per inizializzare entrambe le dimensioni tramite la classe `Rectangle`.
+6. La classe `Square` deve contenere le seguenti proprietà con getter e setter. I getter di `width` e `height` possono essere riutilizzati da `Rectangle` o definiti in `Square`:
 
-    - `width`: Returns the width. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
-    - `height`: Returns the height. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
-    - `side`: Returns the current side length. Its setter sets the height and width of the square equal to the side length. Define these using `@property` and `@side.setter`.
+    - `width`: Restituisce la larghezza. Il suo setter deve sovrascrivere il setter della classe `Rectangle` e impostare sia larghezza che altezza alla lunghezza del lato.
+    - `height`: Restituisce l'altezza. Il suo setter deve sovrascrivere il setter della classe `Rectangle` e impostare sia larghezza che altezza alla lunghezza del lato.
+    - `side`: Restituisce la lunghezza attuale del lato. Il suo setter imposta altezza e larghezza del quadrato uguali alla lunghezza del lato. Definisci questi usando `@property` e `@side.setter`.
 
-7. The `Square` class should inherit the `Rectangle` class calculation properties and `amount_inside` method.
-8. If an instance of a `Square` is represented as a string, it should look like: `Square(side=9)`.
+7. La classe `Square` deve ereditare le proprietà di calcolo della classe `Rectangle` e il metodo `amount_inside`.
+8. Se un'istanza di `Square` è rappresentata come stringa, dovrebbe apparire così: `Square(side=9)`.
 
-9. Dimensions must be positive integers. Apply these rules during construction and assignments to `width`, `height`, or `side`:
+9. Le dimensioni devono essere numeri interi positivi. Applica queste regole durante la costruzione e le assegnazioni a `width`, `height` o `side`:
 
-    - For values that are not integers, including booleans, raise a `TypeError` with the message `Dimension must be an integer.`
-    - For integers less than or equal to zero, raise a `ValueError` with the message `Dimension must be positive.`
-    - If an update is rejected, leave both existing dimensions unchanged.
+    - Per valori che non sono numeri interi, inclusi i booleani, solleva un `TypeError` con il messaggio `Dimension must be an integer.`
+    - Per numeri interi minori o uguali a zero, solleva un `ValueError` con il messaggio `Dimension must be positive.`
+    - Se un aggiornamento viene rifiutato, lascia entrambe le dimensioni esistenti invariate.
 
-10. Both classes should define `__repr__` methods that return constructor-style representations using the current dimensions. For example, `repr(Rectangle(5, 10))` should return `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
+10. Entrambe le classi devono definire metodi `__repr__` che restituiscono rappresentazioni in stile costruttore usando le dimensioni correnti. Per esempio, `repr(Rectangle(5, 10))` dovrebbe restituire `Rectangle(5, 10)`, e `repr(Square(9))` dovrebbe restituire `Square(9)`.
 
-## Usage Example
+## Esempio di utilizzo
 
 ```py
 rect = Rectangle(10, 5)
@@ -69,7 +69,7 @@ rect.width = 16
 print(rect.amount_inside(sq))
 ```
 
-That code should print:
+Quel codice dovrebbe stampare:
 
 ```md
 50
@@ -92,7 +92,7 @@ Square(side=4)
 
 # --hints--
 
-You should define a `Rectangle` class.
+Devi definire una classe `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -100,7 +100,7 @@ assert _Node(_code).has_class("Rectangle")
 `) });
 ```
 
-`Rectangle.width` should have a getter decorated with `@property` and a setter decorated with `@width.setter`.
+`Rectangle.width` deve avere un getter decorato con `@property` e un setter decorato con `@width.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -112,7 +112,7 @@ assert Rectangle.width.fget is not None and Rectangle.width.fset is not None
 `) });
 ```
 
-`Rectangle.height` should have a getter decorated with `@property` and a setter decorated with `@height.setter`.
+`Rectangle.height` deve avere un getter decorato con `@property` e un setter decorato con `@height.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -124,7 +124,7 @@ assert Rectangle.height.fget is not None and Rectangle.height.fset is not None
 `) });
 ```
 
-`Rectangle(3, 6)` should initialize `width` and `_width` to `3`, and `height` and `_height` to `6`.
+`Rectangle(3, 6)` deve inizializzare `width` e `_width` a `3`, e `height` e `_height` a `6`.
 
 ```js
 ({ test: () => runPython(`
@@ -136,7 +136,7 @@ assert (rect.width, rect.height) == (3, 6)
 `) });
 ```
 
-The `Rectangle` constructor should initialize its dimensions through the property setters.
+Il costruttore di `Rectangle` deve inizializzare le sue dimensioni tramite i setter delle proprietà.
 
 ```js
 ({ test: () => runPython(`
@@ -155,7 +155,7 @@ assert ('width', 3) in rect.calls and ('height', 6) in rect.calls
 `) });
 ```
 
-Assigning `8` to the `width` of `Rectangle(3, 6)` should update `width` and `_width` without changing the other dimension.
+Assegnare `8` a `width` di `Rectangle(3, 6)` deve aggiornare `width` e `_width` senza modificare l'altra dimensione.
 
 ```js
 ({ test: () => runPython(`
@@ -165,7 +165,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (8, 6, 8, 6)
 `) });
 ```
 
-Assigning `8` to the `height` of `Rectangle(3, 6)` should update `height` and `_height` without changing the other dimension.
+Assegnare `8` a `height` di `Rectangle(3, 6)` deve aggiornare `height` e `_height` senza modificare l'altra dimensione.
 
 ```js
 ({ test: () => runPython(`
@@ -175,7 +175,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (3, 8, 3, 8)
 `) });
 ```
 
-`Rectangle(3, 6).area` should return `18` and reflect later dimension changes.
+`Rectangle(3, 6).area` deve restituire `18` e riflettere eventuali modifiche successive alle dimensioni.
 
 ```js
 ({ test: () => runPython(`
@@ -188,7 +188,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).perimeter` should return `18` and reflect later dimension changes.
+`Rectangle(3, 6).perimeter` deve restituire `18` e riflettere eventuali modifiche successive alle dimensioni.
 
 ```js
 ({ test: () => runPython(`
@@ -201,7 +201,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).diagonal` should return `6.708203932499369` and reflect later dimension changes.
+`Rectangle(3, 6).diagonal` deve restituire `6.708203932499369` e riflettere eventuali modifiche successive alle dimensioni.
 
 ```js
 ({ test: () => runPython(`
@@ -214,7 +214,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle.area` should be a read-only property defined using `@property`.
+`Rectangle.area` deve essere una proprietà di sola lettura definita usando `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -231,7 +231,7 @@ else:
 `) });
 ```
 
-`Rectangle.perimeter` should be a read-only property defined using `@property`.
+`Rectangle.perimeter` deve essere una proprietà di sola lettura definita usando `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -248,7 +248,7 @@ else:
 `) });
 ```
 
-`Rectangle.diagonal` should be a read-only property defined using `@property`.
+`Rectangle.diagonal` deve essere una proprietà di sola lettura definita usando `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -265,7 +265,7 @@ else:
 `) });
 ```
 
-`Rectangle.picture` should be a read-only property defined using `@property`.
+`Rectangle.picture` deve essere una proprietà di sola lettura definita usando `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -282,7 +282,7 @@ else:
 `) });
 ```
 
-`Rectangle(3, 2).picture` should return the string `***\n***\n`.
+`Rectangle(3, 2).picture` deve restituire la stringa `***\n***\n`.
 
 ```js
 ({ test: () => runPython(`
@@ -292,7 +292,7 @@ for width, height in [(1, 4), (50, 1), (1, 50), (50, 50)]:
 `) });
 ```
 
-`Rectangle(51, 1).picture` and `Rectangle(1, 51).picture` should return the string `Too big for picture.`
+`Rectangle(51, 1).picture` e `Rectangle(1, 51).picture` devono restituire la stringa `Too big for picture.`
 
 ```js
 ({ test: () => runPython(`
@@ -301,7 +301,7 @@ for width, height in [(51, 1), (1, 51), (60, 70)]:
 `) });
 ```
 
-`Rectangle(15, 10).amount_inside(Square(5))` should return `6` without rotating either shape.
+`Rectangle(15, 10).amount_inside(Square(5))` deve restituire `6` senza ruotare nessuna delle due forme.
 
 ```js
 ({ test: () => runPython(`
@@ -309,7 +309,7 @@ assert Rectangle(15, 10).amount_inside(Square(5)) == 6
 `) });
 ```
 
-`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` should return `1` without rotating either shape.
+`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` deve restituire `1` senza ruotare nessuna delle due forme.
 
 ```js
 ({ test: () => runPython(`
@@ -317,7 +317,7 @@ assert Rectangle(4, 8).amount_inside(Rectangle(3, 6)) == 1
 `) });
 ```
 
-`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` should return `0` without rotating either shape.
+`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` deve restituire `0` senza ruotare nessuna delle due forme.
 
 ```js
 ({ test: () => runPython(`
@@ -325,7 +325,7 @@ assert Rectangle(2, 3).amount_inside(Rectangle(3, 6)) == 0
 `) });
 ```
 
-`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` should return `0` without rotating either shape.
+`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` deve restituire `0` senza ruotare nessuna delle due forme.
 
 ```js
 ({ test: () => runPython(`
@@ -333,7 +333,7 @@ assert Rectangle(3, 8).amount_inside(Rectangle(4, 2)) == 0
 `) });
 ```
 
-`Square(8).amount_inside(Rectangle(3, 2))` should return `8` without rotating either shape.
+`Square(8).amount_inside(Rectangle(3, 2))` deve restituire `8` senza ruotare nessuna delle due forme.
 
 ```js
 ({ test: () => runPython(`
@@ -341,7 +341,7 @@ assert Square(8).amount_inside(Rectangle(3, 2)) == 8
 `) });
 ```
 
-`Square` should inherit from `Rectangle`.
+`Square` deve ereditare da `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -350,7 +350,7 @@ assert issubclass(Square, Rectangle)
 `) });
 ```
 
-`Square(5)` should call `super().__init__(5, 5)` to initialize both dimensions.
+`Square(5)` deve chiamare `super().__init__(5, 5)` per inizializzare entrambe le dimensioni.
 
 ```js
 ({ test: () => runPython(`
@@ -380,7 +380,7 @@ finally:
 `) });
 ```
 
-`Square.side` should have a getter decorated with `@property` and a setter decorated with `@side.setter`.
+`Square.side` deve avere un getter decorato con `@property` e un setter decorato con `@side.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -390,7 +390,7 @@ assert any(method.has_decorators("side.setter") for method in methods)
 `) });
 ```
 
-Assigning `2` to `width` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+Assegnare `2` a `width` su `Square(5)` deve impostare `width`, `height` e `side` a `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -403,7 +403,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Assigning `2` to `height` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+Assegnare `2` a `height` su `Square(5)` deve impostare `width`, `height` e `side` a `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -416,7 +416,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Assigning `2` to `side` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+Assegnare `2` a `side` su `Square(5)` deve impostare `width`, `height` e `side` a `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -429,7 +429,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square` should inherit `area`, `perimeter`, `diagonal`, `picture`, and `amount_inside` from `Rectangle`.
+`Square` deve ereditare `area`, `perimeter`, `diagonal`, `picture` e `amount_inside` da `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -439,7 +439,7 @@ for name in ['area', 'perimeter', 'diagonal', 'picture', 'amount_inside']:
 `) });
 ```
 
-After setting `Square(5).side` to `2`, its area should be `4`, perimeter `8`, diagonal `2.8284271247461903`, and picture `**\n**\n`.
+Dopo aver impostato `Square(5).side` a `2`, la sua area deve essere `4`, il perimetro `8`, la diagonale `2.8284271247461903` e la picture `**\n**\n`.
 
 ```js
 ({ test: () => runPython(`
@@ -455,7 +455,7 @@ assert Square(51).picture == 'Too big for picture.'
 `) });
 ```
 
-Instantiating `Rectangle` or `Square` with non-integer values should raise a `TypeError` with the message `Dimension must be an integer.`
+Istanziare `Rectangle` o `Square` con valori non interi deve sollevare un `TypeError` con il messaggio `Dimension must be an integer.`
 
 ```js
 ({ test: () => runPython(`
@@ -470,7 +470,7 @@ for value in [1.5, "3", None, True, False]:
 `) });
 ```
 
-Assigning non-integer values to `width`, `height`, or `side` should raise a `TypeError` with the message `Dimension must be an integer.` and leave the dimensions unchanged.
+Assegnare valori non interi a `width`, `height` o `side` deve sollevare un `TypeError` con il messaggio `Dimension must be an integer.` e lasciare invariate le dimensioni.
 
 ```js
 ({ test: () => runPython(`
@@ -490,7 +490,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-Instantiating `Rectangle` or `Square` with values less than or equal to zero should raise a `ValueError` with the message `Dimension must be positive.`
+Istanziare `Rectangle` o `Square` con valori minori o uguali a zero deve sollevare un `ValueError` con il messaggio `Dimension must be positive.`
 
 ```js
 ({ test: () => runPython(`
@@ -505,7 +505,7 @@ for value in [0, -1, -10]:
 `) });
 ```
 
-Assigning values less than or equal to zero to `width`, `height`, or `side` should raise a `ValueError` with the message `Dimension must be positive.` and leave the dimensions unchanged.
+Assegnare valori minori o uguali a zero a `width`, `height` o `side` deve sollevare un `ValueError` con il messaggio `Dimension must be positive.` e lasciare invariate le dimensioni.
 
 ```js
 ({ test: () => runPython(`
@@ -525,7 +525,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-`str(Rectangle(5, 10))` should return the string `Rectangle(width=5, height=10)`, and `str(Square(9))` should return the string `Square(side=9)`.
+`str(Rectangle(5, 10))` deve restituire la stringa `Rectangle(width=5, height=10)`, e `str(Square(9))` deve restituire la stringa `Square(side=9)`.
 
 ```js
 ({ test: () => runPython(`
@@ -534,7 +534,7 @@ assert str(Square(9)) == 'Square(side=9)'
 `) });
 ```
 
-After dimension updates, `str` should return the string `Rectangle(width=7, height=2)` for a rectangle with width `7` and height `2`, and `Square(side=4)` for a square with side `4`.
+Dopo gli aggiornamenti delle dimensioni, `str` deve restituire la stringa `Rectangle(width=7, height=2)` per un rettangolo con larghezza `7` e altezza `2`, e `Square(side=4)` per un quadrato con lato `4`.
 
 ```js
 ({ test: () => runPython(`
@@ -547,7 +547,7 @@ assert str(square) == 'Square(side=4)'
 `) });
 ```
 
-`repr(Rectangle(5, 10))` should return the string `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
+`repr(Rectangle(5, 10))` deve restituire la stringa `Rectangle(5, 10)`, e `repr(Square(9))` deve restituire `Square(9)`.
 
 ```js
 ({ test: () => runPython(`
@@ -556,7 +556,7 @@ assert repr(Square(9)) == 'Square(9)'
 `) });
 ```
 
-After dimension updates, `repr` should return the string `Rectangle(7, 2)` for a rectangle with width `7` and height `2`, and `Square(4)` for a square with side `4`.
+Dopo gli aggiornamenti delle dimensioni, `repr` deve restituire la stringa `Rectangle(7, 2)` per un rettangolo con larghezza `7` e altezza `2`, e `Square(4)` per un quadrato con lato `4`.
 
 ```js
 ({ test: () => runPython(`

@@ -1,19 +1,19 @@
 ---
 id: 6ae8a45e838dda8dda8ebb5a
-title: Step 24
+title: 24단계
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to solve the real puzzle. Remove `small_puzzle` and the three calls that use it.
+이제 진짜 퍼즐을 풀 시간입니다. `small_puzzle`과 그것을 사용하는 세 번의 호출을 제거하세요.
 
-Then, call `print` with the string `Puzzle to solve:`, and call `print_board` with `puzzle`.
+그다음, 문자열 `Puzzle to solve:`를 `print`로 출력하고, `puzzle`을 `print_board`로 출력하세요.
 
 # --hints--
 
-You should not have `small_puzzle` in your code.
+코드에 `small_puzzle`이 없어야 합니다.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `small_puzzle` in your code.
 })
 ```
 
-You should not call `solve(small_puzzle)`.
+`solve(small_puzzle)`를 호출하면 안 됩니다.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should not call `solve(small_puzzle)`.
 })
 ```
 
-You should not call `print_board(small_puzzle)`.
+`print_board(small_puzzle)`를 호출하면 안 됩니다.
 
 ```js
 ({
@@ -46,7 +46,7 @@ You should not call `print_board(small_puzzle)`.
 })
 ```
 
-You should call `print('Puzzle to solve:')` before `print_board(puzzle)`.
+`print_board(puzzle)`를 호출하기 전에 `print('Puzzle to solve:')`를 호출해야 합니다.
 
 ```js
 ({

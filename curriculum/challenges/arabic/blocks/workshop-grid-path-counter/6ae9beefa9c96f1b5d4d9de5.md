@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: الخطوة 5
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+بعد ذلك، ستُنشئ دالة تحسب عدد المسارات إلى أي مربع. يمكن للمسار أن يتحرك فقط إلى اليمين أو إلى الأسفل، لذا يمكنه الدخول إلى المربع فقط من الأعلى أو من اليسار. هذا يعني أن عدد المسارات إلى مربع ما هو مجموع المسارات إلى المربع الذي فوقه والمربع الذي إلى يساره.
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+للقيام بذلك، أنشئ دالة باسم `count_paths_top_down` مع `grid` و`row` و`col` كمعلمات. أضف `pass` إلى جسم الدالة في الوقت الحالي.
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+يجب أن تعرف دالة باسم `count_paths_top_down`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+يجب أن تحتوي دالة `count_paths_top_down` على `grid` و`row` و`col` كمعلمات.
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+يجب أن تضيف `pass` إلى جسم دالة `count_paths_top_down`.
 
 ```js
 ({

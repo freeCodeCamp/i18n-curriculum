@@ -1,19 +1,19 @@
 ---
 id: 6ae9e3c4e3bebd0cb6f3051f
-title: Step 24
+title: 第 24 步
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to fill `table`.
+現在是時候填充 `table` 了。
 
-Between the `table` assignment and the `return` statement, add a `for` loop that uses `r` to loop over `range(row + 1)`. Add `pass` to its body for now.
+在 `table` 指派和 `return` 述語之間，新增一個使用 `r` 作為迴圈變數，迭代 `range(row + 1)` 的 `for` 迴圈。暫時在迴圈主體中加入 `pass`。
 
 # --hints--
 
-You should have a `for` loop with `r` as the loop variable.
+你應該有一個以 `r` 作為迴圈變數的 `for` 迴圈。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop with `r` as the loop variable.
 })
 ```
 
-Your `for` loop should iterate over `range(row + 1)`.
+你的 `for` 迴圈應該迭代 `range(row + 1)`。
 
 ```js
 ({
@@ -35,7 +35,7 @@ Your `for` loop should iterate over `range(row + 1)`.
 })
 ```
 
-Your `for` loop should come after the `table` assignment and before the `return` statement.
+你的 `for` 迴圈應該放在 `table` 指派之後，`return` 述語之前。
 
 ```js
 ({
@@ -49,7 +49,7 @@ Your `for` loop should come after the `table` assignment and before the `return`
 })
 ```
 
-You should add `pass` to the body of your `for` loop.
+你應該在 `for` 迴圈的主體中加入 `pass`。
 
 ```js
 ({

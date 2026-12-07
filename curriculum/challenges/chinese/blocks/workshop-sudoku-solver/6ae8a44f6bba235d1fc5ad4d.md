@@ -1,19 +1,19 @@
 ---
 id: 6ae8a44f6bba235d1fc5ad4d
-title: Step 9
+title: 第 9 步
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-A number can't appear twice in the same column either.
+同一个数字也不能在同一列中出现两次。
 
-Create a `for` loop that iterates over `range(9)` using `r` as the loop variable. Inside the loop, check if `board[r][col]` is equal to `num`, and return `False` if it is.
+创建一个 `for` 循环，使用 `r` 作为循环变量，迭代 `range(9)`。在循环内部，查看 `board[r][col]` 是否等于 `num`，如果是则返回 `False`。
 
 # --hints--
 
-You should have a `for` loop that iterates over `range(9)` using `r` as the loop variable inside `is_valid`.
+你应该在 `is_valid` 内有一个 `for` 循环，使用 `r` 作为循环变量，迭代 `range(9)`。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop that iterates over `range(9)` using `r` as the loop
 })
 ```
 
-You should have an `if` statement that checks if `board[r][col] == num` inside your `for` loop.
+你应该在 `for` 循环内有一个 `if` 语句，检查 `board[r][col] == num`。
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement that checks if `board[r][col] == num` inside y
 })
 ```
 
-You should return `False` inside your `if` statement.
+你应该在你的 `if` 语句中返回 `False`。
 
 ```js
 ({

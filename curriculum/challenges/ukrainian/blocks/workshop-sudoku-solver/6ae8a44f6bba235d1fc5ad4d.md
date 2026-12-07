@@ -1,19 +1,19 @@
 ---
 id: 6ae8a44f6bba235d1fc5ad4d
-title: Step 9
+title: Крок 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-A number can't appear twice in the same column either.
+Число не може з’являтися двічі в одному й тому ж стовпці.
 
-Create a `for` loop that iterates over `range(9)` using `r` as the loop variable. Inside the loop, check if `board[r][col]` is equal to `num`, and return `False` if it is.
+Створіть цикл `for`, який ітерує по `range(9)`, використовуючи `r` як змінну циклу. Усередині циклу перевірте, чи дорівнює `board[r][col]` числу `num`, і поверніть `False`, якщо це так.
 
 # --hints--
 
-You should have a `for` loop that iterates over `range(9)` using `r` as the loop variable inside `is_valid`.
+У функції `is_valid` має бути цикл `for`, який ітерує по `range(9)`, використовуючи `r` як змінну циклу.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop that iterates over `range(9)` using `r` as the loop
 })
 ```
 
-You should have an `if` statement that checks if `board[r][col] == num` inside your `for` loop.
+У вашому циклі `for` має бути інструкція `if`, яка перевіряє, чи `board[r][col] == num`.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement that checks if `board[r][col] == num` inside y
 })
 ```
 
-You should return `False` inside your `if` statement.
+Ви повинні повернути `False` всередині вашої інструкції `if`.
 
 ```js
 ({

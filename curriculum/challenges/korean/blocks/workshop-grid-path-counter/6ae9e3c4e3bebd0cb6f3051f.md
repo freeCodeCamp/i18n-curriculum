@@ -1,19 +1,19 @@
 ---
 id: 6ae9e3c4e3bebd0cb6f3051f
-title: Step 24
+title: 24단계
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to fill `table`.
+이제 `table`을 채울 시간입니다.
 
-Between the `table` assignment and the `return` statement, add a `for` loop that uses `r` to loop over `range(row + 1)`. Add `pass` to its body for now.
+`table` 할당과 `return` 문 사이에 `r`을 사용해 `range(row + 1)`를 순회하는 `for` 반복문을 추가하세요. 일단 그 본문에 `pass`를 넣으세요.
 
 # --hints--
 
-You should have a `for` loop with `r` as the loop variable.
+`r`을 반복 변수로 사용하는 `for` 반복문이 있어야 합니다.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop with `r` as the loop variable.
 })
 ```
 
-Your `for` loop should iterate over `range(row + 1)`.
+`for` 반복문은 `range(row + 1)`를 순회해야 합니다.
 
 ```js
 ({
@@ -35,7 +35,7 @@ Your `for` loop should iterate over `range(row + 1)`.
 })
 ```
 
-Your `for` loop should come after the `table` assignment and before the `return` statement.
+`for` 반복문은 `table` 할당 뒤, `return` 문 앞에 와야 합니다.
 
 ```js
 ({
@@ -49,7 +49,7 @@ Your `for` loop should come after the `table` assignment and before the `return`
 })
 ```
 
-You should add `pass` to the body of your `for` loop.
+`for` 반복문 본문에 `pass`를 추가하세요.
 
 ```js
 ({

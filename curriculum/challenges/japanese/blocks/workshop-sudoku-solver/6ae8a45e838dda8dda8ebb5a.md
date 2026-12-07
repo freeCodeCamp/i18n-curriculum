@@ -1,19 +1,19 @@
 ---
 id: 6ae8a45e838dda8dda8ebb5a
-title: Step 24
+title: ステップ 24
 challengeType: 20
 dashedName: step-24
 ---
 
 # --description--
 
-Now it's time to solve the real puzzle. Remove `small_puzzle` and the three calls that use it.
+いよいよ本当のパズルを解く時間です。`small_puzzle`とそれを使っている3つの呼び出しを削除してください。
 
-Then, call `print` with the string `Puzzle to solve:`, and call `print_board` with `puzzle`.
+次に、文字列 `Puzzle to solve:` を使って `print` を呼び出し、`puzzle` を使って `print_board` を呼び出してください。
 
 # --hints--
 
-You should not have `small_puzzle` in your code.
+コード内に `small_puzzle` を含めてはいけません。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `small_puzzle` in your code.
 })
 ```
 
-You should not call `solve(small_puzzle)`.
+`solve(small_puzzle)` を呼び出してはいけません。
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should not call `solve(small_puzzle)`.
 })
 ```
 
-You should not call `print_board(small_puzzle)`.
+`print_board(small_puzzle)` を呼び出してはいけません。
 
 ```js
 ({
@@ -46,7 +46,7 @@ You should not call `print_board(small_puzzle)`.
 })
 ```
 
-You should call `print('Puzzle to solve:')` before `print_board(puzzle)`.
+`print_board(puzzle)` の前に `print('Puzzle to solve:')` を呼び出してください。
 
 ```js
 ({

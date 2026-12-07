@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: Schritt 1
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+In diesem Workshop bauen Sie einen Zähler für Wege in einem Raster.
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+Beginnen Sie damit, eine Variable namens `warehouse` zu erstellen und ihr eine leere Liste zuzuweisen.
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+Diese Liste stellt den Lagerboden als Raster dar. Jedes Element darin wird eine Liste sein, die eine Reihe darstellt.
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+Jede Reihe enthält Zahlen, wobei `0` ein freies Feld bedeutet und `1` ein Feld, das durch eine Kiste blockiert ist und durch das kein Weg führt.
 
 # --hints--
 
-You should have a variable named `warehouse`.
+Sie sollten eine Variable namens `warehouse` haben.
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+Ihre Variable `warehouse` sollte eine leere Liste sein.
 
 ```js
 ({

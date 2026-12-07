@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: ステップ 5
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+次に、任意のマスへの経路の数を数える関数を作成します。経路は右か下にしか進めないため、マスには上か左からしか入れません。つまり、あるマスへの経路の数は、その上のマスと左のマスへの経路の合計になります。
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+これを行うために、`grid`、`row`、`col`をパラメータに持つ`count_paths_top_down`という名前の関数を作成してください。今は関数の本体に`pass`を追加してください。
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+`count_paths_top_down`という名前の関数を定義してください。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+`count_paths_top_down`関数は`grid`、`row`、`col`をパラメータに持つ必要があります。
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+`count_paths_top_down`関数の本体に`pass`を追加してください。
 
 ```js
 ({

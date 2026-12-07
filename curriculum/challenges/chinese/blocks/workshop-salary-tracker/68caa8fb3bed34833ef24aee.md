@@ -1,19 +1,19 @@
 ---
 id: 68caa8fb3bed34833ef24aee
-title: Step 33
+title: 步骤 33
 challengeType: 20
 dashedName: step-33
 ---
 
 # --description--
 
-When the level is modified, you need to update the salary as well.
+当等级被修改时，你需要同时更新薪水。
 
-After setting `self._level`, set `self._salary` to the base salary for the new level.
+在设置 `self._level` 之后，将 `self._salary` 设置为新级别的基本工资。
 
 # --hints--
 
-You should set `self._salary` to the base salary for the new level.
+你应该将 `self._salary` 设置为新建级别的基本工资。
 
 ```js
 ({ test: () => runPython(`

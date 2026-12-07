@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: 1단계
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+이 워크숍에서는 그리드 경로 계산기를 만드세요.
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+`warehouse`라는 변수를 만들고 빈 리스트를 할당하는 것부터 시작하세요.
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+이 리스트는 창고 바닥을 그리드로 나타냅니다. 각 항목은 행을 나타내는 리스트가 될 것입니다.
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+각 행에는 숫자가 들어가며, `0`은 열린 칸을, `1`은 상자로 막혀 경로가 통과할 수 없는 칸을 의미합니다.
 
 # --hints--
 
-You should have a variable named `warehouse`.
+`warehouse`라는 변수가 있어야 합니다.
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+`warehouse` 변수는 빈 리스트여야 합니다.
 
 ```js
 ({

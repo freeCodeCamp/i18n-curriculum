@@ -1,19 +1,19 @@
 ---
 id: 68caa8fb3bed34833ef24aee
-title: Step 33
+title: Hatua 33
 challengeType: 20
 dashedName: step-33
 ---
 
 # --description--
 
-When the level is modified, you need to update the salary as well.
+Unapobadilisha kiwango, unahitaji pia kusahihisha mshahara.
 
-After setting `self._level`, set `self._salary` to the base salary for the new level.
+Baada ya kuweka `self._level`, weka `self._salary` kwa mshahara wa msingi wa ngazi mpya.
 
 # --hints--
 
-You should set `self._salary` to the base salary for the new level.
+Unapaswa kuweka `self._salary` kuwa mshahara wa msingi kwa kiwango kipya.
 
 ```js
 ({ test: () => runPython(`

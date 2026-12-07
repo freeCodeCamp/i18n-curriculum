@@ -1,21 +1,21 @@
 ---
 id: 69cc1a8ddaa61c4ebd2b6d4e
-title: Step 13
+title: Passaggio 13
 challengeType: 0
 dashedName: step-13
 ---
 
 # --description--
 
-Now that all the input data has been validated, you can store it for further use.
+Ora che tutti i dati di input sono stati validati, puoi archiviarli per un uso futuro.
 
-In JavaScript, objects are used to group related data together. In this case, the user's name and age both belong to the same user, so it makes sense to store them in a single object.
+In JavaScript, gli oggetti si usano per raggruppare dati correlati. In questo caso, il nome e l'età dell'utente appartengono entrambi allo stesso utente, quindi ha senso archiviarli in un unico oggetto.
 
-Inside the `try` block, declare a `const` object called `user` with `name` and `age` as its properties. This way, `user` will only be created upon successful input validation.
+All'interno del blocco `try`, dichiara un oggetto `const` chiamato `user` con `name` e `age` come sue proprietà. In questo modo, `user` verrà creato solo dopo una validazione dell'input riuscita.
 
 # --hints--
 
-You should declare `user` as a `const` set to an object, inside the `try` block.
+Dovresti dichiarare `user` come un `const` impostato su un oggetto, all'interno del blocco `try`.
 
 ```js
 assert.match(
@@ -24,7 +24,7 @@ assert.match(
 );
 ```
 
-Your `user` object should include a `"name"` property with the value of the `name` variable.
+Il tuo oggetto `user` dovrebbe includere una proprietà `"name"` con il valore della variabile `name`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)
@@ -39,7 +39,7 @@ const obj = new Function("name", "age", "return " + objectMatch[1])("Alice", "20
 assert.strictEqual(obj.name, "Alice");
 ```
 
-Your `user` object should include an `"age"` property with the value of the `age` variable.
+Il tuo oggetto `user` dovrebbe includere una proprietà `"age"` con il valore della variabile `age`.
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)

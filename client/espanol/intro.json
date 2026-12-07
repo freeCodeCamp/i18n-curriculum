@@ -5485,6 +5485,12 @@
           "Construirás una aplicación de búsqueda de libros en biblioteca y usarás bloques <code>try...catch...finally</code>, junto con la sentencia <code>throw</code>, para capturar y gestionar errores personalizados."
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "Depurar un formulario de registro",
+        "intro": [
+          "En este taller, explorarás la consola del navegador para depurar un formulario de registro de usuario."
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "Depurar un cambiador aleatorio de color de fondo",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "Disponible a finales de 2026",
+        "note": "En desarrollo",
         "intro": [
           "Este examen evaluará lo que has aprendido a lo largo de las seis certificaciones anteriores."
         ]
@@ -10504,7 +10510,8 @@
       "Completa los proyectos requeridos y aprueba el examen para obtener la certificación en fundamentos de programación en Python."
     ],
     "chapters": {
-      "python-programming-fundamentals": "Fundamentos de programación en Python"
+      "python-programming-fundamentals": "Fundamentos de programación en Python",
+      "python-programming-fundamentals-certification-exam": "Examen de certificación en fundamentos de programación en Python"
     },
     "modules": {
       "python-basics": "Conceptos básicos de Python",
@@ -10519,25 +10526,28 @@
       "lab-budget-app": "Construye una app de presupuesto",
       "python-object-oriented-programming": "Programación orientada a objetos (POO)",
       "lab-polygon-area-calculator": "Construye un calculador de área de polígonos",
-      "review-python-programming-fundamentals": "Revisión de Python"
+      "review-python-programming-fundamentals": "Revisión de Python",
+      "python-programming-fundamentals-certification-exam": "Examen de certificación en fundamentos de programación en Python"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "En desarrollo",
+        "intro": [
+          "Aprueba este examen para obtener tu certificación en fundamentos de programación en Python."
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "Construye tu primer programa en Python",
+      "workshop-python-photo-gallery": {
+        "title": "Crear una galería de fotos en Python",
         "intro": [
-          "Para este taller, construirás tu primer programa en Python."
+          "En este taller, practicarás el uso de cadenas, variables y la función print para mostrar una galería de fotos en la terminal usando Python."
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Introducción a Python",
+      "lecture-understanding-variables-and-data-types-v2": {
+        "title": "Comprender variables y tipos de datos",
         "intro": [
-          "En estas lecciones aprenderás qué es Python y sus usos comunes en la industria."
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
-        "title": "Entendiendo variables y tipos de datos",
-        "intro": [
-          "En estas lecciones aprenderás sobre variables y tipos de datos en Python."
+          "En estas lecciones, aprenderás sobre variables y tipos de datos en Python."
         ]
       },
       "workshop-report-card-printer": {
@@ -10546,9 +10556,9 @@
           "En este taller practicarás con tipos de datos primitivos en Python creando e imprimiendo datos para una boleta de calificaciones simple."
         ]
       },
-      "lecture-introduction-to-python-strings": {
+      "lecture-introduction-to-python-strings-v2": {
         "title": "Introducción a las cadenas",
-        "intro": ["En estas lecciones aprenderás sobre cadenas en Python."]
+        "intro": ["En estas lecciones, aprenderás sobre las cadenas en Python."]
       },
       "workshop-employee-profile-generator": {
         "title": "Construye un generador de perfiles de empleado",
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "Trabajar con diccionarios",
         "intro": ["Aprende a trabajar con diccionarios en estas lecciones."]
+      },
+      "workshop-contact-book": {
+        "title": "Crear una agenda de contactos",
+        "intro": [
+          "En este taller, practicarás el uso de diccionarios construyendo una agenda de contactos que pueda guardar, mostrar, renombrar, buscar y contar contactos."
+        ]
       },
       "lecture-working-with-sets": {
         "title": "Trabajar con conjuntos",
@@ -10880,15 +10896,21 @@
           "Pon a prueba lo que aprendiste sobre programación orientada a objetos en Python con este quiz."
         ]
       },
-      "lab-polygon-area-calculator": {
-        "title": "Construye una calculadora de área de polígonos",
+      "lab-polygon-area-calculator-v2": {
+        "title": "Crear un calculador de área de polígonos",
         "intro": [
-          "En este laboratorio usarás programación orientada a objetos para calcular las áreas de diferentes polígonos como cuadrados y rectángulos."
+          "En este laboratorio, usarás programación orientada a objetos para calcular las áreas de diferentes polígonos como cuadrados y rectángulos."
         ]
       },
       "review-python": {
         "title": "Revisión de fundamentos de programación en Python",
         "intro": ["Repasa conceptos de Python para prepararte para el próximo examen."]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Examen de certificación en fundamentos de programación en Python",
+        "intro": [
+          "Aprueba este examen para obtener tu certificación en fundamentos de programación en Python"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "Completa los proyectos requeridos y aprueba el examen para obtener la certificación en algoritmos y estructuras de datos."
     ],
     "chapters": {
-      "algorithms-and-data-structures": "Algoritmos y estructuras de datos"
+      "algorithms-and-data-structures": "Algoritmos y estructuras de datos",
+      "algorithms-and-data-structures-certification-exam": "Examen de certificación en algoritmos y estructuras de datos"
     },
     "modules": {
       "python-algorithms": "Algoritmos",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "Construir una herramienta de cubo de pintura",
       "python-dynamic-programming": "Programación dinámica",
       "lab-knapsack-algorithm": "Implementar el algoritmo de la mochila",
-      "review-python-algorithms-and-data-structures": "Revisión de algoritmos y estructuras de datos"
+      "review-python-algorithms-and-data-structures": "Revisión de algoritmos y estructuras de datos",
+      "algorithms-and-data-structures-certification-exam": "Examen de certificación en algoritmos y estructuras de datos"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "Disponible en 2026",
-        "intro": [
-          "En este laboratorio construirás una cola circular, una cola de tamaño fijo que se reutiliza al volver a usar espacios vacíos."
-        ]
-      },
       "python-recursion": {
         "intro": [
           "En este módulo aprenderás cómo funcionan la recursión y la pila de llamadas en Python."
@@ -10936,6 +10954,12 @@
         "note": "Disponible en 2026",
         "intro": [
           "En este laboratorio usarás programación dinámica para resolver el problema de la mochila."
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "En desarrollo",
+        "intro": [
+          "Aprueba este examen para obtener tu certificación en algoritmos y estructuras de datos"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "En este laboratorio implementarás el algoritmo quicksort para ordenar una lista de enteros."
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "Comprender backtracking",
+        "intro": [
+          "En esta lección, aprenderás sobre el algoritmo de backtracking y cómo se diferencia del enfoque de fuerza bruta."
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "Crear un solucionador de Sudoku",
+        "intro": [
+          "En este taller, usarás recursión y backtracking para crear un programa que resuelva puzzles de Sudoku."
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "Revisión de recursión",
         "intro": [
@@ -11207,10 +11243,22 @@
           "En esta lección aprenderás sobre programación dinámica, una técnica algorítmica usada para resolver problemas complejos de manera eficiente dividiéndolos en subproblemas más simples."
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "Crear un contador de rutas en rejilla",
+        "intro": [
+          "En este taller, construirás un contador de rutas en rejilla usando tanto memoización de arriba hacia abajo como tabulación de abajo hacia arriba."
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "Construir un calculador del enésimo número de Fibonacci",
         "intro": [
           "En este laboratorio implementarás un calculador de la secuencia de Fibonacci usando un enfoque de programación dinámica."
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "Crear un planificador de turnos",
+        "intro": [
+          "En este laboratorio, planificarás qué turnos trabajar para ganar el mayor pago, usando programación dinámica."
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "Revisión de algoritmos y estructuras de datos",
         "intro": [
           "Revisa los conceptos de algoritmos y estructuras de datos para prepararte para el próximo examen."
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "Examen de certificación en algoritmos y estructuras de datos",
+        "intro": [
+          "Aprueba este examen para obtener tu certificación en algoritmos y estructuras de datos"
         ]
       }
     }

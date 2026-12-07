@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: 第 5 步
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+接下來，你將創建一個函式，用來計算到任意方格的路徑數。路徑只能向右或向下移動，因此只能從上方或左方進入方格。這表示到某個方格的路徑數是到該方格上方方格和左方方格的路徑數之和。
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+為此，創建一個名為 `count_paths_top_down` 的函式，並以 `grid`、`row` 和 `col` 作為參數。暫時在函式主體中加入 `pass`。
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+你應該定義一個名為 `count_paths_top_down` 的函式。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+你的 `count_paths_top_down` 函式應該有 `grid`、`row` 和 `col` 作為參數。
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+你應該在 `count_paths_top_down` 函式的主體中加入 `pass`。
 
 ```js
 ({

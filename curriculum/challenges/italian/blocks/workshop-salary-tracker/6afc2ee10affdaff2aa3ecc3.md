@@ -1,27 +1,27 @@
 ---
 id: 6afc2ee10affdaff2aa3ecc3
-title: Step 41
+title: Passaggio 41
 challengeType: 20
 dashedName: step-41
 ---
 
 # --description--
 
-Now, it's time to give `charlie_brown` a raise. At the bottom of your code, set `charlie_brown.salary` to `2550.5`. Then, print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places.
+Ora è il momento di aumentare lo stipendio di `charlie_brown`. In fondo al tuo codice, imposta `charlie_brown.salary` a `2550.5`. Poi, stampa `New salary: $` seguito dallo stipendio di `charlie_brown` formattato con due cifre decimali.
 
-After doing that, take a look at the terminal. You'll see `New salary: $2550.50` instead of `New salary: $2550.5`, because `.2f` always shows two decimal places.
+Dopo aver fatto questo, dai un'occhiata al terminale. Vedrai `New salary: $2550.50` invece di `New salary: $2550.5`, perché `.2f` mostra sempre due cifre decimali.
 
-With that, your salary tracker workshop is complete!
+Con questo, il tuo workshop per il tracciamento degli stipendi è completo!
 
 # --hints--
 
-You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
+Dovresti impostare `charlie_brown.salary` su `2550.5` in fondo al tuo codice.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.salary = 2550.5")`)) })
 ```
 
-`charlie_brown`'s salary should be `2550.5` after the level change to `junior`.
+Lo stipendio di `charlie_brown` dovrebbe essere `2550.5` dopo il cambio di livello a `junior`.
 
 ```js
 ({ test: () => runPython(`
@@ -30,7 +30,7 @@ You should set `charlie_brown.salary` to `2550.5` at the bottom of your code.
 `) })
 ```
 
-You should print `New salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting it.
+Dovresti stampare `New salary: $` seguito dallo stipendio di `charlie_brown` formattato con due cifre decimali dopo averlo impostato.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.salary = 2550.5", "print(f'New salary: \${charlie_brown.salary:.2f}')")`)) })

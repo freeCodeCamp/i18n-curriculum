@@ -5485,6 +5485,12 @@
           "ستبني تطبيق بحث عن كتب المكتبة وتستخدم كتل <code>try...catch...finally</code>، مع جملة <code>throw</code>، لالتقاط الأخطاء المخصصة وإدارتها."
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "تصحيح أخطاء نموذج التسجيل",
+        "intro": [
+          "في ورشة العمل هذه، ستستكشف وحدة تحكم المتصفح لتصحيح أخطاء نموذج تسجيل المستخدم."
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "تصحيح خطأ في مغير لون الخلفية العشوائي",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "قادم في أواخر 2026",
+        "note": "قيد التطوير",
         "intro": [
           "سيختبرك هذا الاختبار على ما تعلمته في الشهادات الست السابقة."
         ]
@@ -10504,7 +10510,8 @@
       "أكمل المشاريع المطلوبة ونجح في الاختبار لتحصل على شهادة أساسيات برمجة Python."
     ],
     "chapters": {
-      "python-programming-fundamentals": "أساسيات برمجة Python"
+      "python-programming-fundamentals": "أساسيات برمجة Python",
+      "python-programming-fundamentals-certification-exam": "اختبار شهادة أساسيات برمجة Python"
     },
     "modules": {
       "python-basics": "أساسيات Python",
@@ -10519,22 +10526,25 @@
       "lab-budget-app": "بناء تطبيق ميزانية",
       "python-object-oriented-programming": "البرمجة كائنية التوجه (OOP)",
       "lab-polygon-area-calculator": "بناء حاسبة مساحة مضلع",
-      "review-python-programming-fundamentals": "مراجعة Python"
+      "review-python-programming-fundamentals": "مراجعة Python",
+      "python-programming-fundamentals-certification-exam": "اختبار شهادة أساسيات برمجة Python"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "قيد التطوير",
+        "intro": [
+          "اجتز هذا الاختبار لتحصل على شهادة أساسيات برمجة Python."
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "بناء أول برنامج Python",
+      "workshop-python-photo-gallery": {
+        "title": "بناء معرض صور باستخدام Python",
         "intro": [
-          "في ورشة العمل هذه، ستبني أول برنامج لك بلغة Python."
+          "في ورشة العمل هذه، ستتدرب على التعامل مع السلاسل النصية والمتغيرات ودالة الطباعة لعرض معرض صور في الطرفية باستخدام Python."
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "مقدمة إلى Python",
-        "intro": [
-          "في هذه الدروس، ستتعلم ما هي Python والاستخدامات الشائعة لها في الصناعة."
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "فهم المتغيرات وأنواع البيانات",
         "intro": [
           "في هذه الدروس، ستتعلم عن المتغيرات وأنواع البيانات في Python."
@@ -10546,8 +10556,8 @@
           "في ورشة العمل هذه، ستتمرن على العمل مع أنواع البيانات الأولية في Python بإنشاء وطباعة بيانات بطاقة تقرير بسيطة."
         ]
       },
-      "lecture-introduction-to-python-strings": {
-        "title": "مقدمة إلى السلاسل النصية",
+      "lecture-introduction-to-python-strings-v2": {
+        "title": "مقدمة في السلاسل النصية",
         "intro": ["في هذه الدروس، ستتعلم عن السلاسل النصية في Python."]
       },
       "workshop-employee-profile-generator": {
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "العمل مع القواميس",
         "intro": ["تعلم العمل مع القواميس في هذه الدروس."]
+      },
+      "workshop-contact-book": {
+        "title": "بناء دفتر جهات اتصال",
+        "intro": [
+          "في ورشة العمل هذه، ستتدرب على التعامل مع القواميس من خلال بناء دفتر جهات اتصال يمكنه الحفظ والعرض وإعادة التسمية والبحث وعدّ جهات الاتصال."
+        ]
       },
       "lecture-working-with-sets": {
         "title": "العمل مع المجموعات",
@@ -10880,7 +10896,7 @@
           "اختبر ما تعلمته عن البرمجة كائنية التوجه في Python من خلال هذا الاختبار القصير."
         ]
       },
-      "lab-polygon-area-calculator": {
+      "lab-polygon-area-calculator-v2": {
         "title": "بناء حاسبة مساحة مضلع",
         "intro": [
           "في هذا المختبر، ستستخدم البرمجة كائنية التوجه لحساب مساحات مضلعات مختلفة مثل المربعات والمستطيلات."
@@ -10889,6 +10905,12 @@
       "review-python": {
         "title": "مراجعة أساسيات برمجة بايثون",
         "intro": ["راجع مفاهيم بايثون للتحضير للاختبار القادم."]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "اختبار شهادة أساسيات برمجة Python",
+        "intro": [
+          "اجتز هذا الاختبار لتحصل على شهادة أساسيات برمجة Python."
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "أكمل المشاريع المطلوبة ونجح في الاختبار لتحصل على شهادة الخوارزميات وهياكل البيانات."
     ],
     "chapters": {
-      "algorithms-and-data-structures": "الخوارزميات وهياكل البيانات"
+      "algorithms-and-data-structures": "الخوارزميات وهياكل البيانات",
+      "algorithms-and-data-structures-certification-exam": "اختبار شهادة الخوارزميات وهياكل البيانات"
     },
     "modules": {
       "python-algorithms": "الخوارزميات",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "بناء أداة دلو الطلاء",
       "python-dynamic-programming": "البرمجة الديناميكية",
       "lab-knapsack-algorithm": "تنفيذ خوارزمية حقيبة الظهر",
-      "review-python-algorithms-and-data-structures": "مراجعة الخوارزميات وهياكل البيانات"
+      "review-python-algorithms-and-data-structures": "مراجعة الخوارزميات وهياكل البيانات",
+      "algorithms-and-data-structures-certification-exam": "اختبار شهادة الخوارزميات وهياكل البيانات"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "قادم في 2026",
-        "intro": [
-          "في هذا المختبر، ستبني قائمة انتظار دائرية، وهي قائمة انتظار بحجم ثابت تعيد استخدام الفتحات الفارغة بالتدوير."
-        ]
-      },
       "python-recursion": {
         "intro": [
           "في هذه الوحدة، ستتعلم كيف تعمل الدوال التكرارية ومكدس الاستدعاءات في Python."
@@ -10936,6 +10954,12 @@
         "note": "قادم في 2026",
         "intro": [
           "في هذا المختبر، ستستخدم البرمجة الديناميكية لحل مشكلة حقيبة الظهر."
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "قيد التطوير",
+        "intro": [
+          "اجتز هذا الاختبار لتحصل على شهادة الخوارزميات وهياكل البيانات."
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "في هذا المختبر، ستنفذ خوارزمية الترتيب السريع لترتيب قائمة من الأعداد الصحيحة."
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "فهم خوارزمية التراجع",
+        "intro": [
+          "في هذا الدرس، ستتعلم عن خوارزمية التراجع وكيف تختلف عن طريقة القوة الغاشمة."
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "بناء محلل سودوكو",
+        "intro": [
+          "في ورشة العمل هذه، ستستخدم العودية والتراجع لبناء برنامج يحل ألغاز سودوكو."
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "مراجعة العودية",
         "intro": [
@@ -11207,10 +11243,22 @@
           "في هذا الدرس، ستتعلم عن البرمجة الديناميكية، وهي تقنية خوارزمية تُستخدم لحل المشكلات المعقدة بكفاءة عن طريق تقسيمها إلى مشكلات فرعية أبسط."
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "بناء عداد مسارات الشبكة",
+        "intro": [
+          "في ورشة العمل هذه، ستبني عداد مسارات شبكة باستخدام كل من التذكر من الأعلى إلى الأسفل والجدولة من الأسفل إلى الأعلى."
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "بناء حاسبة الرقم النوني في متتالية فيبوناتشي",
         "intro": [
           "في هذا المختبر، ستنفذ حاسبة متتالية فيبوناتشي باستخدام نهج البرمجة الديناميكية."
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "بناء مخطط نوبات العمل",
+        "intro": [
+          "في هذا المختبر، ستخطط للنوبات التي تعملها لتحصل على أعلى أجر باستخدام البرمجة الديناميكية."
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "مراجعة الخوارزميات وهياكل البيانات",
         "intro": [
           "راجع مفاهيم الخوارزميات وهياكل البيانات للتحضير للاختبار القادم."
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "اختبار شهادة الخوارزميات وهياكل البيانات",
+        "intro": [
+          "اجتز هذا الاختبار لتحصل على شهادة الخوارزميات وهياكل البيانات."
         ]
       }
     }

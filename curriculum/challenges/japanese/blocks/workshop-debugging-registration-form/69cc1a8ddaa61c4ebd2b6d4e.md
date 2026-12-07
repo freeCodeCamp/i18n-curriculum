@@ -1,21 +1,21 @@
 ---
 id: 69cc1a8ddaa61c4ebd2b6d4e
-title: Step 13
+title: ステップ 13
 challengeType: 0
 dashedName: step-13
 ---
 
 # --description--
 
-Now that all the input data has been validated, you can store it for further use.
+すべての入力データがバリデーションされたので、今後の使用のためにそれをストアできます。
 
-In JavaScript, objects are used to group related data together. In this case, the user's name and age both belong to the same user, so it makes sense to store them in a single object.
+JavaScriptでは、オブジェクトを使って関連するデータをまとめます。この場合、ユーザーの名前と年齢は同じユーザーに属しているので、1つのオブジェクトにストアするのが理にかなっています。
 
-Inside the `try` block, declare a `const` object called `user` with `name` and `age` as its properties. This way, `user` will only be created upon successful input validation.
+`try` ブロック内で、`name` と `age` をプロパティに持つ `user` という `const` オブジェクトを宣言してください。こうすることで、入力のバリデーションが成功した場合にのみ `user` が作成されます。
 
 # --hints--
 
-You should declare `user` as a `const` set to an object, inside the `try` block.
+`try` ブロック内で、`user` をオブジェクトに設定した `const` として宣言してください。
 
 ```js
 assert.match(
@@ -24,7 +24,7 @@ assert.match(
 );
 ```
 
-Your `user` object should include a `"name"` property with the value of the `name` variable.
+`user` オブジェクトには、`name` 変数の値を持つ `"name"` プロパティを含めてください。
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)
@@ -39,7 +39,7 @@ const obj = new Function("name", "age", "return " + objectMatch[1])("Alice", "20
 assert.strictEqual(obj.name, "Alice");
 ```
 
-Your `user` object should include an `"age"` property with the value of the `age` variable.
+`user` オブジェクトには、`age` 変数の値を持つ `"age"` プロパティを含めてください。
 
 ```js
 const noCommentsCode = __helpers.removeJSComments(code)

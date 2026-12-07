@@ -5485,6 +5485,12 @@
           "図書館の本検索アプリケーションを作成し、<code>try...catch...finally</code>ブロックと<code>throw</code>文を使ってカスタムエラーをキャッチし管理します。"
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "登録フォームのデバッグ",
+        "intro": [
+          "このワークショップでは、ブラウザのコンソールを使ってユーザー登録フォームのデバッグを行います。"
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "ランダム背景色変更機能のデバッグ",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "2026年後半公開予定",
+        "note": "開発中です",
         "intro": [
           "この試験では、これまでの6つの認定で学んだ内容が問われます。"
         ]
@@ -10504,7 +10510,8 @@
       "必要なプロジェクトを完成させ、試験に合格してPythonプログラミング基礎認定を取得してください。"
     ],
     "chapters": {
-      "python-programming-fundamentals": "Pythonプログラミング基礎"
+      "python-programming-fundamentals": "Pythonプログラミング基礎",
+      "python-programming-fundamentals-certification-exam": "Pythonプログラミング基礎認定試験"
     },
     "modules": {
       "python-basics": "Python基礎",
@@ -10519,25 +10526,28 @@
       "lab-budget-app": "予算アプリを作成する",
       "python-object-oriented-programming": "オブジェクト指向プログラミング（OOP）",
       "lab-polygon-area-calculator": "多角形の面積計算機を作成する",
-      "review-python-programming-fundamentals": "Pythonレビュー"
+      "review-python-programming-fundamentals": "Pythonレビュー",
+      "python-programming-fundamentals-certification-exam": "Pythonプログラミング基礎認定試験"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "開発中です",
+        "intro": [
+          "この試験に合格してPythonプログラミング基礎認定を取得しましょう。"
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "最初のPythonプログラムを作成する",
+      "workshop-python-photo-gallery": {
+        "title": "Pythonで写真ギャラリーを作る",
         "intro": [
-          "このワークショップでは、Pythonで最初のプログラムを作成します。"
+          "このワークショップでは、Pythonで文字列、変数、print関数を使ってターミナルに写真ギャラリーを表示する練習をします。"
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Python入門",
-        "intro": [
-          "これらのレッスンでPythonとは何か、業界での一般的な使い方を学びます。"
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "変数とデータ型の理解",
         "intro": [
-          "これらのレッスンでPythonの変数とデータ型について学びます。"
+          "このレッスンでは、Pythonの変数とデータ型について学びます。"
         ]
       },
       "workshop-report-card-printer": {
@@ -10546,9 +10556,9 @@
           "このワークショップでは、Pythonの基本データ型を使って簡単な成績表のデータを作成し、出力する練習をします。"
         ]
       },
-      "lecture-introduction-to-python-strings": {
+      "lecture-introduction-to-python-strings-v2": {
         "title": "文字列入門",
-        "intro": ["これらのレッスンでPythonの文字列について学びます。"]
+        "intro": ["このレッスンでは、Pythonの文字列について学びます。"]
       },
       "workshop-employee-profile-generator": {
         "title": "従業員プロフィールジェネレーターを作成する",
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "辞書の操作",
         "intro": ["これらのレッスンで辞書の使い方を学びましょう。"]
+      },
+      "workshop-contact-book": {
+        "title": "連絡先帳を作る",
+        "intro": [
+          "このワークショップでは、辞書を使って連絡先を保存、表示、名前変更、検索、カウントできる連絡先帳を作る練習をします。"
+        ]
       },
       "lecture-working-with-sets": {
         "title": "セットの操作",
@@ -10880,8 +10896,8 @@
           "Pythonのオブジェクト指向プログラミングについて学んだことをこのクイズでテストしましょう。"
         ]
       },
-      "lab-polygon-area-calculator": {
-        "title": "多角形面積計算機を作成する",
+      "lab-polygon-area-calculator-v2": {
+        "title": "多角形の面積計算機を作る",
         "intro": [
           "このラボでは、オブジェクト指向プログラミングを使って正方形や長方形などの多角形の面積を計算します。"
         ]
@@ -10889,6 +10905,12 @@
       "review-python": {
         "title": "Pythonプログラミング基礎の復習",
         "intro": ["今後の試験に備えてPythonの概念を復習しましょう。"]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Pythonプログラミング基礎認定試験",
+        "intro": [
+          "この試験に合格してPythonプログラミング基礎認定を取得しましょう"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "必要なプロジェクトを完了し試験に合格すると、アルゴリズムとデータ構造認定を取得できます。"
     ],
     "chapters": {
-      "algorithms-and-data-structures": "アルゴリズムとデータ構造"
+      "algorithms-and-data-structures": "アルゴリズムとデータ構造",
+      "algorithms-and-data-structures-certification-exam": "アルゴリズムとデータ構造認定試験"
     },
     "modules": {
       "python-algorithms": "アルゴリズム",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "ペイントバケットツールを作成する",
       "python-dynamic-programming": "動的計画法",
       "lab-knapsack-algorithm": "ナップサックアルゴリズムを実装する",
-      "review-python-algorithms-and-data-structures": "アルゴリズムとデータ構造のレビュー"
+      "review-python-algorithms-and-data-structures": "アルゴリズムとデータ構造のレビュー",
+      "algorithms-and-data-structures-certification-exam": "アルゴリズムとデータ構造認定試験"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "2026年公開予定",
-        "intro": [
-          "このラボでは、空きスロットを再利用するためにぐるりと回る固定サイズの循環キューを作成します。"
-        ]
-      },
       "python-recursion": {
         "intro": [
           "このモジュールでは、Pythonの再帰と呼び出しスタックの仕組みを学びます。"
@@ -10936,6 +10954,12 @@
         "note": "2026年公開予定",
         "intro": [
           "このラボでは、動的計画法を使ってナップサック問題を解きます。"
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "開発中です",
+        "intro": [
+          "この試験に合格してアルゴリズムとデータ構造認定を取得しましょう。"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "このラボでは、整数のリストをソートするためにクイックソートアルゴリズムを実装します。"
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "バックトラッキングの理解",
+        "intro": [
+          "このレッスンでは、バックトラッキングアルゴリズムとブルートフォースアプローチの違いを学びます。"
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "数独ソルバーを作る",
+        "intro": [
+          "このワークショップでは、再帰とバックトラッキングを使って数独パズルを解くプログラムを作ります。"
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "再帰の復習",
         "intro": [
@@ -11207,10 +11243,22 @@
           "このレッスンでは、複雑な問題をより簡単な部分問題に分割して効率的に解くアルゴリズム手法である動的計画法について学びます。"
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "グリッド経路カウンターを作る",
+        "intro": [
+          "このワークショップでは、トップダウンのメモ化とボトムアップの表計算を使ってグリッド経路カウンターを作ります。"
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "第N番目のフィボナッチ数計算機を作る",
         "intro": [
           "このラボでは、動的計画法を使ってフィボナッチ数列の計算機を実装します。"
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "シフトスケジューラーを作る",
+        "intro": [
+          "このラボでは、動的プログラミングを使って最も多く稼げるシフトを計画します。"
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "アルゴリズムとデータ構造の復習",
         "intro": [
           "今後の試験に備えてアルゴリズムとデータ構造の概念を復習します。"
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "アルゴリズムとデータ構造認定試験",
+        "intro": [
+          "この試験に合格してアルゴリズムとデータ構造認定を取得しましょう"
         ]
       }
     }

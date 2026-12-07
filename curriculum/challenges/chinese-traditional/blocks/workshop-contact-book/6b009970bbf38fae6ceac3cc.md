@@ -1,24 +1,24 @@
 ---
 id: 6b009970bbf38fae6ceac3cc
-title: Step 4
+title: 第 4 步
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-To access a value in a dictionary, write the name of the dictionary followed by the key inside square brackets:
+要存取字典中的值，請寫出字典名稱，後面接著用中括號括起的鍵：
 
 ```py
 my_dict = {'name': 'Ada', 'age': 36}
 print(my_dict['name'])  # Ada
 ```
 
-Print the value of the `email` key of `contact`.
+列印 `contact` 中 `email` 鍵的值。
 
 # --hints--
 
-You should print `contact['email']`.
+你應該列印 `contact['email']`。
 
 ```js
 ({ test: () => runPython(`

@@ -1,19 +1,19 @@
 ---
 id: 68caa8fb3bed34833ef24aee
-title: Step 33
+title: 단계 33
 challengeType: 20
 dashedName: step-33
 ---
 
 # --description--
 
-When the level is modified, you need to update the salary as well.
+레벨이 변경되면 급여도 업데이트해야 합니다.
 
-After setting `self._level`, set `self._salary` to the base salary for the new level.
+`self._level`을 설정한 후, `self._salary`를 새 레벨의 기본 급여로 설정하세요.
 
 # --hints--
 
-You should set `self._salary` to the base salary for the new level.
+`self._salary`를 새 레벨의 기본 급여로 설정해야 합니다.
 
 ```js
 ({ test: () => runPython(`

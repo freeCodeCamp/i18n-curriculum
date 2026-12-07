@@ -1,17 +1,17 @@
 ---
 id: 6ae9ed17085b9b5bae7bdec9
-title: Step 30
+title: 30단계
 challengeType: 20
 dashedName: step-30
 ---
 
 # --description--
 
-Inside the `else` clause, below `from_left`, store the total for the current square by assigning `from_above + from_left` to `table[r][c]`.
+`else` 절 안에서, `from_left` 아래에 현재 칸의 합계를 `from_above + from_left`를 `table[r][c]`에 할당하여 저장하세요.
 
 # --hints--
 
-You should assign `from_above + from_left` to `table[r][c]`.
+`from_above + from_left`를 `table[r][c]`에 할당하세요.
 
 ```js
 ({

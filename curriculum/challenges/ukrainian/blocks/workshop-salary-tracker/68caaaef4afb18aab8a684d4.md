@@ -1,33 +1,33 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Step 34
+title: Крок 34
 challengeType: 20
 dashedName: step-34
 ---
 
 # --description--
 
-It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
+Час протестувати ваш новий сеттер. Спробуйте призначити недійсні значення, такі як випадковий рядок або поточний рівень (`trainee`), властивості `charlie_brown.level` і подивіться повідомлення про помилки в терміналі.
 
-Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+Після цього видаліть лінії, які викликають помилки, і встановіть `charlie_brown.level` у рядок `junior`.
 
-Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
+Потім знову виведіть `charlie_brown` і, як раніше, виведіть `Base salary: $`, а потім зарплату `charlie_brown`, відформатовану до двох десяткових знаків. Так ви побачите новий рівень і нову зарплату в терміналі.
 
 # --hints--
 
-You should set `charlie_brown.level` to the string `junior`.
+Ви повинні призначити `charlie_brown.level` рядок `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
 ```
 
-You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+Ви повинні вивести `charlie_brown` після того, як призначите `charlie_brown.level` рядок `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
 ```
 
-You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+Ви повинні вивести `Base salary: $`, а потім зарплату `charlie_brown`, відформатовану до двох десяткових знаків, після того, як призначите `charlie_brown.level` рядок `junior`.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })

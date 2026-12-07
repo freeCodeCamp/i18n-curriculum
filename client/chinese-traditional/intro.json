@@ -5485,6 +5485,12 @@
           "你將建置一個圖書館書籍搜尋應用程式，並使用 <code>try...catch...finally</code> 區塊以及 <code>throw</code> 述語來捕捉和管理訂製錯誤。"
         ]
       },
+      "workshop-debugging-registration-form": {
+        "title": "偵錯註冊表單",
+        "intro": [
+          "在這個工作坊中，你將探索瀏覽器主控台來偵錯使用者註冊表單。"
+        ]
+      },
       "lab-random-background-color-changer": {
         "title": "偵錯隨機背景色彩切換器",
         "intro": [
@@ -7640,7 +7646,7 @@
     },
     "module-intros": {
       "certified-full-stack-developer-exam": {
-        "note": "預計 2026 年底推出",
+        "note": "開發中",
         "intro": [
           "此考試將測試你在前六個認證中所學的內容。"
         ]
@@ -10504,7 +10510,8 @@
       "完成指定專案並通過考試，即可獲得 Python 程式設計基礎認證。"
     ],
     "chapters": {
-      "python-programming-fundamentals": "Python 程式設計基礎"
+      "python-programming-fundamentals": "Python 程式設計基礎",
+      "python-programming-fundamentals-certification-exam": "Python 程式設計基礎認證考試"
     },
     "modules": {
       "python-basics": "Python 基礎",
@@ -10519,25 +10526,28 @@
       "lab-budget-app": "建置預算應用程式",
       "python-object-oriented-programming": "物件導向程式設計（OOP）",
       "lab-polygon-area-calculator": "建置多邊形面積計算器",
-      "review-python-programming-fundamentals": "Python 複習"
+      "review-python-programming-fundamentals": "Python 複習",
+      "python-programming-fundamentals-certification-exam": "Python 程式設計基礎認證考試"
+    },
+    "module-intros": {
+      "python-programming-fundamentals-certification-exam": {
+        "note": "開發中",
+        "intro": [
+          "通過此考試以獲得你的 Python 程式設計基礎認證。"
+        ]
+      }
     },
     "blocks": {
-      "workshop-first-python-program": {
-        "title": "建置你的第一個 Python 程式",
+      "workshop-python-photo-gallery": {
+        "title": "建置 Python 相片集",
         "intro": [
-          "在這個工作坊中，你將建置你的第一個 Python 程式。"
+          "在這個工作坊中，你將練習使用字串、變數和列印函式，利用 Python 在終端機中顯示相片集。"
         ]
       },
-      "lecture-introduction-to-python": {
-        "title": "Python 簡介",
-        "intro": [
-          "在這些課程中，你將了解 Python 是什麼以及其在業界的常見應用。"
-        ]
-      },
-      "lecture-understanding-variables-and-data-types": {
+      "lecture-understanding-variables-and-data-types-v2": {
         "title": "理解變數與資料型別",
         "intro": [
-          "在這些課程中，你將學習 Python 中的變數與資料型別。"
+          "在這些課程中，你將學習 Python 的變數與資料型別。"
         ]
       },
       "workshop-report-card-printer": {
@@ -10546,9 +10556,9 @@
           "在這個工作坊中，你將透過建立並列印簡單成績單的資料，練習使用 Python 的原始資料型別。"
         ]
       },
-      "lecture-introduction-to-python-strings": {
-        "title": "字串簡介",
-        "intro": ["在這些課程中，你將學習 Python 中的字串。"]
+      "lecture-introduction-to-python-strings-v2": {
+        "title": "字串入門",
+        "intro": ["在這些課程中，你將學習 Python 的字串。"]
       },
       "workshop-employee-profile-generator": {
         "title": "建置員工資料產生器",
@@ -10703,6 +10713,12 @@
       "lecture-working-with-dictionaries": {
         "title": "使用字典",
         "intro": ["在這些課程中學習如何使用字典。"]
+      },
+      "workshop-contact-book": {
+        "title": "建置聯絡簿",
+        "intro": [
+          "在這個工作坊中，你將透過建置一個能儲存、顯示、重新命名、搜尋和計算聯絡人的聯絡簿，練習使用字典。"
+        ]
       },
       "lecture-working-with-sets": {
         "title": "使用集合",
@@ -10880,15 +10896,21 @@
           "用這個測驗來測試你對 Python 物件導向程式設計的學習成果。"
         ]
       },
-      "lab-polygon-area-calculator": {
+      "lab-polygon-area-calculator-v2": {
         "title": "建置多邊形面積計算器",
         "intro": [
-          "在此實驗中，你將使用物件導向程式設計計算不同多邊形（如正方形和長方形）的面積。"
+          "在這個實驗中，你將使用物件導向程式設計來計算不同多邊形（如正方形和長方形）的面積。"
         ]
       },
       "review-python": {
         "title": "Python 程式設計基礎複習",
         "intro": ["複習 Python 概念以準備即將到來的考試。"]
+      },
+      "exam-python-programming-fundamentals-certification": {
+        "title": "Python 程式設計基礎認證考試",
+        "intro": [
+          "通過此考試以獲得你的 Python 程式設計基礎認證"
+        ]
       }
     }
   },
@@ -10899,7 +10921,8 @@
       "完成必要的專案並通過考試，即可獲得演算法與資料結構認證。"
     ],
     "chapters": {
-      "algorithms-and-data-structures": "演算法與資料結構"
+      "algorithms-and-data-structures": "演算法與資料結構",
+      "algorithms-and-data-structures-certification-exam": "演算法與資料結構認證考試"
     },
     "modules": {
       "python-algorithms": "演算法",
@@ -10912,15 +10935,10 @@
       "lab-paint-bucket-tool": "建置油漆桶工具",
       "python-dynamic-programming": "動態規劃",
       "lab-knapsack-algorithm": "實作背包演算法",
-      "review-python-algorithms-and-data-structures": "演算法與資料結構複習"
+      "review-python-algorithms-and-data-structures": "演算法與資料結構複習",
+      "algorithms-and-data-structures-certification-exam": "演算法與資料結構認證考試"
     },
     "module-intros": {
-      "lab-circular-queue": {
-        "note": "2026 年推出",
-        "intro": [
-          "在這個實驗中，你將建置一個環狀佇列，一種固定大小且會環繞重複使用空槽的佇列。"
-        ]
-      },
       "python-recursion": {
         "intro": [
           "在這個模組中，你將學習遞迴與呼叫堆疊在 Python 中的運作方式。"
@@ -10936,6 +10954,12 @@
         "note": "2026 年推出",
         "intro": [
           "在這個實驗中，你將使用動態規劃來解決背包問題。"
+        ]
+      },
+      "algorithms-and-data-structures-certification-exam": {
+        "note": "開發中",
+        "intro": [
+          "通過此考試以獲得你的演算法與資料結構認證"
         ]
       }
     },
@@ -11098,6 +11122,18 @@
           "在這個實驗室中，你將實作快速排序演算法來排序一組整數列表。"
         ]
       },
+      "lecture-understanding-backtracking": {
+        "title": "理解回溯法",
+        "intro": [
+          "在這堂課中，你將學習回溯演算法及其與暴力破解法的不同之處。"
+        ]
+      },
+      "workshop-sudoku-solver": {
+        "title": "建置數獨解題器",
+        "intro": [
+          "在這個工作坊中，你將使用遞迴和回溯法來建置一個能解決數獨謎題的程式。"
+        ]
+      },
       "review-recursion-python-v2": {
         "title": "遞迴複習",
         "intro": [
@@ -11207,10 +11243,22 @@
           "在本課程中，你將學習動態規劃，一種透過將複雜問題拆解成較簡單子問題來高效解決問題的演算法技巧。"
         ]
       },
+      "workshop-grid-path-counter": {
+        "title": "建置格子路徑計數器",
+        "intro": [
+          "在這個工作坊中，你將使用自頂向下備忘錄法和自底向上表格法來建置格子路徑計數器。"
+        ]
+      },
       "lab-nth-fibonacci-number": {
         "title": "建置第 N 個費氏數列計算器",
         "intro": [
           "在這個實驗室中，你將使用動態規劃方法實作費氏數列計算器。"
+        ]
+      },
+      "lab-shift-scheduler": {
+        "title": "建置班表排程器",
+        "intro": [
+          "在這個實驗中，你將使用動態規劃來規劃工作班次，以賺取最高薪資。"
         ]
       },
       "review-dynamic-programming": {
@@ -11235,6 +11283,12 @@
         "title": "演算法與資料結構複習",
         "intro": [
           "複習演算法與資料結構的概念，為即將到來的考試做準備。"
+        ]
+      },
+      "exam-algorithms-and-data-structures-certification": {
+        "title": "演算法與資料結構認證考試",
+        "intro": [
+          "通過此考試以獲得你的演算法與資料結構認證"
         ]
       }
     }

@@ -1,19 +1,19 @@
 ---
 id: 6ae8a44f6bba235d1fc5ad4d
-title: Step 9
+title: Hatua 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-A number can't appear twice in the same column either.
+Nambari haiwezi kuonekana mara mbili katika safu moja pia.
 
-Create a `for` loop that iterates over `range(9)` using `r` as the loop variable. Inside the loop, check if `board[r][col]` is equal to `num`, and return `False` if it is.
+Tengeneza `for` loop inayorudia `range(9)` ukitumia `r` kama kigezo cha loop. Ndani ya loop, angalia kama `board[r][col]` ni sawa na `num`, na rudisha `False` ikiwa ni hivyo.
 
 # --hints--
 
-You should have a `for` loop that iterates over `range(9)` using `r` as the loop variable inside `is_valid`.
+Unapaswa kuwa na `for` loop inayorudia `range(9)` ukitumia `r` kama kigezo cha loop ndani ya `is_valid`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should have a `for` loop that iterates over `range(9)` using `r` as the loop
 })
 ```
 
-You should have an `if` statement that checks if `board[r][col] == num` inside your `for` loop.
+Unapaswa kuwa na tamko la `if` linaloangalia kama `board[r][col] == num` ndani ya `for` loop yako.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement that checks if `board[r][col] == num` inside y
 })
 ```
 
-You should return `False` inside your `if` statement.
+Unapaswa kurudisha `False` ndani ya usemi wako wa `if`.
 
 ```js
 ({

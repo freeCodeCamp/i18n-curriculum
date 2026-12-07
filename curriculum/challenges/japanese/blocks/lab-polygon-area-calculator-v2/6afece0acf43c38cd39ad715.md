@@ -1,6 +1,6 @@
 ---
 id: 6afece0acf43c38cd39ad715
-title: Build a Polygon Area Calculator
+title: 多角形の面積計算機を作成する
 challengeType: 27
 dashedName: build-a-polygon-area-calculator
 saveSubmissionToDB: true
@@ -8,46 +8,46 @@ saveSubmissionToDB: true
 
 # --description--
 
-In this lab, you will use object-oriented programming to create a `Rectangle` class and a `Square` class. The `Square` class should be a subclass of `Rectangle` and inherit its methods and attributes.
+このラボでは、オブジェクト指向プログラミングを使って `Rectangle` クラスと `Square` クラスを作成します。`Square` クラスは `Rectangle` のサブクラスであり、そのメソッドと属性を継承します。
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**目的：** 以下のユーザーストーリーを満たし、すべてのテストに合格してラボを完了してください。
 
-**User Stories:**
+**ユーザーストーリー：**
 
-1. You should create a `Rectangle` class.
+1. `Rectangle`クラスを作成してください。
 
-2. When a `Rectangle` object is created, it should be initialized with `width` and `height` properties, backed by `_width` and `_height` attributes. Define getters using `@property` and setters using `@width.setter` and `@height.setter`. Initialize the dimensions through these setters. The class should contain the following properties and method:
+2. `Rectangle` オブジェクトが作成されるとき、`width` と `height` のプロパティで初期化され、それぞれ `_width` と `_height` の属性で裏付けられます。`@property` を使ってゲッターを定義し、`@width.setter` と `@height.setter` を使ってセッターを定義してください。これらのセッターを通じて寸法を初期化します。クラスには以下のプロパティとメソッドを含めてください：
 
-    - `width`: Gets or sets the width of the rectangle.
-    - `height`: Gets or sets the height of the rectangle.
-    - `area`: A read-only property defined using `@property` that returns area (\\( \text{width} \times \text{height} \\)).
-    - `perimeter`: A read-only property defined using `@property` that returns perimeter \\( 2(\text{width} + \text{height}) \\).
-    - `diagonal`: A read-only property defined using `@property` that returns diagonal \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
-    - `picture`: A read-only property defined using `@property` that returns a string that represents the shape using lines of `*`. The number of lines should be equal to the height and the number of `*` in each line should be equal to the width. There should be a new line (`\n`) at the end of each line. If the width or height is larger than `50`, this should return the string: `Too big for picture.`
-    - `amount_inside`: A method that takes another shape (square or rectangle) as an argument. Returns the number of times the passed in shape could fit inside the shape (with no rotations). For instance, two squares with sides of `4` could fit inside a rectangle with a width of `4` and a height of `8`.
+    - `width`: 長方形の幅を取得または設定します。
+    - `height`: 長方形の高さを取得または設定します。
+    - `area`: `@property` を使って定義された読み取り専用のプロパティで、面積（\\( \text{width} \times \text{height} \\)）を返します。
+    - `perimeter`: `@property` を使って定義された読み取り専用のプロパティで、周囲長（\\( 2(\text{width} + \text{height}) \\)）を返します。
+    - `diagonal`: `@property` を使って定義された読み取り専用のプロパティで、対角線の長さ（\\( \sqrt{\text{width}^2 + \text{height}^2} \\)）を返します。
+    - `picture`: `@property` を使って定義された読み取り専用のプロパティで、`*` の行で形状を表す文字列を返します。行数は高さと同じで、各行の `*` の数は幅と同じです。各行の末尾には改行（`\n`）があります。幅または高さが `50` を超える場合は、文字列 `Too big for picture.` を返します。
+    - `amount_inside`: もう一つの形（正方形または長方形）を引数に取るメソッドです。回転なしで渡された形が何回その形の中に収まるかを返します。例えば、辺の長さが `4` の正方形が2つ、幅が `4` で高さが `8` の長方形の中に収まります。
 
-3. If an instance of a `Rectangle` is represented as a string, it should look like: `Rectangle(width=5, height=10)`.
+3. `Rectangle`のインスタンスが文字列として表される場合、次のように表示される必要があります: `Rectangle(width=5, height=10)`。
 
-4. You should create a `Square` class that subclasses `Rectangle`.
-5. When a `Square` object is created, it should be initialized with a single side length. The `__init__` method should call `super().__init__(side, side)` to initialize both dimensions through the `Rectangle` class.
-6. The `Square` class should contain the following properties with getters and setters. The `width` and `height` getters may be reused from `Rectangle` or defined in `Square`:
+4. `Rectangle` を継承する `Square` クラスを作成してください。
+5. `Square` オブジェクトが作成されるとき、1つの辺の長さで初期化されます。`__init__` メソッドは `super().__init__(side, side)` を呼び出して、`Rectangle` クラスを通じて両方の寸法を初期化します。
+6. `Square` クラスには以下のゲッターとセッターを持つプロパティを含めてください。`width` と `height` のゲッターは `Rectangle` から再利用するか、`Square` で定義してもかまいません：
 
-    - `width`: Returns the width. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
-    - `height`: Returns the height. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
-    - `side`: Returns the current side length. Its setter sets the height and width of the square equal to the side length. Define these using `@property` and `@side.setter`.
+    - `width`: 幅を返します。そのセッターは `Rectangle` クラスのセッターをオーバーライドし、幅と高さの両方を辺の長さに設定します。
+    - `height`: 高さを返します。そのセッターは `Rectangle` クラスのセッターをオーバーライドし、幅と高さの両方を辺の長さに設定します。
+    - `side`: 現在の辺の長さを返します。そのセッターは正方形の高さと幅を辺の長さと等しく設定します。これらは `@property` と `@side.setter` を使って定義してください。
 
-7. The `Square` class should inherit the `Rectangle` class calculation properties and `amount_inside` method.
-8. If an instance of a `Square` is represented as a string, it should look like: `Square(side=9)`.
+7. `Square` クラスは `Rectangle` クラスの計算用プロパティと `amount_inside` メソッドを継承します。
+8. `Square` のインスタンスが文字列として表される場合、`Square(side=9)` のように見えるべきです。
 
-9. Dimensions must be positive integers. Apply these rules during construction and assignments to `width`, `height`, or `side`:
+9. 寸法は正の整数でなければなりません。`width`、`height`、または `side` の構築時および代入時に以下のルールを適用してください：
 
-    - For values that are not integers, including booleans, raise a `TypeError` with the message `Dimension must be an integer.`
-    - For integers less than or equal to zero, raise a `ValueError` with the message `Dimension must be positive.`
-    - If an update is rejected, leave both existing dimensions unchanged.
+    - ブール値を含む整数でない値の場合、`Dimension must be an integer.` というメッセージの `TypeError` を発生させてください。
+    - 0以下の整数の場合、`Dimension must be positive.` というメッセージの `ValueError` を発生させてください。
+    - 更新が拒否された場合、既存の両方の寸法は変更しないでください。
 
-10. Both classes should define `__repr__` methods that return constructor-style representations using the current dimensions. For example, `repr(Rectangle(5, 10))` should return `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
+10. 両クラスは現在の寸法を使ったコンストラクタ形式の表現を返す `__repr__` メソッドを定義してください。例えば、`repr(Rectangle(5, 10))` は `Rectangle(5, 10)` を返し、`repr(Square(9))` は `Square(9)` を返します。
 
-## Usage Example
+## 使用例
 
 ```py
 rect = Rectangle(10, 5)
@@ -69,7 +69,7 @@ rect.width = 16
 print(rect.amount_inside(sq))
 ```
 
-That code should print:
+そのコードは次のように出力されます:
 
 ```md
 50
@@ -92,7 +92,7 @@ Square(side=4)
 
 # --hints--
 
-You should define a `Rectangle` class.
+`Rectangle` クラスを定義してください。
 
 ```js
 ({ test: () => runPython(`
@@ -100,7 +100,7 @@ assert _Node(_code).has_class("Rectangle")
 `) });
 ```
 
-`Rectangle.width` should have a getter decorated with `@property` and a setter decorated with `@width.setter`.
+`Rectangle.width` は `@property` で装飾されたゲッターと `@width.setter` で装飾されたセッターを持つべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -112,7 +112,7 @@ assert Rectangle.width.fget is not None and Rectangle.width.fset is not None
 `) });
 ```
 
-`Rectangle.height` should have a getter decorated with `@property` and a setter decorated with `@height.setter`.
+`Rectangle.height` は `@property` で装飾されたゲッターと `@height.setter` で装飾されたセッターを持つべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -124,7 +124,7 @@ assert Rectangle.height.fget is not None and Rectangle.height.fset is not None
 `) });
 ```
 
-`Rectangle(3, 6)` should initialize `width` and `_width` to `3`, and `height` and `_height` to `6`.
+`Rectangle(3, 6)` は `width` と `_width` を `3` に、`height` と `_height` を `6` に初期化するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -136,7 +136,7 @@ assert (rect.width, rect.height) == (3, 6)
 `) });
 ```
 
-The `Rectangle` constructor should initialize its dimensions through the property setters.
+`Rectangle` のコンストラクタはプロパティのセッターを通じて寸法を初期化するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -155,7 +155,7 @@ assert ('width', 3) in rect.calls and ('height', 6) in rect.calls
 `) });
 ```
 
-Assigning `8` to the `width` of `Rectangle(3, 6)` should update `width` and `_width` without changing the other dimension.
+`Rectangle(3, 6)` の `width` に `8` を代入すると、他の寸法を変えずに `width` と `_width` が更新されるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -165,7 +165,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (8, 6, 8, 6)
 `) });
 ```
 
-Assigning `8` to the `height` of `Rectangle(3, 6)` should update `height` and `_height` without changing the other dimension.
+`Rectangle(3, 6)` の `height` に `8` を代入すると、他の寸法を変えずに `height` と `_height` が更新されるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -175,7 +175,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (3, 8, 3, 8)
 `) });
 ```
 
-`Rectangle(3, 6).area` should return `18` and reflect later dimension changes.
+`Rectangle(3, 6).area` は `18` を返し、その後の寸法変更を反映するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -188,7 +188,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).perimeter` should return `18` and reflect later dimension changes.
+`Rectangle(3, 6).perimeter` は `18` を返し、その後の寸法変更を反映するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -201,7 +201,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).diagonal` should return `6.708203932499369` and reflect later dimension changes.
+`Rectangle(3, 6).diagonal` は `6.708203932499369` を返し、その後の寸法変更を反映するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -214,7 +214,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle.area` should be a read-only property defined using `@property`.
+`Rectangle.area` は `@property` を使って定義された読み取り専用のプロパティであるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -231,7 +231,7 @@ else:
 `) });
 ```
 
-`Rectangle.perimeter` should be a read-only property defined using `@property`.
+`Rectangle.perimeter` は `@property` を使って定義された読み取り専用のプロパティであるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -248,7 +248,7 @@ else:
 `) });
 ```
 
-`Rectangle.diagonal` should be a read-only property defined using `@property`.
+`Rectangle.diagonal` は `@property` を使って定義された読み取り専用のプロパティであるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -265,7 +265,7 @@ else:
 `) });
 ```
 
-`Rectangle.picture` should be a read-only property defined using `@property`.
+`Rectangle.picture` は `@property` を使って定義された読み取り専用のプロパティであるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -282,7 +282,7 @@ else:
 `) });
 ```
 
-`Rectangle(3, 2).picture` should return the string `***\n***\n`.
+`Rectangle(3, 2).picture` は文字列 `***\n***\n` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -292,7 +292,7 @@ for width, height in [(1, 4), (50, 1), (1, 50), (50, 50)]:
 `) });
 ```
 
-`Rectangle(51, 1).picture` and `Rectangle(1, 51).picture` should return the string `Too big for picture.`
+`Rectangle(51, 1).picture` と `Rectangle(1, 51).picture` は文字列 `Too big for picture.` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -301,7 +301,7 @@ for width, height in [(51, 1), (1, 51), (60, 70)]:
 `) });
 ```
 
-`Rectangle(15, 10).amount_inside(Square(5))` should return `6` without rotating either shape.
+`Rectangle(15, 10).amount_inside(Square(5))` は回転なしで `6` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -309,7 +309,7 @@ assert Rectangle(15, 10).amount_inside(Square(5)) == 6
 `) });
 ```
 
-`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` should return `1` without rotating either shape.
+`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` は回転なしで `1` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -317,7 +317,7 @@ assert Rectangle(4, 8).amount_inside(Rectangle(3, 6)) == 1
 `) });
 ```
 
-`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` should return `0` without rotating either shape.
+`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` は回転なしで `0` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -325,7 +325,7 @@ assert Rectangle(2, 3).amount_inside(Rectangle(3, 6)) == 0
 `) });
 ```
 
-`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` should return `0` without rotating either shape.
+`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` は回転なしで `0` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -333,7 +333,7 @@ assert Rectangle(3, 8).amount_inside(Rectangle(4, 2)) == 0
 `) });
 ```
 
-`Square(8).amount_inside(Rectangle(3, 2))` should return `8` without rotating either shape.
+`Square(8).amount_inside(Rectangle(3, 2))` は回転なしで `8` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -341,7 +341,7 @@ assert Square(8).amount_inside(Rectangle(3, 2)) == 8
 `) });
 ```
 
-`Square` should inherit from `Rectangle`.
+`Square` は `Rectangle` を継承するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -350,7 +350,7 @@ assert issubclass(Square, Rectangle)
 `) });
 ```
 
-`Square(5)` should call `super().__init__(5, 5)` to initialize both dimensions.
+`Square(5)` は `super().__init__(5, 5)` を呼び出して両方の寸法を初期化するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -380,7 +380,7 @@ finally:
 `) });
 ```
 
-`Square.side` should have a getter decorated with `@property` and a setter decorated with `@side.setter`.
+`Square.side` は `@property` で装飾されたゲッターと `@side.setter` で装飾されたセッターを持つべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -390,7 +390,7 @@ assert any(method.has_decorators("side.setter") for method in methods)
 `) });
 ```
 
-Assigning `2` to `width` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+`Square(5)` の `width` に `2` を代入すると、`width`、`height`、`side` がすべて `2` に設定されるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -403,7 +403,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Assigning `2` to `height` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+`Square(5)` の `height` に `2` を代入すると、`width`、`height`、`side` がすべて `2` に設定されるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -416,7 +416,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Assigning `2` to `side` on `Square(5)` should set `width`, `height`, and `side` to `2`.
+`Square(5)` の `side` に `2` を代入すると、`width`、`height`、`side` がすべて `2` に設定されるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -429,7 +429,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square` should inherit `area`, `perimeter`, `diagonal`, `picture`, and `amount_inside` from `Rectangle`.
+`Square` は `Rectangle` から `area`、`perimeter`、`diagonal`、`picture`、および `amount_inside` を継承するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -439,7 +439,7 @@ for name in ['area', 'perimeter', 'diagonal', 'picture', 'amount_inside']:
 `) });
 ```
 
-After setting `Square(5).side` to `2`, its area should be `4`, perimeter `8`, diagonal `2.8284271247461903`, and picture `**\n**\n`.
+`Square(5).side` を `2` に設定した後、そのエリアは `4`、周囲は `8`、対角線は `2.8284271247461903`、そして図形は `**\n**\n` であるべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -455,7 +455,7 @@ assert Square(51).picture == 'Too big for picture.'
 `) });
 ```
 
-Instantiating `Rectangle` or `Square` with non-integer values should raise a `TypeError` with the message `Dimension must be an integer.`
+`Rectangle` または `Square` を整数以外の値でインスタンス化すると、`Dimension must be an integer.` というメッセージの `TypeError` が発生するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -470,7 +470,7 @@ for value in [1.5, "3", None, True, False]:
 `) });
 ```
 
-Assigning non-integer values to `width`, `height`, or `side` should raise a `TypeError` with the message `Dimension must be an integer.` and leave the dimensions unchanged.
+`width`、`height`、または `side` に整数以外の値を代入すると、`Dimension must be an integer.` というメッセージの `TypeError` が発生し、寸法は変更されないべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -490,7 +490,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-Instantiating `Rectangle` or `Square` with values less than or equal to zero should raise a `ValueError` with the message `Dimension must be positive.`
+`Rectangle` または `Square` を 0 以下の値でインスタンス化すると、`Dimension must be positive.` というメッセージの `ValueError` が発生するべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -505,7 +505,7 @@ for value in [0, -1, -10]:
 `) });
 ```
 
-Assigning values less than or equal to zero to `width`, `height`, or `side` should raise a `ValueError` with the message `Dimension must be positive.` and leave the dimensions unchanged.
+`width`、`height`、または `side` に 0 以下の値を代入すると、`Dimension must be positive.` というメッセージの `ValueError` が発生し、寸法は変更されないべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -525,7 +525,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-`str(Rectangle(5, 10))` should return the string `Rectangle(width=5, height=10)`, and `str(Square(9))` should return the string `Square(side=9)`.
+`str(Rectangle(5, 10))` は文字列 `Rectangle(width=5, height=10)` を返し、`str(Square(9))` は文字列 `Square(side=9)` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -534,7 +534,7 @@ assert str(Square(9)) == 'Square(side=9)'
 `) });
 ```
 
-After dimension updates, `str` should return the string `Rectangle(width=7, height=2)` for a rectangle with width `7` and height `2`, and `Square(side=4)` for a square with side `4`.
+寸法が更新された後、`str` は幅が `7`、高さが `2` の長方形に対して `Rectangle(width=7, height=2)` を返し、辺が `4` の正方形に対して `Square(side=4)` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -547,7 +547,7 @@ assert str(square) == 'Square(side=4)'
 `) });
 ```
 
-`repr(Rectangle(5, 10))` should return the string `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
+`repr(Rectangle(5, 10))` は文字列 `Rectangle(5, 10)` を返し、`repr(Square(9))` は `Square(9)` を返すべきです。
 
 ```js
 ({ test: () => runPython(`
@@ -556,7 +556,7 @@ assert repr(Square(9)) == 'Square(9)'
 `) });
 ```
 
-After dimension updates, `repr` should return the string `Rectangle(7, 2)` for a rectangle with width `7` and height `2`, and `Square(4)` for a square with side `4`.
+寸法が更新された後、`repr` は幅が `7`、高さが `2` の長方形に対して `Rectangle(7, 2)` を返し、辺が `4` の正方形に対して `Square(4)` を返すべきです。
 
 ```js
 ({ test: () => runPython(`

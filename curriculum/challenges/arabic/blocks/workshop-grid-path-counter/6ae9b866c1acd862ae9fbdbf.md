@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: الخطوة 1
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+في هذه الورشة، ستبني عداد مسارات شبكة.
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+ابدأ بإنشاء متغير باسم `warehouse` وتعيين قائمة فارغة له.
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+تمثل هذه القائمة أرضية المستودع على شكل شبكة. كل عنصر فيها سيكون قائمة تمثل صفًا.
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+يحتوي كل صف على أرقام، حيث يعني `0` مربعًا مفتوحًا و`1` مربعًا محجوزًا بصندوق لا يمكن لأي مسار المرور من خلاله.
 
 # --hints--
 
-You should have a variable named `warehouse`.
+يجب أن يكون لديك متغير باسم `warehouse`.
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+يجب أن يكون متغير `warehouse` لديك قائمة فارغة.
 
 ```js
 ({

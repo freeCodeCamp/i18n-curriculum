@@ -1,19 +1,19 @@
 ---
 id: 6ae9cacde260754bf8be90bc
-title: Step 14
+title: Hatua 14
 challengeType: 20
 dashedName: step-14
 ---
 
 # --description--
 
-Your function works, but it does a lot of repeated work.
+Kitendakazi chako kinafanya kazi, lakini hufanya kazi nyingi zinazojirudia.
 
-To see that in action, add `print(row, col)` as the first line of the function body and take a look at the terminal.
+Ili kuona hilo likifanyika, ongeza `print(row, col)` kama mstari wa kwanza wa mwili wa kitendakazi na tazama kwenye terminali.
 
 # --hints--
 
-Your `count_paths_top_down` function should have `print(row, col)` as its first line.
+Kitendakazi chako cha `count_paths_top_down` kinapaswa kuwa na `print(row, col)` kama mstari wake wa kwanza.
 
 ```js
 ({

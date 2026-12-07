@@ -1,33 +1,33 @@
 ---
 id: 68caaaef4afb18aab8a684d4
-title: Step 34
+title: 34단계
 challengeType: 20
 dashedName: step-34
 ---
 
 # --description--
 
-It's time to test your new setter. Try to assign invalid values such as a random string or the current level (`trainee`) to `charlie_brown.level` and see the error messages in the terminal.
+새로운 setter를 테스트할 시간입니다. `charlie_brown.level`에 무작위 문자열이나 현재 레벨인 `trainee` 같은 잘못된 값을 할당해 보고 터미널에 나타나는 오류 메시지를 확인하세요.
 
-Once you've done that, remove the lines raising errors and set `charlie_brown.level` to the string `junior`.
+그렇게 했으면, 오류를 발생시키는 줄을 제거하고 `charlie_brown.level`을 문자열 `junior`로 설정하세요.
 
-Then, print `charlie_brown` again and, as you did before, print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places. This way, you can see the new level and the new salary in the terminal.
+그다음, `charlie_brown`을 다시 출력하고 이전과 같이 `Base salary: $`를 출력한 뒤 `charlie_brown`의 급여를 소수점 둘째 자리까지 포맷해서 출력하세요. 이렇게 하면 터미널에서 새로운 레벨과 새로운 급여를 확인할 수 있습니다.
 
 # --hints--
 
-You should set `charlie_brown.level` to the string `junior`.
+`charlie_brown.level`에 문자열 `junior`을 할당해야 합니다.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).has_stmt("charlie_brown.level = 'junior'")`)) })
 ```
 
-You should print `charlie_brown` after setting `charlie_brown.level` to `junior`.
+`charlie_brown.level`을 `junior`로 설정한 후 `charlie_brown`을 출력하세요.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)")`)) })
 ```
 
-You should print `Base salary: $` followed by `charlie_brown`'s salary formatted to two decimal places after setting `charlie_brown.level` to `junior`.
+`charlie_brown.level`을 `junior`로 설정한 후 `Base salary: $`를 출력하고 이어서 `charlie_brown`의 급여를 소수점 둘째 자리까지 포맷해서 출력하세요.
 
 ```js
 ({ test: () => assert(runPython(`_Node(_code).is_ordered("charlie_brown.level = 'junior'", "print(charlie_brown)", "print(f'Base salary: \${charlie_brown.salary:.2f}')")`)) })

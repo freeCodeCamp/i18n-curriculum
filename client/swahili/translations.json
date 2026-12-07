@@ -749,6 +749,12 @@
       "exit-modal-yes": "Ndiyo, nataka kuondoka kwenye jaribio fupi",
       "exit-modal-no": "Hapana, ningependa kuendelea na jaribio fupi"
     },
+    "exit-project-modal": {
+      "header": "Utaacha mradi huu?",
+      "body": "Kabla ya kuacha, hakikisha umehifadhi msimbo wako. Unataka kuacha mradi huu?",
+      "yes": "Acha",
+      "no": "Kaa"
+    },
     "exam": {
       "qualified": "Hongera, umekamilisha mahitaji yote ya kustahili mtihani.",
       "not-qualified": "Hujatimiza mahitaji ya kustahili mtihani. Ili kustahili, tafadhali maliza changamoto zifuatazo:",

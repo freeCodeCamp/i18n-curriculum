@@ -1,19 +1,19 @@
 ---
 id: 6ae9cacde260754bf8be90bc
-title: Step 14
+title: الخطوة 14
 challengeType: 20
 dashedName: step-14
 ---
 
 # --description--
 
-Your function works, but it does a lot of repeated work.
+تعمل دالتك، لكنها تنفذ الكثير من العمل المكرر.
 
-To see that in action, add `print(row, col)` as the first line of the function body and take a look at the terminal.
+لرؤية ذلك أثناء التنفيذ، أضف `print(row, col)` كأول سطر في جسم الدالة واطلع على الطرفية.
 
 # --hints--
 
-Your `count_paths_top_down` function should have `print(row, col)` as its first line.
+يجب أن تحتوي دالة `count_paths_top_down` على `print(row, col)` كأول سطر.
 
 ```js
 ({

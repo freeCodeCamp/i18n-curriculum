@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: Paso 1
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+En este taller, construirás un contador de rutas en una rejilla.
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+Comienza creando una variable llamada `warehouse` y asignándole una lista vacía.
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+Esta lista representa el piso del almacén como una rejilla. Cada elemento será una lista que representa una fila.
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+Cada fila contendrá números, donde `0` significa un cuadrado abierto y `1` significa un cuadrado bloqueado por una caja por el que no puede pasar ninguna ruta.
 
 # --hints--
 
-You should have a variable named `warehouse`.
+Debes tener una variable llamada `warehouse`.
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+Tu variable `warehouse` debe ser una lista vacía.
 
 ```js
 ({

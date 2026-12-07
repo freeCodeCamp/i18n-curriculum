@@ -1,24 +1,24 @@
 ---
 id: 6b009970bbf38fae6ceac3cc
-title: Step 4
+title: الخطوة 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-To access a value in a dictionary, write the name of the dictionary followed by the key inside square brackets:
+للوصول إلى قيمة في القاموس، اكتب اسم القاموس متبوعًا بالمفتاح داخل أقواس مربعة:
 
 ```py
 my_dict = {'name': 'Ada', 'age': 36}
 print(my_dict['name'])  # Ada
 ```
 
-Print the value of the `email` key of `contact`.
+اطبع قيمة المفتاح `email` في `contact`.
 
 # --hints--
 
-You should print `contact['email']`.
+يجب أن تطبع `contact['email']`.
 
 ```js
 ({ test: () => runPython(`

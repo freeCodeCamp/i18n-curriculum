@@ -1,24 +1,24 @@
 ---
 id: 6b009970bbf38fae6ceac3cc
-title: Step 4
+title: Крок 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-To access a value in a dictionary, write the name of the dictionary followed by the key inside square brackets:
+Щоб отримати доступ до значення в словнику, напишіть ім'я словника, а потім ключ у квадратних дужках:
 
 ```py
 my_dict = {'name': 'Ada', 'age': 36}
 print(my_dict['name'])  # Ada
 ```
 
-Print the value of the `email` key of `contact`.
+Виведіть значення ключа `email` зі словника `contact`.
 
 # --hints--
 
-You should print `contact['email']`.
+Ви повинні вивести `contact['email']`.
 
 ```js
 ({ test: () => runPython(`

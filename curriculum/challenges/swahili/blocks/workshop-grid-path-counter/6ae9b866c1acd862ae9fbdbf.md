@@ -1,23 +1,23 @@
 ---
 id: 6ae9b866c1acd862ae9fbdbf
-title: Step 1
+title: Hatua 1
 challengeType: 20
 dashedName: step-1
 ---
 
 # --description--
 
-In this workshop, you'll build a grid path counter.
+Katika warsha hii, utaunda kielekezi cha njia za gridi.
 
-Begin by creating a variable named `warehouse` and assigning it an empty list.
+Anza kwa kuunda kigezo kinachoitwa `warehouse` na kuweka thamani ya orodha tupu.
 
-This list represents the warehouse floor as a grid. Each item in it will be a list that represents a row.
+Orodha hii inawakilisha sakafu ya ghala kama gridi. Kila kipengee ndani yake kitakuwa orodha inayowakilisha safu.
 
-Each row will contain numbers, where `0` means an open square and `1` means a square blocked by a box that no path can go through.
+Kila safu itakuwa na nambari, ambapo `0` inamaanisha mraba wazi na `1` inamaanisha mraba uliozuiwa na sanduku ambao hakuna njia inayoweza kupita.
 
 # --hints--
 
-You should have a variable named `warehouse`.
+Unapaswa kuwa na kigezo kinachoitwa `warehouse`.
 
 ```js
 ({
@@ -28,7 +28,7 @@ You should have a variable named `warehouse`.
 })
 ```
 
-Your `warehouse` variable should be an empty list.
+Kigezo chako cha `warehouse` kinapaswa kuwa orodha tupu.
 
 ```js
 ({

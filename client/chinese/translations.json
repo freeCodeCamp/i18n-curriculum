@@ -749,6 +749,12 @@
       "exit-modal-yes": "是的，我要离开测验",
       "exit-modal-no": "不，我想继续测验"
     },
+    "exit-project-modal": {
+      "header": "离开此项目？",
+      "body": "离开前，请确保你已储存代码。你确定要离开此项目吗？",
+      "yes": "离开",
+      "no": "留下"
+    },
     "exam": {
       "qualified": "恭喜，你已完成所有考试资格要求。",
       "not-qualified": "你尚未满足考试资格要求。请完成以下挑战以获得资格：",

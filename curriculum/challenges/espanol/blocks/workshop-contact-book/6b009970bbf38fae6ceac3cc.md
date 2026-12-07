@@ -1,24 +1,24 @@
 ---
 id: 6b009970bbf38fae6ceac3cc
-title: Step 4
+title: Paso 4
 challengeType: 20
 dashedName: step-4
 ---
 
 # --description--
 
-To access a value in a dictionary, write the name of the dictionary followed by the key inside square brackets:
+Para acceder a un valor en un diccionario, escribe el nombre del diccionario seguido de la clave dentro de corchetes:
 
 ```py
 my_dict = {'name': 'Ada', 'age': 36}
 print(my_dict['name'])  # Ada
 ```
 
-Print the value of the `email` key of `contact`.
+Imprime el valor de la clave `email` de `contact`.
 
 # --hints--
 
-You should print `contact['email']`.
+Debes imprimir `contact['email']`.
 
 ```js
 ({ test: () => runPython(`

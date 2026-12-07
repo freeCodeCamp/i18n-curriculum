@@ -1,19 +1,19 @@
 ---
 id: 6ae9beefa9c96f1b5d4d9de5
-title: Step 5
+title: 5단계
 challengeType: 20
 dashedName: step-5
 ---
 
 # --description--
 
-Next, you'll create a function that counts the paths to any square. A path can only move right or down, so it can only enter a square from above or from the left. That means the number of paths to a square is the sum of the paths to the square above it and the square to its left.
+다음으로, 임의의 칸까지 가는 경로 수를 세는 함수를 만들 거예요. 경로는 오른쪽이나 아래로만 이동할 수 있으므로, 칸에 들어올 수 있는 방향은 위쪽이나 왼쪽뿐입니다. 따라서 한 칸까지 가는 경로 수는 그 칸 위와 왼쪽 칸까지 가는 경로 수의 합입니다.
 
-To do this, create a function named `count_paths_top_down` with `grid`, `row` and `col` as the parameters. Add `pass` to its body for now.
+이를 위해 `grid`, `row`, `col`을 매개변수로 받는 `count_paths_top_down` 함수를 만드세요. 함수 본문에는 일단 `pass`를 추가하세요.
 
 # --hints--
 
-You should define a function named `count_paths_top_down`.
+`count_paths_top_down`라는 이름의 함수를 정의하세요.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should define a function named `count_paths_top_down`.
 })
 ```
 
-Your `count_paths_top_down` function should have `grid`, `row` and `col` as its parameters.
+`count_paths_top_down` 함수는 `grid`, `row`, `col`을 매개변수로 가져야 합니다.
 
 ```js
 ({
@@ -37,7 +37,7 @@ Your `count_paths_top_down` function should have `grid`, `row` and `col` as its 
 })
 ```
 
-You should add `pass` to the body of your `count_paths_top_down` function.
+`count_paths_top_down` 함수 본문에 `pass`를 추가하세요.
 
 ```js
 ({
