@@ -1,0 +1,90 @@
+name: Sync curriculum with freeCodeCamp main
+
+on:
+  workflow_dispatch:
+    inputs:
+      english_start_commit:
+        description: >-
+          Full SHA of the freeCodeCamp main commit the locales last matched.
+          Leave empty to start where the last merged sync pull request ended.
+        required: false
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+env:
+  SYNC_BRANCH: chore/sync-curriculum-with-fcc-main
+  ENGLISH_REPO: freeCodeCamp/freeCodeCamp
+  MARKER: "English main commit:"
+  SCRIPTS: .github/scripts/sync-curriculum-with-fcc-main
+
+jobs:
+  sync:
+    name: Sync curriculum with freeCodeCamp main
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write # Starts the submodule update workflow.
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts/sync-curriculum-with-fcc-main
+            curriculum/challenges
+
+      - name: Fetch freeCodeCamp main
+        id: target
+        run: |
+          ENGLISH_DIR="$RUNNER_TEMP/freeCodeCamp"
+          {
+            echo "ENGLISH_DIR=$ENGLISH_DIR"
+            echo "SUMMARY_FILE=$RUNNER_TEMP/summary.md"
+          } >> "$GITHUB_ENV"
+          git init --quiet "$ENGLISH_DIR"
+          git -C "$ENGLISH_DIR" remote add origin "https://github.com/$ENGLISH_REPO.git"
+          # Commits only. The sync fetches the trees and files it needs.
+          git -C "$ENGLISH_DIR" fetch --quiet --filter=tree:0 --no-tags origin main
+          echo "sha=$(git -C "$ENGLISH_DIR" rev-parse FETCH_HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Find the English starting commit
+        id: start
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_START: ${{ inputs.english_start_commit }}
+          TARGET: ${{ steps.target.outputs.sha }}
+        run: bash "$SCRIPTS/find-start-commit.sh"
+
+      - name: Apply English changes to every locale
+        env:
+          START: ${{ steps.start.outputs.sha }}
+          TARGET: ${{ steps.target.outputs.sha }}
+        run: >-
+          node "$SCRIPTS/apply-english-changes.mjs"
+          --english-repo "$ENGLISH_DIR"
+          --from "$START"
+          --to "$TARGET"
+          --i18n-repo "$GITHUB_WORKSPACE"
+          --summary-file "$SUMMARY_FILE"
+
+      - name: Commit, open, and merge the sync pull request
+        id: publish
+        env:
+          CAMPERBOT_EMAIL: ${{ secrets.ACTIONS_CAMPERBOT_EMAIL }}
+          GH_TOKEN: ${{ secrets.CROWDIN_CAMPERBOT_PAT }}
+          START: ${{ steps.start.outputs.sha }}
+          TARGET: ${{ steps.target.outputs.sha }}
+        run: bash "$SCRIPTS/publish-pull-request.sh"
+
+      - name: Update the i18n-curriculum submodule in freeCodeCamp
+        if: steps.publish.outputs.merged == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-submodule.yml --repo "$GITHUB_REPOSITORY" --ref main
