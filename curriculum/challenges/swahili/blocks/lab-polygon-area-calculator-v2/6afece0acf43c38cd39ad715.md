@@ -1,53 +1,52 @@
 ---
 id: 6afece0acf43c38cd39ad715
-title: Tengeneza kipimo cha eneo la mstatili
+title: Build a Polygon Area Calculator
 challengeType: 27
 dashedName: build-a-polygon-area-calculator
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-Katika maabara hii, utatumia programu inayotegemea vitu kuunda darasa la `Rectangle` na darasa la `Square`. Darasa la `Square` linapaswa kuwa darasa ndogo la `Rectangle` na kurithi njia zake na sifa za kipengele.
+In this lab, you will use object-oriented programming to create a `Rectangle` class and a `Square` class. The `Square` class should be a subclass of `Rectangle` and inherit its methods and attributes.
 
-**Lengo:** Timiza hadithi za watumizi zilizo hapa chini na upite vipimo vyote ili kumaliza maabara.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**Hadithi za watumizi:**
+**User Stories:**
 
-1. Unapaswa kuunda darasa la `Rectangle`.
+1. You should create a `Rectangle` class.
 
-2. Wakati kitu cha `Rectangle` kinapotengenezwa, kinapaswa kuanzishwa na sifa za `width` na `height`, zinazotegemewa na sifa za kipengele `_width` na `_height`. Tafsiri wapokeaji (getters) kwa kutumia `@property` na wapokeaji wa kuweka thamani (setters) kwa kutumia `@width.setter` na `@height.setter`. Anzisha vipimo kupitia wapokeaji hawa. Darasa linapaswa kuwa na sifa na njia zifuatazo:
+2. When a `Rectangle` object is created, it should be initialized with `width` and `height` properties, backed by `_width` and `_height` attributes. Define getters using `@property` and setters using `@width.setter` and `@height.setter`. Initialize the dimensions through these setters. The class should contain the following properties and method:
 
-    - `width`: Inapokea au kuweka upana wa mstatili.
-    - `height`: Inapokea au kuweka urefu wa mstatili.
-    - `area`: Sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property` inayorudisha eneo (\\( \text{width} \times \text{height} \\)).
-    - `perimeter`: Sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property` inayorudisha pembejeo \\( 2(\text{width} + \text{height}) \\).
-    - `diagonal`: Sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property` inayorudisha diagonal \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
-    - `picture`: Sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property` inayorudisha mfuatano wa herufi unaowakilisha umbo kwa kutumia mistari ya `*`. Idadi ya mistari inapaswa kuwa sawa na urefu na idadi ya `*` katika kila mstari inapaswa kuwa sawa na upana. Kila mstari unapaswa kumalizika na mstari mpya (`\n`). Ikiwa upana au urefu ni zaidi ya `50`, hii inapaswa kurudisha mfuatano wa herufi: `Too big for picture.`
-    - `amount_inside`: Njia inayochukua umbo lingine (mraba au mstatili) kama hoja. Inarudisha idadi ya mara ambazo umbo lililopitishwa linaweza kufikia ndani ya umbo (bila kugeuza). Kwa mfano, mraba mbili zenye pande za `4` zinaweza kufikia ndani ya mstatili wenye upana wa `4` na urefu wa `8`.
+    - `width`: Gets or sets the width of the rectangle.
+    - `height`: Gets or sets the height of the rectangle.
+    - `area`: A read-only property defined using `@property` that returns area (\\( \text{width} \times \text{height} \\)).
+    - `perimeter`: A read-only property defined using `@property` that returns perimeter \\( 2(\text{width} + \text{height}) \\).
+    - `diagonal`: A read-only property defined using `@property` that returns diagonal \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
+    - `picture`: A read-only property defined using `@property` that returns a string that represents the shape using lines of `*`. The number of lines should be equal to the height and the number of `*` in each line should be equal to the width. There should be a new line (`\n`) at the end of each line. If the width or height is larger than `50`, this should return the string: `Too big for picture.`
+    - `amount_inside`: A method that takes another shape (square or rectangle) as an argument. Returns the number of times the passed in shape could fit inside the shape (with no rotations). For instance, two squares with sides of `4` could fit inside a rectangle with a width of `4` and a height of `8`.
 
-3. Ikiwa mfano wa `Rectangle` unawakilishwa kama mfuatano wa herufi, unapaswa kuonekana kama: `Rectangle(width=5, height=10)`.
+3. If an instance of a `Rectangle` is represented as a string, it should look like: `Rectangle(width=5, height=10)`.
 
-4. Unapaswa kuunda darasa la `Square` ambalo ni darasa ndogo la `Rectangle`.
-5. Wakati kitu cha `Square` kinapotengenezwa, kinapaswa kuanzishwa na urefu wa upande mmoja tu. Njia ya `__init__` inapaswa kuita `super().__init__(side, side)` kuanzisha vipimo vyote kupitia darasa la `Rectangle`.
-6. Darasa la `Square` linapaswa kuwa na sifa zifuatazo zenye wapokeaji na wapokeaji wa kuweka thamani. Wapokeaji wa `width` na `height` wanaweza kutumika tena kutoka `Rectangle` au kufafanuliwa katika `Square`:
+4. You should create a `Square` class that subclasses `Rectangle`.
+5. When a `Square` object is created, it should be initialized with a single side length. The `__init__` method should call `super().__init__(side, side)` to initialize both dimensions through the `Rectangle` class.
+6. The `Square` class should contain the following properties with getters and setters. The `width` and `height` getters may be reused from `Rectangle` or defined in `Square`:
 
-    - `width`: Inarudisha upana. Mpokeaji wake wa kuweka thamani unapaswa ghairi mpokeaji wa kuweka thamani kutoka darasa la `Rectangle` na kuweka upana na urefu wote kwa urefu wa upande.
-    - `height`: Inarudisha urefu. Mpokeaji wake wa kuweka thamani unapaswa ghairi mpokeaji wa kuweka thamani kutoka darasa la `Rectangle` na kuweka upana na urefu wote kwa urefu wa upande.
-    - `side`: Inarudisha urefu wa upande wa sasa. Mpokeaji wake wa kuweka thamani huweka urefu na upana wa mraba sawa na urefu wa upande. Tafsiri hizi kwa kutumia `@property` na `@side.setter`.
+    - `width`: Returns the width. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
+    - `height`: Returns the height. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
+    - `side`: Returns the current side length. Its setter sets the height and width of the square equal to the side length. Define these using `@property` and `@side.setter`.
 
-7. Darasa la `Square` linapaswa kurithi sifa za hesabu za darasa la `Rectangle` na njia ya `amount_inside`.
-8. Ikiwa mfano wa `Square` utaonyeshwa kama mfuatano wa herufi, unapaswa kuonekana kama: `Square(side=9)`.
+7. The `Square` class should inherit the `Rectangle` class calculation properties and `amount_inside` method.
+8. If an instance of a `Square` is represented as a string, it should look like: `Square(side=9)`.
 
-9. Vipimo lazima viwe nambari kamili chanya. Tumia sheria hizi wakati wa ujenzi na mgawo wa thamani kwa `width`, `height`, au `side`:
+9. Dimensions must be positive integers. Apply these rules during construction and assignments to `width`, `height`, or `side`:
 
-    - Kwa thamani ambazo si nambari kamili, ikiwa ni pamoja na thamani za kweli au siyo kweli, ondoa `TypeError` yenye ujumbe `Dimension must be an integer.`
-    - Kwa nambari kamili ambazo ni ndogo au sawa na sifuri, ondoa `ValueError` yenye ujumbe `Dimension must be positive.`
-    - Ikiwa sasisho linakataa, acha vipimo vyote viwili vilivyopo visibadilike.
+    - For values that are not integers, including booleans, raise a `TypeError` with the message `Dimension must be an integer.`
+    - For integers less than or equal to zero, raise a `ValueError` with the message `Dimension must be positive.`
+    - If an update is rejected, leave both existing dimensions unchanged.
 
-10. Madarasa yote mawili yanapaswa kufafanua njia za `__repr__` zinazorudisha maonyesho ya mtindo wa kijenzi kwa kutumia vipimo vya sasa. Kwa mfano, `repr(Rectangle(5, 10))` inapaswa kurudisha `Rectangle(5, 10)`, na `repr(Square(9))` inapaswa kurudisha `Square(9)`.
+10. Both classes should define `__repr__` methods that return constructor-style representations using the current dimensions. For example, `repr(Rectangle(5, 10))` should return `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
 
-## Mfano wa Matumizi
+## Usage Example
 
 ```py
 rect = Rectangle(10, 5)
@@ -69,7 +68,7 @@ rect.width = 16
 print(rect.amount_inside(sq))
 ```
 
-Msimbo huo unapaswa kuchapisha:
+That code should print:
 
 ```md
 50
@@ -92,7 +91,7 @@ Square(side=4)
 
 # --hints--
 
-Unapaswa kufafanua darasa la `Rectangle`.
+You should define a `Rectangle` class.
 
 ```js
 ({ test: () => runPython(`
@@ -100,7 +99,7 @@ assert _Node(_code).has_class("Rectangle")
 `) });
 ```
 
-`Rectangle.width` inapaswa kuwa na mpokeaji aliyepewa alama ya `@property` na mpokeaji wa kuweka thamani aliyepewa alama ya `@width.setter`.
+`Rectangle.width` should have a getter decorated with `@property` and a setter decorated with `@width.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -112,7 +111,7 @@ assert Rectangle.width.fget is not None and Rectangle.width.fset is not None
 `) });
 ```
 
-`Rectangle.height` inapaswa kuwa na mpokeaji aliyepewa alama ya `@property` na mpokeaji wa kuweka thamani aliyepewa alama ya `@height.setter`.
+`Rectangle.height` should have a getter decorated with `@property` and a setter decorated with `@height.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -124,7 +123,7 @@ assert Rectangle.height.fget is not None and Rectangle.height.fset is not None
 `) });
 ```
 
-`Rectangle(3, 6)` inapaswa kuanzisha `width` na `_width` kuwa `3`, na `height` na `_height` kuwa `6`.
+`Rectangle(3, 6)` should initialize `width` and `_width` to `3`, and `height` and `_height` to `6`.
 
 ```js
 ({ test: () => runPython(`
@@ -136,7 +135,7 @@ assert (rect.width, rect.height) == (3, 6)
 `) });
 ```
 
-Kijenzi cha `Rectangle` kinapaswa kuanzisha vipimo vyake kupitia wapokeaji wa sifa.
+The `Rectangle` constructor should initialize its dimensions through the property setters.
 
 ```js
 ({ test: () => runPython(`
@@ -155,7 +154,7 @@ assert ('width', 3) in rect.calls and ('height', 6) in rect.calls
 `) });
 ```
 
-Kuweka `8` kwa `width` ya `Rectangle(3, 6)` kunapaswa kusasisha `width` na `_width` bila kubadilisha kipimo kingine.
+Assigning `8` to the `width` of `Rectangle(3, 6)` should update `width` and `_width` without changing the other dimension.
 
 ```js
 ({ test: () => runPython(`
@@ -165,7 +164,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (8, 6, 8, 6)
 `) });
 ```
 
-Kuweka `8` kwa `height` ya `Rectangle(3, 6)` kunapaswa kusasisha `height` na `_height` bila kubadilisha kipimo kingine.
+Assigning `8` to the `height` of `Rectangle(3, 6)` should update `height` and `_height` without changing the other dimension.
 
 ```js
 ({ test: () => runPython(`
@@ -175,7 +174,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (3, 8, 3, 8)
 `) });
 ```
 
-`Rectangle(3, 6).area` inapaswa kurudisha `18` na kuonyesha mabadiliko ya vipimo baadaye.
+`Rectangle(3, 6).area` should return `18` and reflect later dimension changes.
 
 ```js
 ({ test: () => runPython(`
@@ -188,7 +187,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).perimeter` inapaswa kurudisha `18` na kuonyesha mabadiliko ya vipimo baadaye.
+`Rectangle(3, 6).perimeter` should return `18` and reflect later dimension changes.
 
 ```js
 ({ test: () => runPython(`
@@ -201,7 +200,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).diagonal` inapaswa kurudisha `6.708203932499369` na kuonyesha mabadiliko ya vipimo baadaye.
+`Rectangle(3, 6).diagonal` should return `6.708203932499369` and reflect later dimension changes.
 
 ```js
 ({ test: () => runPython(`
@@ -214,7 +213,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle.area` inapaswa kuwa sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property`.
+`Rectangle.area` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -231,7 +230,7 @@ else:
 `) });
 ```
 
-`Rectangle.perimeter` inapaswa kuwa sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property`.
+`Rectangle.perimeter` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -248,7 +247,7 @@ else:
 `) });
 ```
 
-`Rectangle.diagonal` inapaswa kuwa sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property`.
+`Rectangle.diagonal` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -265,7 +264,7 @@ else:
 `) });
 ```
 
-`Rectangle.picture` inapaswa kuwa sifa ya kusoma tu iliyofafanuliwa kwa kutumia `@property`.
+`Rectangle.picture` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -282,7 +281,7 @@ else:
 `) });
 ```
 
-`Rectangle(3, 2).picture` inapaswa kurudisha mfuatano wa herufi `***\n***\n`.
+`Rectangle(3, 2).picture` should return the string `***\n***\n`.
 
 ```js
 ({ test: () => runPython(`
@@ -292,7 +291,7 @@ for width, height in [(1, 4), (50, 1), (1, 50), (50, 50)]:
 `) });
 ```
 
-`Rectangle(51, 1).picture` na `Rectangle(1, 51).picture` zinapaswa kurudisha mfuatano wa herufi `Too big for picture.`
+`Rectangle(51, 1).picture` and `Rectangle(1, 51).picture` should return the string `Too big for picture.`
 
 ```js
 ({ test: () => runPython(`
@@ -301,7 +300,7 @@ for width, height in [(51, 1), (1, 51), (60, 70)]:
 `) });
 ```
 
-`Rectangle(15, 10).amount_inside(Square(5))` inapaswa kurudisha `6` bila kugeuza umbo lolote.
+`Rectangle(15, 10).amount_inside(Square(5))` should return `6` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -309,7 +308,7 @@ assert Rectangle(15, 10).amount_inside(Square(5)) == 6
 `) });
 ```
 
-`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` inapaswa kurudisha `1` bila kugeuza umbo lolote.
+`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` should return `1` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -317,7 +316,7 @@ assert Rectangle(4, 8).amount_inside(Rectangle(3, 6)) == 1
 `) });
 ```
 
-`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` inapaswa kurudisha `0` bila kugeuza umbo lolote.
+`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` should return `0` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -325,7 +324,7 @@ assert Rectangle(2, 3).amount_inside(Rectangle(3, 6)) == 0
 `) });
 ```
 
-`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` inapaswa kurudisha `0` bila kugeuza umbo lolote.
+`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` should return `0` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -333,7 +332,7 @@ assert Rectangle(3, 8).amount_inside(Rectangle(4, 2)) == 0
 `) });
 ```
 
-`Square(8).amount_inside(Rectangle(3, 2))` inapaswa kurudisha `8` bila kugeuza umbo lolote.
+`Square(8).amount_inside(Rectangle(3, 2))` should return `8` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -341,7 +340,7 @@ assert Square(8).amount_inside(Rectangle(3, 2)) == 8
 `) });
 ```
 
-`Square` inapaswa kurithi kutoka `Rectangle`.
+`Square` should inherit from `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -350,7 +349,7 @@ assert issubclass(Square, Rectangle)
 `) });
 ```
 
-`Square(5)` inapaswa kuita `super().__init__(5, 5)` kuanzisha vipimo vyote viwili.
+`Square(5)` should call `super().__init__(5, 5)` to initialize both dimensions.
 
 ```js
 ({ test: () => runPython(`
@@ -380,7 +379,7 @@ finally:
 `) });
 ```
 
-`Square.side` inapaswa kuwa na mpokeaji aliyepewa alama ya `@property` na mpokeaji wa kuweka thamani aliyepewa alama ya `@side.setter`.
+`Square.side` should have a getter decorated with `@property` and a setter decorated with `@side.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -390,7 +389,7 @@ assert any(method.has_decorators("side.setter") for method in methods)
 `) });
 ```
 
-Kuweka `2` kwa `width` kwenye `Square(5)` kunapaswa kuweka `width`, `height`, na `side` kuwa `2`.
+Assigning `2` to `width` on `Square(5)` should set `width`, `height`, and `side` to `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -403,7 +402,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Kuweka `2` kwa `height` kwenye `Square(5)` kunapaswa kuweka `width`, `height`, na `side` kuwa `2`.
+Assigning `2` to `height` on `Square(5)` should set `width`, `height`, and `side` to `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -416,7 +415,7 @@ for value in [2, 7]:
 `) });
 ```
 
-Kuweka `2` kwa `side` kwenye `Square(5)` kunapaswa kuweka `width`, `height`, na `side` kuwa `2`.
+Assigning `2` to `side` on `Square(5)` should set `width`, `height`, and `side` to `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -429,7 +428,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square` inapaswa kurithi `area`, `perimeter`, `diagonal`, `picture`, na `amount_inside` kutoka `Rectangle`.
+`Square` should inherit `area`, `perimeter`, `diagonal`, `picture`, and `amount_inside` from `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -439,7 +438,7 @@ for name in ['area', 'perimeter', 'diagonal', 'picture', 'amount_inside']:
 `) });
 ```
 
-Baada ya kuweka `Square(5).side` kuwa `2`, eneo lake linapaswa kuwa `4`, pembejeo `8`, diagonal `2.8284271247461903`, na picha `**\n**\n`.
+After setting `Square(5).side` to `2`, its area should be `4`, perimeter `8`, diagonal `2.8284271247461903`, and picture `**\n**\n`.
 
 ```js
 ({ test: () => runPython(`
@@ -455,7 +454,7 @@ assert Square(51).picture == 'Too big for picture.'
 `) });
 ```
 
-Kutengeneza mfano wa `Rectangle` au `Square` kwa thamani zisizo za nambari kamili kunapaswa kuleta `TypeError` yenye ujumbe `Dimension must be an integer.`
+Instantiating `Rectangle` or `Square` with non-integer values should raise a `TypeError` with the message `Dimension must be an integer.`
 
 ```js
 ({ test: () => runPython(`
@@ -470,7 +469,7 @@ for value in [1.5, "3", None, True, False]:
 `) });
 ```
 
-Kuweka thamani zisizo za nambari kamili kwa `width`, `height`, au `side` kunapaswa kuleta `TypeError` yenye ujumbe `Dimension must be an integer.` na kuacha vipimo visibadilike.
+Assigning non-integer values to `width`, `height`, or `side` should raise a `TypeError` with the message `Dimension must be an integer.` and leave the dimensions unchanged.
 
 ```js
 ({ test: () => runPython(`
@@ -490,7 +489,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-Kutengeneza mfano wa `Rectangle` au `Square` kwa thamani ndogo au sawa na sifuri kunapaswa kuleta `ValueError` yenye ujumbe `Dimension must be positive.`
+Instantiating `Rectangle` or `Square` with values less than or equal to zero should raise a `ValueError` with the message `Dimension must be positive.`
 
 ```js
 ({ test: () => runPython(`
@@ -505,7 +504,7 @@ for value in [0, -1, -10]:
 `) });
 ```
 
-Kuweka thamani ndogo au sawa na sifuri kwa `width`, `height`, au `side` kunapaswa kuleta `ValueError` yenye ujumbe `Dimension must be positive.` na kuacha vipimo visibadilike.
+Assigning values less than or equal to zero to `width`, `height`, or `side` should raise a `ValueError` with the message `Dimension must be positive.` and leave the dimensions unchanged.
 
 ```js
 ({ test: () => runPython(`
@@ -525,7 +524,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-`str(Rectangle(5, 10))` inapaswa kurudisha mfuatano wa herufi `Rectangle(width=5, height=10)`, na `str(Square(9))` inapaswa kurudisha mfuatano wa herufi `Square(side=9)`.
+`str(Rectangle(5, 10))` should return the string `Rectangle(width=5, height=10)`, and `str(Square(9))` should return the string `Square(side=9)`.
 
 ```js
 ({ test: () => runPython(`
@@ -534,7 +533,7 @@ assert str(Square(9)) == 'Square(side=9)'
 `) });
 ```
 
-Baada ya sasisho la vipimo, `str` inapaswa kurudisha mfuatano wa herufi `Rectangle(width=7, height=2)` kwa mstatili wenye upana `7` na urefu `2`, na `Square(side=4)` kwa mraba wenye upande `4`.
+After dimension updates, `str` should return the string `Rectangle(width=7, height=2)` for a rectangle with width `7` and height `2`, and `Square(side=4)` for a square with side `4`.
 
 ```js
 ({ test: () => runPython(`
@@ -547,7 +546,7 @@ assert str(square) == 'Square(side=4)'
 `) });
 ```
 
-`repr(Rectangle(5, 10))` inapaswa kurudisha mfuatano wa herufi `Rectangle(5, 10)`, na `repr(Square(9))` inapaswa kurudisha `Square(9)`.
+`repr(Rectangle(5, 10))` should return the string `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
 
 ```js
 ({ test: () => runPython(`
@@ -556,7 +555,7 @@ assert repr(Square(9)) == 'Square(9)'
 `) });
 ```
 
-Baada ya sasisho la vipimo, `repr` inapaswa kurudisha mfuatano wa herufi `Rectangle(7, 2)` kwa mstatili wenye upana `7` na urefu `2`, na `Square(4)` kwa mraba wenye upande `4`.
+After dimension updates, `repr` should return the string `Rectangle(7, 2)` for a rectangle with width `7` and height `2`, and `Square(4)` for a square with side `4`.
 
 ```js
 ({ test: () => runPython(`

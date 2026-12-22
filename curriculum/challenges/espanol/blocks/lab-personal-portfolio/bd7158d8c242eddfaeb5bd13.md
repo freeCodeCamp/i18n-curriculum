@@ -1,42 +1,41 @@
 ---
 id: bd7158d8c242eddfaeb5bd13
-title: Construir una cartera personal
+title: Build a Personal Portfolio
 challengeType: 25
 dashedName: build-a-personal-portfolio
 demoType: onClick
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-**Objetivo:** Cumplir con las historias de usuario a continuación y pasar todas las pruebas para completar el laboratorio.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**Historias de usuario:**
+**User Stories:**
 
-1. Tu portafolio debe tener una sección de bienvenida con un `id` de `welcome-section`.
-2. La sección de bienvenida debe tener un elemento `h1` que contenga texto.
-3. Su cartera debería tener una sección de proyectos con un `id` de `project-section`.
-4. La sección de proyectos debe tener al menos un elemento con una `class` llamada `project-tile` para mantener el proyecto.
-5. La sección de proyectos debe contener al menos un enlace que redirija a un proyecto.
-6. Tu portafolio debe tener una barra de navegación con un id de `navbar`.
-7. La barra de navegación debe tener al menos un enlace donde puedas hacer clic para navegar a diferentes secciones de la página.
-8. Tu portafolio debe tener un enlace con un id de `profile-link`, el cual abra tu GitHub o perfil de freeCodeCamp en una pestaña nueva.
-9. Tu portafolio debe tener al menos una consulta de medios.
-10. La altura de la sección de bienvenida debe ser igual a la altura de viewport.
-11. La barra de navegación siempre debe estar en la parte superior del viewport.
+1. Your portfolio should have a welcome section with an `id` of `welcome-section`.
+2. The welcome section should have an `h1` element that contains text.
+3. Your portfolio should have a projects section with an `id` of `project-section`.
+4. The projects section should contain at least one element with a `class` of `project-tile` to hold a project.
+5. The projects section should contain at least one link to a project.
+6. Your portfolio should have a navbar with an id of `navbar`.
+7. The navbar should contain at least one link that you can click on to navigate to different sections of the page.
+8. Your portfolio should have a link with an id of `profile-link`, which opens your GitHub or freeCodeCamp profile in a new tab.
+9. Your portfolio should have at least one media query.
+10. The height of the welcome section should be equal to the height of the viewport.
+11. The navbar should always be at the top of the viewport.
 
-**Nota:** Asegúrate de vincular tu hoja de estilos en tu HTML y aplica tu CSS.
+**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
 
 # --hints--
 
-Tu portafolio debe tener una sección "Bienvenida" con un `id` de `welcome-section`.
+Your portfolio should have a "Welcome" section with an `id` of `welcome-section`.
 
 ```js
 const el = document.getElementById('welcome-section');
 assert.isNotNull(el);
 ```
 
-Tu elemento `#welcome-section` debe contener un elemento `h1`.
+Your `#welcome-section` element should contain an `h1` element.
 
 ```js
 assert.isAbove(
@@ -46,7 +45,7 @@ assert.isAbove(
 );
 ```
 
-No debes tener ningún elemento `h1` dentro del elemento `#welcome-section`.
+You should not have any empty `h1` elements within `#welcome-section` element.
 
 ```js
 assert.isAbove(
@@ -56,14 +55,14 @@ assert.isAbove(
 );
 ```
 
-Deberías tener una sección "Projects" con un `id` de `project-section`.
+You should have a "Projects" section with an `id` of `project-section`.
 
 ```js
 const el = document.getElementById('project-section');
 assert.isNotNull(el);
 ```
 
-Tu portafolio debe contener al menos un elemento con una clase de `project-tile`.
+Your portfolio should contain at least one element with a class of `project-tile`.
 
 ```js
 assert.isAbove(
@@ -72,20 +71,20 @@ assert.isAbove(
 );
 ```
 
-Tu elemento `#project-section` debería contener al menos un elemento `a`.
+Your `#project-section` element should contain at least one `a` element.
 
 ```js
 assert.isAbove(document.querySelectorAll('#project-section a').length, 0);
 ```
 
-Tu portafolio debe tener una barra de navegación con un `id` de `navbar`.
+Your portfolio should have a navbar with an `id` of `navbar`.
 
 ```js
 const el = document.getElementById('navbar');
 assert.isNotNull(el);
 ```
 
-Tu elemento `#navbar` debe contener al menos un elemento `a` cuyo atributo `href` comience con `#`.
+Your `#navbar` element should contain at least one `a` element whose `href` attribute starts with `#`.
 
 ```js
 const links = [...document.querySelectorAll('#navbar a')].filter(
@@ -95,7 +94,7 @@ const links = [...document.querySelectorAll('#navbar a')].filter(
 assert.isAbove(links.length, 0, 'Navbar should contain an anchor link ');
 ```
 
-Tu portafolio debe tener un elemento `a` con un `id` de `profile-link`.
+Your portfolio should have an `a` element with an `id` of `profile-link`.
 
 ```js
 const el = document.getElementById('profile-link');
@@ -103,7 +102,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-Tu elemento `#profile-link` debe tener un atributo `target` de `_blank`.
+Your `#profile-link` element should have a `target` attribute of `_blank`.
 
 ```js
 const el = document.getElementById('profile-link');
@@ -111,7 +110,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-Tu portafolio debe usar al menos una consulta de medios.
+Your portfolio should use at least one media query.
 
 ```js
 const htmlSourceAttr = Array.from(document.querySelectorAll('source')).map(el => el.getAttribute('media'))
@@ -119,7 +118,7 @@ const cssCheck = new __helpers.CSSHelp(document).getCSSRules('media')
 assert.isTrue(cssCheck.length > 0 || htmlSourceAttr.length > 0);
 ```
 
-Tu elemento `#navbar` debe estar siempre en la parte superior del viewport.
+Your `#navbar` element should always be at the top of the viewport.
 
 ```js
   const timeout = milliseconds =>

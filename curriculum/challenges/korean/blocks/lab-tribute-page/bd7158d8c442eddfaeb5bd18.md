@@ -1,33 +1,32 @@
 ---
 id: bd7158d8c442eddfaeb5bd18
-title: 헌정 페이지 만들기
+title: Build a Tribute Page
 challengeType: 25
 demoType: onClick
 dashedName: build-a-tribute-page
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-**목표:** 아래 사용자 스토리를 충족하고 모든 테스트를 통과하여 실습을 완료하세요.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**사용자 스토리:**
+**User Stories:**
 
-1. 헌정 페이지에는 `main` 요소가 있어야 하며, 이 요소에는 모든 다른 요소를 포함하는 `id`가 `main`여야 합니다.
-1. `id`가 `title`인 요소가 있어야 하며, 이 요소에는 헌정 페이지의 주제를 설명하는 문자열(예: "Dr. Norman Borlaug")이 포함되어야 합니다.
-1. `figure` 또는 `div` 요소 중 하나가 `id`가 `img-div`인 요소를 포함해야 합니다.
-1. `#img-div` 요소 안에는 `img` 요소가 있어야 하며, 이에 상응하는 `id="image"`가 있어야 합니다.
-1. `#img-div` 요소 안에는 `id="img-caption"`가 상응하는 요소가 있어야 하며, 이 요소에는 `#img-div`에 표시된 이미지를 설명하는 텍스트 내용이 포함되어야 합니다.
-1. 헌정 페이지의 주제를 설명하는 텍스트 내용을 포함하는 `id="tribute-info"`가 상응하는 요소가 있어야 합니다.
-1. `a` 요소에는 `id="tribute-link"`가 상응하는 요소가 있어야 하며, 이 요소는 헌정 페이지 주제에 대한 추가 정보를 제공하는 외부 사이트로 링크해야 합니다. 힌트: 링크가 새 탭에서 열리도록 하려면 `target` 속성을 `_blank`로 설정해야 합니다.
-1. `#image`는 부모 요소의 너비에 상대적으로 크기를 조절할 수 있도록 `max-width`와 `height` 속성을 사용해야 하며, 원래 크기를 초과하지 않아야 합니다.
-1. `img` 요소는 부모 요소 내에서 가운데 정렬되어야 합니다.
+1. Your tribute page should have a `main` element with a corresponding `id` of `main`, which contains all other elements.
+1. You should see an element with an `id` of `title`, which contains a string (i.e. text), that describes the subject of the tribute page (e.g. "Dr. Norman Borlaug").
+1. You should see either a `figure` or a `div` element with an `id` of `img-div`.
+1. Within the `#img-div` element, you should see an `img` element with a corresponding `id="image"`.
+1. Within the `#img-div` element, you should see an element with a corresponding `id="img-caption"` that contains textual content describing the image shown in `#img-div`.
+1. You should see an element with a corresponding `id="tribute-info"`, which contains textual content describing the subject of the tribute page.
+1. You should see an `a` element with a corresponding `id="tribute-link"`, which links to an outside site, that contains additional information about the subject of the tribute page. HINT: You must give your element an attribute of `target` and set it to `_blank` in order for your link to open in a new tab.
+1. Your `#image` should use `max-width` and `height` properties to resize responsively, relative to the width of its parent element, without exceeding its original size.
+1. Your `img` element should be centered within its parent element.
 
-**참고:** HTML에 스타일시트를 링크하고 CSS를 적용했는지 확인하세요.
+**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
 
 # --hints--
 
-`main` 요소가 `id`가 `main`인 속성을 가져야 합니다.
+You should have a `main` element with an `id` of `main`.
 
 ```js
 const el = document.getElementById('main');
@@ -35,7 +34,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'MAIN');
 ```
 
-`#img-div`, `#image`, `#img-caption`, `#tribute-info`, `#tribute-link`는 모두 `#main`의 자손 요소여야 합니다.
+Your `#img-div`, `#image`, `#img-caption`, `#tribute-info`, and `#tribute-link` should all be descendants of `#main`.
 
 ```js
 const el1 = document.querySelector('#main #img-div');
@@ -50,14 +49,14 @@ assert.isNotNull(el4);
 assert.isNotNull(el5);
 ```
 
-`id`가 `title`인 요소가 있어야 합니다.
+You should have an element with an `id` of `title`.
 
 ```js
 const el = document.getElementById('title');
 assert.isNotNull(el);
 ```
 
-`#title`는 비어 있으면 안 됩니다.
+Your `#title` should not be empty.
 
 ```js
 const el = document.getElementById('title');
@@ -65,7 +64,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText.trim());
 ```
 
-`figure` 또는 `div` 요소가 `id`가 `img-div`인 속성을 가져야 합니다.
+You should have a `figure` or `div` element with an `id` of `img-div`.
 
 ```js
 const el = document.getElementById('img-div');
@@ -73,7 +72,7 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGURE');
 ```
 
-`img` 요소가 `id`가 `image`인 속성을 가져야 합니다.
+You should have an `img` element with an `id` of `image`.
 
 ```js
 const el = document.getElementById('image');
@@ -81,14 +80,14 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'IMG');
 ```
 
-`#image`는 `#img-div`의 자손 요소여야 합니다.
+Your `#image` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #image');
 assert.isNotNull(el);
 ```
 
-`figcaption` 또는 `div` 요소가 `id`가 `img-caption`인 속성을 가져야 합니다.
+You should have a `figcaption` or `div` element with an `id` of `img-caption`.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -96,14 +95,14 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGCAPTION');
 ```
 
-`#img-caption`는 `#img-div`의 자손 요소여야 합니다.
+Your `#img-caption` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #img-caption');
 assert.isNotNull(el);
 ```
 
-`#img-caption`는 비어 있으면 안 됩니다.
+Your `#img-caption` should not be empty.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -111,14 +110,14 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-`id`가 `tribute-info`인 요소가 있어야 합니다.
+You should have an element with an `id` of `tribute-info`.
 
 ```js
 const el = document.getElementById('tribute-info');
 assert.isNotNull(el);
 ```
 
-`#tribute-info`는 비어 있으면 안 됩니다.
+Your `#tribute-info` should not be empty.
 
 ```js
 const el = document.getElementById('tribute-info');
@@ -126,7 +125,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-`a` 요소가 `id`가 `tribute-link`인 속성을 가져야 합니다.
+You should have an `a` element with an `id` of `tribute-link`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -134,7 +133,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-`#tribute-link`는 `href` 속성과 값을 가져야 합니다.
+Your `#tribute-link` should have an `href` attribute and value.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -143,7 +142,7 @@ assert.isNotNull(el.href);
 assert.isNotEmpty(el.href);
 ```
 
-`#tribute-link`는 `target` 속성을 `_blank`로 설정해야 합니다.
+Your `#tribute-link` should have a `target` attribute set to `_blank`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -151,7 +150,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-`img` 요소가 `display`가 `block`인 속성을 가져야 합니다.
+Your `img` element should have a `display` of `block`.
 
 ```js
 const img = document.getElementById('image');
@@ -160,7 +159,7 @@ const style = imgStyle?.getPropertyValue('display');
 assert.strictEqual(style, 'block');
 ```
 
-`#image`는 `max-width`가 `100%`인 속성을 가져야 합니다.
+Your `#image` should have a `max-width` of `100%`.
 
 ```js
 const img = document.getElementById('image');
@@ -169,7 +168,7 @@ const style = imgStyle?.getPropertyValue('max-width');
 assert.strictEqual(style, '100%');
 ```
 
-`#image`는 `height`가 `auto`인 속성을 가져야 합니다.
+Your `#image` should have a `height` of `auto`.
 
 ```js
 // taken from the testable-projects repo
@@ -183,7 +182,7 @@ img?.style.setProperty('display', oldDisplayValue, oldDisplayPriority);
 assert.strictEqual(heightValue, 'auto');
 ```
 
-`#image`는 부모 요소 내에서 가운데 정렬되어야 합니다.
+Your `#image` should be centered within its parent.
 
 ```js
 // taken from the testable-projects repo

@@ -1,23 +1,22 @@
 ---
 id: 5f1a4ef5d5d6b5ab580fc6ae
-title: 天体データベースを作成する
-challengeType: 13
+title: Build a Celestial Bodies Database
+challengeType: 12
 url: freeCodeCamp/learn-celestial-bodies-database
 dashedName: lab-celestial-bodies-database
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-このプロジェクトでは、PostgreSQLを使って天体のデータベースを作成します。
+For this project, you will build a database of celestial bodies using PostgreSQL.
 
 # --instructions--
 
-**重要：** プロジェクトのすべてのテストに合格したら、ステップ2を完了できるように、データベースのダンプを`universe.sql`ファイルに保存してください。仮想マシン内にその方法の説明があります。
+**Important:** After you pass all the project tests, save a dump of your database into a `universe.sql` file so you can complete step 2. There will be instructions on how to do that within the virtual machine.
 
 # --notes--
 
-必要なファイル: `universe.sql`
+Required files: `universe.sql`
 
 # --hints--
 

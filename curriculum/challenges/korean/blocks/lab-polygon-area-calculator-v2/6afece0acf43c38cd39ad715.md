@@ -1,53 +1,52 @@
 ---
 id: 6afece0acf43c38cd39ad715
-title: 다각형 넓이 계산기 만들기
+title: Build a Polygon Area Calculator
 challengeType: 27
 dashedName: build-a-polygon-area-calculator
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-이 실습에서는 객체지향 프로그래밍을 사용해 `Rectangle` 클래스와 `Square` 클래스를 만드세요. `Square` 클래스는 `Rectangle`의 서브클래스여야 하며, 그 메서드와 속성을 상속받아야 합니다.
+In this lab, you will use object-oriented programming to create a `Rectangle` class and a `Square` class. The `Square` class should be a subclass of `Rectangle` and inherit its methods and attributes.
 
-**목표:** 아래 사용자 스토리를 충족하고 모든 테스트를 통과하여 실습을 완료하세요.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**사용자 스토리:**
+**User Stories:**
 
-1. `Rectangle` 클래스를 만들어야 합니다.
+1. You should create a `Rectangle` class.
 
-2. `Rectangle` 객체가 생성될 때, `_width`와 `_height` 속성으로 지원되는 `width`와 `height` 속성으로 초기화되어야 합니다. `@property`를 사용해 getter를 정의하고, `@width.setter`와 `@height.setter`를 사용해 setter를 정의하세요. 이 setter들을 통해 크기를 초기화하세요. 클래스는 다음 속성과 메서드를 포함해야 합니다:
+2. When a `Rectangle` object is created, it should be initialized with `width` and `height` properties, backed by `_width` and `_height` attributes. Define getters using `@property` and setters using `@width.setter` and `@height.setter`. Initialize the dimensions through these setters. The class should contain the following properties and method:
 
-    - `width`: 사각형의 너비를 가져오거나 설정합니다.
-    - `height`: 사각형의 높이를 가져오거나 설정합니다.
-    - `area`: `@property`로 정의된 읽기 전용 속성으로, 넓이(\\( \text{width} \times \text{height} \\))를 반환합니다.
-    - `perimeter`: `@property`로 정의된 읽기 전용 속성으로, 둘레 \\( 2(\text{width} + \text{height}) \\)를 반환합니다.
-    - `diagonal`: `@property`로 정의된 읽기 전용 속성으로, 대각선 길이 \\( \sqrt{\text{width}^2 + \text{height}^2} \\)를 반환합니다.
-    - `picture`: `@property`로 정의된 읽기 전용 속성으로, `*` 문자로 모양을 나타내는 문자열을 반환합니다. 줄 수는 높이와 같고, 각 줄의 `*` 개수는 너비와 같아야 합니다. 각 줄 끝에는 새 줄(`\n`)이 있어야 합니다. 너비나 높이가 `50`보다 크면 `Too big for picture.` 문자열을 반환해야 합니다.
-    - `amount_inside`: 다른 도형(정사각형 또는 사각형)을 인수로 받는 메서드입니다. 회전 없이 전달된 도형이 현재 도형 안에 몇 번 들어갈 수 있는지 반환합니다. 예를 들어, 한 변이 `4`인 정사각형 두 개가 너비 `4` 높이 `8`인 사각형 안에 들어갈 수 있습니다.
+    - `width`: Gets or sets the width of the rectangle.
+    - `height`: Gets or sets the height of the rectangle.
+    - `area`: A read-only property defined using `@property` that returns area (\\( \text{width} \times \text{height} \\)).
+    - `perimeter`: A read-only property defined using `@property` that returns perimeter \\( 2(\text{width} + \text{height}) \\).
+    - `diagonal`: A read-only property defined using `@property` that returns diagonal \\( \sqrt{\text{width}^2 + \text{height}^2} \\).
+    - `picture`: A read-only property defined using `@property` that returns a string that represents the shape using lines of `*`. The number of lines should be equal to the height and the number of `*` in each line should be equal to the width. There should be a new line (`\n`) at the end of each line. If the width or height is larger than `50`, this should return the string: `Too big for picture.`
+    - `amount_inside`: A method that takes another shape (square or rectangle) as an argument. Returns the number of times the passed in shape could fit inside the shape (with no rotations). For instance, two squares with sides of `4` could fit inside a rectangle with a width of `4` and a height of `8`.
 
-3. `Rectangle` 인스턴스가 문자열로 표현되면 `Rectangle(width=5, height=10)`처럼 보여야 합니다.
+3. If an instance of a `Rectangle` is represented as a string, it should look like: `Rectangle(width=5, height=10)`.
 
-4. `Rectangle`을 서브클래스로 하는 `Square` 클래스를 만드세요.
-5. `Square` 객체가 생성될 때, 한 변의 길이로 초기화되어야 합니다. `__init__` 메서드는 `super().__init__(side, side)`를 호출해 `Rectangle` 클래스에서 두 차원을 초기화해야 합니다.
-6. `Square` 클래스는 다음 속성들을 getter와 setter로 포함해야 합니다. `width`와 `height` getter는 `Rectangle`에서 재사용하거나 `Square`에서 정의할 수 있습니다:
+4. You should create a `Square` class that subclasses `Rectangle`.
+5. When a `Square` object is created, it should be initialized with a single side length. The `__init__` method should call `super().__init__(side, side)` to initialize both dimensions through the `Rectangle` class.
+6. The `Square` class should contain the following properties with getters and setters. The `width` and `height` getters may be reused from `Rectangle` or defined in `Square`:
 
-    - `width`: 너비를 반환합니다. setter는 `Rectangle` 클래스의 setter를 재정의하여 너비와 높이를 모두 한 변의 길이로 설정해야 합니다.
-    - `height`: 높이를 반환합니다. setter는 `Rectangle` 클래스의 setter를 재정의하여 너비와 높이를 모두 한 변의 길이로 설정해야 합니다.
-    - `side`: 현재 한 변의 길이를 반환합니다. setter는 정사각형의 너비와 높이를 한 변의 길이와 같게 설정합니다. `@property`와 `@side.setter`를 사용해 정의하세요.
+    - `width`: Returns the width. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
+    - `height`: Returns the height. Its setter should override the setter from the `Rectangle` class and set both width and height to the side length.
+    - `side`: Returns the current side length. Its setter sets the height and width of the square equal to the side length. Define these using `@property` and `@side.setter`.
 
-7. `Square` 클래스는 `Rectangle` 클래스의 계산 속성과 `amount_inside` 메서드를 상속받아야 합니다.
-8. `Square` 인스턴스를 문자열로 나타내면 `Square(side=9)`처럼 보여야 합니다.
+7. The `Square` class should inherit the `Rectangle` class calculation properties and `amount_inside` method.
+8. If an instance of a `Square` is represented as a string, it should look like: `Square(side=9)`.
 
-9. 크기는 양의 정수여야 합니다. 생성과 `width`, `height`, `side` 할당 시 다음 규칙을 적용하세요:
+9. Dimensions must be positive integers. Apply these rules during construction and assignments to `width`, `height`, or `side`:
 
-    - 불리언을 포함해 정수가 아닌 값에 대해선 `Dimension must be an integer.` 메시지와 함께 `TypeError`를 발생시키세요.
-    - 0 이하의 정수에 대해선 `Dimension must be positive.` 메시지와 함께 `ValueError`를 발생시키세요.
-    - 업데이트가 거부되면 기존 두 크기는 변경하지 마세요.
+    - For values that are not integers, including booleans, raise a `TypeError` with the message `Dimension must be an integer.`
+    - For integers less than or equal to zero, raise a `ValueError` with the message `Dimension must be positive.`
+    - If an update is rejected, leave both existing dimensions unchanged.
 
-10. 두 클래스 모두 현재 크기를 사용해 생성자 스타일 표현을 반환하는 `__repr__` 메서드를 정의해야 합니다. 예를 들어, `repr(Rectangle(5, 10))`은 `Rectangle(5, 10)`을, `repr(Square(9))`는 `Square(9)`를 반환해야 합니다.
+10. Both classes should define `__repr__` methods that return constructor-style representations using the current dimensions. For example, `repr(Rectangle(5, 10))` should return `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
 
-## 사용 예시
+## Usage Example
 
 ```py
 rect = Rectangle(10, 5)
@@ -69,7 +68,7 @@ rect.width = 16
 print(rect.amount_inside(sq))
 ```
 
-해당 코드는 다음을 출력해야 합니다:
+That code should print:
 
 ```md
 50
@@ -92,7 +91,7 @@ Square(side=4)
 
 # --hints--
 
-`Rectangle` 클래스를 정의하세요.
+You should define a `Rectangle` class.
 
 ```js
 ({ test: () => runPython(`
@@ -100,7 +99,7 @@ assert _Node(_code).has_class("Rectangle")
 `) });
 ```
 
-`Rectangle.width`는 `@property`로 장식된 getter와 `@width.setter`로 장식된 setter를 가져야 합니다.
+`Rectangle.width` should have a getter decorated with `@property` and a setter decorated with `@width.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -112,7 +111,7 @@ assert Rectangle.width.fget is not None and Rectangle.width.fset is not None
 `) });
 ```
 
-`Rectangle.height`는 `@property`로 장식된 getter와 `@height.setter`로 장식된 setter를 가져야 합니다.
+`Rectangle.height` should have a getter decorated with `@property` and a setter decorated with `@height.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -124,7 +123,7 @@ assert Rectangle.height.fget is not None and Rectangle.height.fset is not None
 `) });
 ```
 
-`Rectangle(3, 6)`은 `width`와 `_width`를 `3`으로, `height`와 `_height`를 `6`으로 초기화해야 합니다.
+`Rectangle(3, 6)` should initialize `width` and `_width` to `3`, and `height` and `_height` to `6`.
 
 ```js
 ({ test: () => runPython(`
@@ -136,7 +135,7 @@ assert (rect.width, rect.height) == (3, 6)
 `) });
 ```
 
-`Rectangle` 생성자는 속성 setter를 통해 크기를 초기화해야 합니다.
+The `Rectangle` constructor should initialize its dimensions through the property setters.
 
 ```js
 ({ test: () => runPython(`
@@ -155,7 +154,7 @@ assert ('width', 3) in rect.calls and ('height', 6) in rect.calls
 `) });
 ```
 
-`Rectangle(3, 6)`의 `width`에 `8`을 할당하면 다른 크기는 변경하지 않고 `width`와 `_width`만 업데이트해야 합니다.
+Assigning `8` to the `width` of `Rectangle(3, 6)` should update `width` and `_width` without changing the other dimension.
 
 ```js
 ({ test: () => runPython(`
@@ -165,7 +164,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (8, 6, 8, 6)
 `) });
 ```
 
-`Rectangle(3, 6)`의 `height`에 `8`을 할당하면 다른 크기는 변경하지 않고 `height`와 `_height`만 업데이트해야 합니다.
+Assigning `8` to the `height` of `Rectangle(3, 6)` should update `height` and `_height` without changing the other dimension.
 
 ```js
 ({ test: () => runPython(`
@@ -175,7 +174,7 @@ assert (rect.width, rect.height, rect._width, rect._height) == (3, 8, 3, 8)
 `) });
 ```
 
-`Rectangle(3, 6).area`는 `18`을 반환하고 이후 크기 변경을 반영해야 합니다.
+`Rectangle(3, 6).area` should return `18` and reflect later dimension changes.
 
 ```js
 ({ test: () => runPython(`
@@ -188,7 +187,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).perimeter`는 `18`을 반환하고 이후 크기 변경을 반영해야 합니다.
+`Rectangle(3, 6).perimeter` should return `18` and reflect later dimension changes.
 
 ```js
 ({ test: () => runPython(`
@@ -201,7 +200,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle(3, 6).diagonal`은 `6.708203932499369`를 반환하고 이후 크기 변경을 반영해야 합니다.
+`Rectangle(3, 6).diagonal` should return `6.708203932499369` and reflect later dimension changes.
 
 ```js
 ({ test: () => runPython(`
@@ -214,7 +213,7 @@ for width, height in [(7, 2), (4, 9)]:
 `) });
 ```
 
-`Rectangle.area`는 `@property`로 정의된 읽기 전용 속성이어야 합니다.
+`Rectangle.area` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -231,7 +230,7 @@ else:
 `) });
 ```
 
-`Rectangle.perimeter`는 `@property`로 정의된 읽기 전용 속성이어야 합니다.
+`Rectangle.perimeter` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -248,7 +247,7 @@ else:
 `) });
 ```
 
-`Rectangle.diagonal`는 `@property`로 정의된 읽기 전용 속성이어야 합니다.
+`Rectangle.diagonal` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -265,7 +264,7 @@ else:
 `) });
 ```
 
-`Rectangle.picture`는 `@property`로 정의된 읽기 전용 속성이어야 합니다.
+`Rectangle.picture` should be a read-only property defined using `@property`.
 
 ```js
 ({ test: () => runPython(`
@@ -282,7 +281,7 @@ else:
 `) });
 ```
 
-`Rectangle(3, 2).picture`는 문자열 `***\n***\n`를 반환해야 합니다.
+`Rectangle(3, 2).picture` should return the string `***\n***\n`.
 
 ```js
 ({ test: () => runPython(`
@@ -292,7 +291,7 @@ for width, height in [(1, 4), (50, 1), (1, 50), (50, 50)]:
 `) });
 ```
 
-`Rectangle(51, 1).picture`와 `Rectangle(1, 51).picture`는 문자열 `Too big for picture.`를 반환해야 합니다.
+`Rectangle(51, 1).picture` and `Rectangle(1, 51).picture` should return the string `Too big for picture.`
 
 ```js
 ({ test: () => runPython(`
@@ -301,7 +300,7 @@ for width, height in [(51, 1), (1, 51), (60, 70)]:
 `) });
 ```
 
-`Rectangle(15, 10).amount_inside(Square(5))`는 회전 없이 `6`을 반환해야 합니다.
+`Rectangle(15, 10).amount_inside(Square(5))` should return `6` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -309,7 +308,7 @@ assert Rectangle(15, 10).amount_inside(Square(5)) == 6
 `) });
 ```
 
-`Rectangle(4, 8).amount_inside(Rectangle(3, 6))`는 회전 없이 `1`을 반환해야 합니다.
+`Rectangle(4, 8).amount_inside(Rectangle(3, 6))` should return `1` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -317,7 +316,7 @@ assert Rectangle(4, 8).amount_inside(Rectangle(3, 6)) == 1
 `) });
 ```
 
-`Rectangle(2, 3).amount_inside(Rectangle(3, 6))`는 회전 없이 `0`을 반환해야 합니다.
+`Rectangle(2, 3).amount_inside(Rectangle(3, 6))` should return `0` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -325,7 +324,7 @@ assert Rectangle(2, 3).amount_inside(Rectangle(3, 6)) == 0
 `) });
 ```
 
-`Rectangle(3, 8).amount_inside(Rectangle(4, 2))`는 회전 없이 `0`을 반환해야 합니다.
+`Rectangle(3, 8).amount_inside(Rectangle(4, 2))` should return `0` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -333,7 +332,7 @@ assert Rectangle(3, 8).amount_inside(Rectangle(4, 2)) == 0
 `) });
 ```
 
-`Square(8).amount_inside(Rectangle(3, 2))`는 회전 없이 `8`을 반환해야 합니다.
+`Square(8).amount_inside(Rectangle(3, 2))` should return `8` without rotating either shape.
 
 ```js
 ({ test: () => runPython(`
@@ -341,7 +340,7 @@ assert Square(8).amount_inside(Rectangle(3, 2)) == 8
 `) });
 ```
 
-`Square`는 `Rectangle`을 상속해야 합니다.
+`Square` should inherit from `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -350,7 +349,7 @@ assert issubclass(Square, Rectangle)
 `) });
 ```
 
-`Square(5)`는 `super().__init__(5, 5)`를 호출해 두 차원을 초기화해야 합니다.
+`Square(5)` should call `super().__init__(5, 5)` to initialize both dimensions.
 
 ```js
 ({ test: () => runPython(`
@@ -380,7 +379,7 @@ finally:
 `) });
 ```
 
-`Square.side`는 `@property`로 장식된 getter와 `@side.setter`로 장식된 setter를 가져야 합니다.
+`Square.side` should have a getter decorated with `@property` and a setter decorated with `@side.setter`.
 
 ```js
 ({ test: () => runPython(`
@@ -390,7 +389,7 @@ assert any(method.has_decorators("side.setter") for method in methods)
 `) });
 ```
 
-`Square(5)`의 `width`에 `2`를 할당하면 `width`, `height`, `side`가 모두 `2`로 설정되어야 합니다.
+Assigning `2` to `width` on `Square(5)` should set `width`, `height`, and `side` to `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -403,7 +402,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square(5)`의 `height`에 `2`를 할당하면 `width`, `height`, `side`가 모두 `2`로 설정되어야 합니다.
+Assigning `2` to `height` on `Square(5)` should set `width`, `height`, and `side` to `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -416,7 +415,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square(5)`의 `side`에 `2`를 할당하면 `width`, `height`, `side`가 모두 `2`로 설정되어야 합니다.
+Assigning `2` to `side` on `Square(5)` should set `width`, `height`, and `side` to `2`.
 
 ```js
 ({ test: () => runPython(`
@@ -429,7 +428,7 @@ for value in [2, 7]:
 `) });
 ```
 
-`Square`는 `Rectangle`에서 `area`, `perimeter`, `diagonal`, `picture`, `amount_inside`를 상속해야 합니다.
+`Square` should inherit `area`, `perimeter`, `diagonal`, `picture`, and `amount_inside` from `Rectangle`.
 
 ```js
 ({ test: () => runPython(`
@@ -439,7 +438,7 @@ for name in ['area', 'perimeter', 'diagonal', 'picture', 'amount_inside']:
 `) });
 ```
 
-`Square(5).side`를 `2`로 설정한 후, 넓이는 `4`, 둘레는 `8`, 대각선은 `2.8284271247461903`, 그림은 `**\n**\n`이어야 합니다.
+After setting `Square(5).side` to `2`, its area should be `4`, perimeter `8`, diagonal `2.8284271247461903`, and picture `**\n**\n`.
 
 ```js
 ({ test: () => runPython(`
@@ -455,7 +454,7 @@ assert Square(51).picture == 'Too big for picture.'
 `) });
 ```
 
-`Rectangle` 또는 `Square`를 정수가 아닌 값으로 생성하면 `Dimension must be an integer.` 메시지와 함께 `TypeError`가 발생해야 합니다.
+Instantiating `Rectangle` or `Square` with non-integer values should raise a `TypeError` with the message `Dimension must be an integer.`
 
 ```js
 ({ test: () => runPython(`
@@ -470,7 +469,7 @@ for value in [1.5, "3", None, True, False]:
 `) });
 ```
 
-`width`, `height`, `side`에 정수가 아닌 값을 할당하면 `Dimension must be an integer.` 메시지와 함께 `TypeError`가 발생하고 크기는 변경되지 않아야 합니다.
+Assigning non-integer values to `width`, `height`, or `side` should raise a `TypeError` with the message `Dimension must be an integer.` and leave the dimensions unchanged.
 
 ```js
 ({ test: () => runPython(`
@@ -490,7 +489,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-`Rectangle` 또는 `Square`를 0 이하 값으로 생성하면 `Dimension must be positive.` 메시지와 함께 `ValueError`가 발생해야 합니다.
+Instantiating `Rectangle` or `Square` with values less than or equal to zero should raise a `ValueError` with the message `Dimension must be positive.`
 
 ```js
 ({ test: () => runPython(`
@@ -505,7 +504,7 @@ for value in [0, -1, -10]:
 `) });
 ```
 
-`width`, `height`, `side`에 0 이하 값을 할당하면 `Dimension must be positive.` 메시지와 함께 `ValueError`가 발생하고 크기는 변경되지 않아야 합니다.
+Assigning values less than or equal to zero to `width`, `height`, or `side` should raise a `ValueError` with the message `Dimension must be positive.` and leave the dimensions unchanged.
 
 ```js
 ({ test: () => runPython(`
@@ -525,7 +524,7 @@ for shape, names in [(Rectangle(3, 6), ['width', 'height']), (Square(5), ['width
 `) });
 ```
 
-`str(Rectangle(5, 10))`는 문자열 `Rectangle(width=5, height=10)`을 반환하고, `str(Square(9))`는 `Square(side=9)`를 반환해야 합니다.
+`str(Rectangle(5, 10))` should return the string `Rectangle(width=5, height=10)`, and `str(Square(9))` should return the string `Square(side=9)`.
 
 ```js
 ({ test: () => runPython(`
@@ -534,7 +533,7 @@ assert str(Square(9)) == 'Square(side=9)'
 `) });
 ```
 
-크기 변경 후, `str`은 너비 `7` 높이 `2`인 사각형에 대해 `Rectangle(width=7, height=2)`를, 한 변이 `4`인 정사각형에 대해 `Square(side=4)`를 반환해야 합니다.
+After dimension updates, `str` should return the string `Rectangle(width=7, height=2)` for a rectangle with width `7` and height `2`, and `Square(side=4)` for a square with side `4`.
 
 ```js
 ({ test: () => runPython(`
@@ -547,7 +546,7 @@ assert str(square) == 'Square(side=4)'
 `) });
 ```
 
-`repr(Rectangle(5, 10))`는 문자열 `Rectangle(5, 10)`을 반환하고, `repr(Square(9))`는 `Square(9)`를 반환해야 합니다.
+`repr(Rectangle(5, 10))` should return the string `Rectangle(5, 10)`, and `repr(Square(9))` should return `Square(9)`.
 
 ```js
 ({ test: () => runPython(`
@@ -556,7 +555,7 @@ assert repr(Square(9)) == 'Square(9)'
 `) });
 ```
 
-크기 변경 후, `repr`은 너비 `7` 높이 `2`인 사각형에 대해 `Rectangle(7, 2)`를, 한 변이 `4`인 정사각형에 대해 `Square(4)`를 반환해야 합니다.
+After dimension updates, `repr` should return the string `Rectangle(7, 2)` for a rectangle with width `7` and height `2`, and `Square(4)` for a square with side `4`.
 
 ```js
 ({ test: () => runPython(`

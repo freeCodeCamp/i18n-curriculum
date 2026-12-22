@@ -1,22 +1,22 @@
 ---
 id: 5f1a4ef5d5d6b5ab580fc6ae
-title: Erstellen Sie eine Datenbank für Himmelskörper
-challengeType: 13
+title: Build a Celestial Bodies Database
+challengeType: 12
 url: freeCodeCamp/learn-celestial-bodies-database
 dashedName: build-a-celestial-bodies-database
 ---
 
 # --description--
 
-Dies ist eines der erforderlichen Projekte, um Ihre Zertifizierung zu erhalten. Für dieses Projekt erstellen Sie eine Datenbank für Himmelskörper mit PostgreSQL.
+This is one of the required projects to earn your certification. For this project, you will build a database of celestial bodies using PostgreSQL.
 
 # --instructions--
 
-**Wichtig:** Nachdem Sie alle Tests des Projekts bestanden haben, speichern Sie einen Dump Ihrer Datenbank in einer `universe.sql` Datei, damit Sie Schritt 2 abschließen können. Es gibt Anweisungen, wie Sie das innerhalb der virtuellen Maschine machen.
+**Important:** After you pass all the project tests, save a dump of your database into a `universe.sql` file so you can complete step 2. There will be instructions how to do that within the virtual machine.
 
 # --notes--
 
-Erforderliche Dateien: `universe.sql`
+Required files: `universe.sql`
 
 # --hints--
 

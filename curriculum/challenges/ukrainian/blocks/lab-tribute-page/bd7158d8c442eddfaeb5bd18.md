@@ -1,33 +1,32 @@
 ---
 id: bd7158d8c442eddfaeb5bd18
-title: Створіть пам’ятну сторінку
+title: Build a Tribute Page
 challengeType: 25
 demoType: onClick
 dashedName: build-a-tribute-page
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-**Мета:** Виконайте наведені нижче історії користувача та пройдіть усі тести, щоб завершити лабораторну роботу.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**Історії користувача:**
+**User Stories:**
 
-1. Ваша пам’ятна сторінка повинна мати елемент `main` з відповідним `id` типу `main`, який містить усі інші елементи.
-1. Ви повинні бачити елемент з `id` рівним `title`, який містить рядок (текст), що описує тему пам’ятної сторінки (наприклад, "Dr. Norman Borlaug").
-1. Ви повинні бачити або елемент `figure`, або `div` з `id` рівним `img-div`.
-1. Всередині елемента `#img-div` ви повинні бачити елемент `img` з відповідним `id="image"`.
-1. Всередині елемента `#img-div` ви повинні бачити елемент з відповідним `id="img-caption"`, який містить текстовий вміст, що описує зображення, показане в `#img-div`.
-1. Ви повинні бачити елемент з відповідним `id="tribute-info"`, який містить текстовий вміст, що описує тему пам’ятної сторінки.
-1. Ви повинні бачити елемент `a` з відповідним `id="tribute-link"`, який посилається на зовнішній сайт і містить додаткову інформацію про тему пам’ятної сторінки. ПІДКАЗКА: Ви повинні додати атрибут `target` і встановити його в `_blank`, щоб посилання відкривалося в новій вкладці.
-1. Ваш `#image` повинен використовувати властивості `max-width` і `height` для адаптивного масштабування відносно ширини батьківського елемента, не перевищуючи свій початковий розмір.
-1. Ваш елемент `img` повинен бути центрований всередині свого батьківського елемента.
+1. Your tribute page should have a `main` element with a corresponding `id` of `main`, which contains all other elements.
+1. You should see an element with an `id` of `title`, which contains a string (i.e. text), that describes the subject of the tribute page (e.g. "Dr. Norman Borlaug").
+1. You should see either a `figure` or a `div` element with an `id` of `img-div`.
+1. Within the `#img-div` element, you should see an `img` element with a corresponding `id="image"`.
+1. Within the `#img-div` element, you should see an element with a corresponding `id="img-caption"` that contains textual content describing the image shown in `#img-div`.
+1. You should see an element with a corresponding `id="tribute-info"`, which contains textual content describing the subject of the tribute page.
+1. You should see an `a` element with a corresponding `id="tribute-link"`, which links to an outside site, that contains additional information about the subject of the tribute page. HINT: You must give your element an attribute of `target` and set it to `_blank` in order for your link to open in a new tab.
+1. Your `#image` should use `max-width` and `height` properties to resize responsively, relative to the width of its parent element, without exceeding its original size.
+1. Your `img` element should be centered within its parent element.
 
-**Примітка:** Обов’язково підключіть свій файл стилів у HTML і застосуйте CSS.
+**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
 
 # --hints--
 
-Ви повинні мати елемент `main` з `id` рівним `main`.
+You should have a `main` element with an `id` of `main`.
 
 ```js
 const el = document.getElementById('main');
@@ -35,7 +34,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'MAIN');
 ```
 
-Ваші `#img-div`, `#image`, `#img-caption`, `#tribute-info` і `#tribute-link` повинні бути нащадками `#main`.
+Your `#img-div`, `#image`, `#img-caption`, `#tribute-info`, and `#tribute-link` should all be descendants of `#main`.
 
 ```js
 const el1 = document.querySelector('#main #img-div');
@@ -50,14 +49,14 @@ assert.isNotNull(el4);
 assert.isNotNull(el5);
 ```
 
-Ви повинні мати елемент з `id` рівним `title`.
+You should have an element with an `id` of `title`.
 
 ```js
 const el = document.getElementById('title');
 assert.isNotNull(el);
 ```
 
-Ваш `#title` не повинен бути порожнім.
+Your `#title` should not be empty.
 
 ```js
 const el = document.getElementById('title');
@@ -65,7 +64,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText.trim());
 ```
 
-Ви повинні мати елемент `figure` або `div` з `id` рівним `img-div`.
+You should have a `figure` or `div` element with an `id` of `img-div`.
 
 ```js
 const el = document.getElementById('img-div');
@@ -73,7 +72,7 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGURE');
 ```
 
-Ви повинні мати елемент `img` з `id` рівним `image`.
+You should have an `img` element with an `id` of `image`.
 
 ```js
 const el = document.getElementById('image');
@@ -81,14 +80,14 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'IMG');
 ```
 
-Ваш `#image` повинен бути нащадком `#img-div`.
+Your `#image` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #image');
 assert.isNotNull(el);
 ```
 
-Ви повинні мати елемент `figcaption` або `div` з `id` рівним `img-caption`.
+You should have a `figcaption` or `div` element with an `id` of `img-caption`.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -96,14 +95,14 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGCAPTION');
 ```
 
-Ваш `#img-caption` повинен бути нащадком `#img-div`.
+Your `#img-caption` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #img-caption');
 assert.isNotNull(el);
 ```
 
-Ваш `#img-caption` не повинен бути порожнім.
+Your `#img-caption` should not be empty.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -111,14 +110,14 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-Ви повинні мати елемент з `id` рівним `tribute-info`.
+You should have an element with an `id` of `tribute-info`.
 
 ```js
 const el = document.getElementById('tribute-info');
 assert.isNotNull(el);
 ```
 
-Ваш `#tribute-info` не повинен бути порожнім.
+Your `#tribute-info` should not be empty.
 
 ```js
 const el = document.getElementById('tribute-info');
@@ -126,7 +125,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-Ви повинні мати елемент `a` з `id` рівним `tribute-link`.
+You should have an `a` element with an `id` of `tribute-link`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -134,7 +133,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-Ваш `#tribute-link` повинен мати атрибут `href` зі значенням.
+Your `#tribute-link` should have an `href` attribute and value.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -143,7 +142,7 @@ assert.isNotNull(el.href);
 assert.isNotEmpty(el.href);
 ```
 
-Ваш `#tribute-link` повинен мати атрибут `target`, встановлений у `_blank`.
+Your `#tribute-link` should have a `target` attribute set to `_blank`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -151,7 +150,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-Ваш елемент `img` повинен мати `display` рівним `block`.
+Your `img` element should have a `display` of `block`.
 
 ```js
 const img = document.getElementById('image');
@@ -160,7 +159,7 @@ const style = imgStyle?.getPropertyValue('display');
 assert.strictEqual(style, 'block');
 ```
 
-Ваш `#image` повинен мати `max-width` рівним `100%`.
+Your `#image` should have a `max-width` of `100%`.
 
 ```js
 const img = document.getElementById('image');
@@ -169,7 +168,7 @@ const style = imgStyle?.getPropertyValue('max-width');
 assert.strictEqual(style, '100%');
 ```
 
-Ваш `#image` повинен мати `height` рівним `auto`.
+Your `#image` should have a `height` of `auto`.
 
 ```js
 // taken from the testable-projects repo
@@ -183,7 +182,7 @@ img?.style.setProperty('display', oldDisplayValue, oldDisplayPriority);
 assert.strictEqual(heightValue, 'auto');
 ```
 
-Ваш `#image` повинен бути центрований всередині свого батьківського елемента.
+Your `#image` should be centered within its parent.
 
 ```js
 // taken from the testable-projects repo

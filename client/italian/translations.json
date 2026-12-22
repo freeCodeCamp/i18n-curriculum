@@ -1,4 +1,9 @@
 {
+  "404": {
+    "page-not-found": "Pagina non trovata",
+    "not-found": "404 non trovato:",
+    "heres-a-quote": "Non abbiamo trovato quello che cercavi, ma ecco una citazione:"
+  },
   "buttons": {
     "logged-in-cta-btn": "Inizia (è gratis)",
     "get-started": "Inizia",
@@ -16,8 +21,6 @@
     "show-cert": "Mostra certificazione",
     "claim-cert": "Richiedi certificazione",
     "save-progress": "Salva i progressi",
-    "accepted-honesty": "Hai accettato la nostra politica di onestà accademica.",
-    "agree-honesty": "Accetto la politica di onestà accademica di freeCodeCamp.",
     "save-portfolio": "Salva questo elemento del portfolio",
     "remove-portfolio": "Rimuovi questo elemento del portfolio",
     "add-portfolio": "Aggiungi un nuovo elemento al portfolio",
@@ -219,7 +222,7 @@
     "learn-spanish-heading": "Impara lo spagnolo professionale:",
     "learn-chinese-heading": "Impara il cinese professionale:",
     "professional-certs-heading": "Certificazioni professionali:",
-    "interview-prep-heading": "Preparati per il colloquio da sviluppatore:",
+    "interview-prep-heading": "More ways to learn:",
     "legacy-curriculum-heading": "I nostri corsi archiviati:",
     "next-heading": "Prova il nostro curriculum beta:",
     "upcoming-heading": "Curriculum in arrivo:",
@@ -241,9 +244,9 @@
         ]
       },
       {
-        "question": "freeCodeCamp è davvero gratuito?",
+        "question": "Is freeCodeCamp really free?",
         "answer": [
-          "Sì. Ogni aspetto di freeCodeCamp è al 100% gratuito. I corsi, i progetti e persino le certificazioni."
+          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
         ]
       },
       {
@@ -271,9 +274,9 @@
         ]
       },
       {
-        "question": "Come ottengo le certificazioni verificate gratuite?",
+        "question": "How do I earn the free verified certifications?",
         "answer": [
-          "Per ogni certificazione, devi costruire i suoi 5 progetti di certificazione e far superare tutti i test dei progetti per poter richiedere la certificazione."
+          "Pass the certification exam to be able to claim your certification."
         ]
       },
       {
@@ -344,7 +347,6 @@
       "account": "Account",
       "certs": "Certificazioni",
       "legacy-certs": "Certificazioni legacy",
-      "honesty": "Politica di onestà accademica",
       "internet": "La tua presenza su internet",
       "portfolio": "Impostazioni portfolio",
       "privacy": "Privacy",
@@ -387,15 +389,6 @@
     "socrates": {
       "p1": "Socrate",
       "p2": "Offre suggerimenti personalizzati basati sui tuoi input nei workshop. Puoi disattivarlo in qualsiasi momento."
-    },
-    "honesty": {
-      "p1": "Prima di poter ottenere una certificazione verificata, devi accettare il nostro impegno di onestà accademica, che recita:",
-      "p2": "\"Capisco che il plagio significa copiare il lavoro di qualcun altro e presentarlo come se fosse mio, senza attribuire chiaramente l'autore originale.\"",
-      "p3": "\"Capisco che il plagio è un atto di disonestà intellettuale e che di solito le persone vengono espulse dall'università o licenziate dal lavoro se vengono scoperte a plagiare.\"",
-      "p4": "\"A parte l'uso di librerie open source come jQuery e bootstrap, e brevi frammenti di codice chiaramente attribuiti all'autore originale, il 100% del codice nei miei progetti è stato scritto da me o insieme a un'altra persona che stava seguendo il curriculum di freeCodeCamp con cui facevo pair programming in tempo reale.\"",
-      "p5": "\"Mi impegno a non aver plagiato nessuno dei miei lavori su freeCodeCamp.org. Capisco che il team di freeCodeCamp.org controllerà i miei progetti per confermarlo.\"",
-      "p6": "Nei casi in cui scopriamo casi inequivocabili di plagio, sostituiremo la certificazione della persona in questione con un messaggio che dice \"Dalla revisione, questo account è stato segnalato per onestà accademica.\"",
-      "p7": "Come istituzione accademica che rilascia certificazioni basate sul merito, prendiamo molto sul serio l'onestà accademica. Se hai domande su questa politica o sospetti che qualcuno l'abbia violata, puoi inviare una email a <0>{{email}}</0> e indagheremo."
     },
     "classroom-mode": {
       "heading": "Modalità classe",
@@ -517,7 +510,6 @@
       "shop": "Negozio",
       "support": "Supporto",
       "sponsors": "Sponsor",
-      "honesty": "Onestà accademica",
       "coc": "Codice di condotta",
       "privacy": "Informativa sulla privacy",
       "tos": "Termini di servizio",
@@ -777,8 +769,7 @@
       "exit-header": "Esci dall'esame",
       "exit": "Sei sicuro di voler uscire dall'esame? Perderai tutti i progressi fatti.",
       "exit-yes": "Sì, voglio uscire dall'esame",
-      "exit-no": "No, voglio continuare l'esame",
-      "not-honest": "Devi <0>accettare la politica di onestà accademica</0> per sostenere questo esame"
+      "exit-no": "No, voglio continuare l'esame"
     },
     "ms": {
       "link-header": "Collega il tuo account Microsoft",
@@ -807,6 +798,7 @@
       "practice": "Pratica",
       "video": "Video"
     },
+    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
     "archive": {
       "title": "Corsi archiviati",
       "content-not-updated": "Il contenuto di questa sezione non viene aggiornato, ma è ancora disponibile per approfondire l'apprendimento. Ti consigliamo di provare <0>il nostro curriculum attuale</0>."
@@ -863,7 +855,6 @@
     "help-us-reach-20k": "Dona ora per aiutare la nostra associazione a raggiungere il nostro obiettivo di 20.000 sostenitori mensili quest'anno.",
     "beta-certification": "Questa certificazione è attualmente in beta. Ti preghiamo di considerare una donazione per supportarne il completamento.",
     "unfinished-certification": "Questa certificazione è in fase di sviluppo attivo. Al momento non è disponibile una certificazione da richiedere, ma lo sarà presto. Nel frattempo, puoi esplorare i corsi che abbiamo creato qui sotto.",
-    "consider-donating": "Ti preghiamo di considerare una donazione per supportarne il completamento.",
     "unfinished-certification-2": "Questa certificazione richiederà un notevole impegno di tempo ed energie per essere completata. Se inizi ora, potresti essere pronto per sostenere l'esame finale quando lo lanceremo nei prossimi mesi.",
     "consider-donating-2": "Se vuoi aiutarci ad accelerare lo sviluppo di questo curriculum, considera di diventare un sostenitore della nostra associazione.",
     "help-us-develop": "Aiutaci a sviluppare certificazioni professionali gratuite di programmazione per tutti.",
@@ -989,11 +980,6 @@
     "what": "Cosa vuoi segnalare?",
     "submit": "Invia la segnalazione"
   },
-  "404": {
-    "page-not-found": "Pagina non trovata",
-    "not-found": "404 non trovato:",
-    "heres-a-quote": "Non abbiamo trovato quello che cercavi, ma ecco una citazione:"
-  },
   "search": {
     "label": "Cerca",
     "placeholder": {
@@ -1018,7 +1004,7 @@
     "brand-new-account": "Benvenuto nel tuo nuovo account freeCodeCamp. Iniziamo.",
     "duplicate-account-warning": "Se volevi accedere a un account esistente invece di crearne uno nuovo, <0>clicca qui per eliminare questo account</0> e prova con un altro indirizzo email.",
     "quincy": "- Quincy Larson, l'insegnante che ha fondato freeCodeCamp.org",
-    "email-blast": "Ogni venerdì invio un'email con 5 link su programmazione e informatica. Le invio a circa 6 milioni di persone. Vuoi riceverla anche tu?",
+    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
     "update-email-1": "Aggiorna il tuo indirizzo email",
     "update-email-2": "Aggiorna qui il tuo indirizzo email:",
     "email": "Email",
@@ -1128,7 +1114,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "Non siamo riusciti a recuperare un'email dal provider scelto. Prova un altro provider o usa l'opzione 'Continua con email'.",
-    "honest-first": "Per richiedere una certificazione devi prima accettare la nostra politica di onestà accademica",
+    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
     "really-weird": "È successo qualcosa di davvero strano, se succede di nuovo considera di segnalare un problema su https://github.com/freeCodeCamp/freeCodeCamp/issues/new",
     "generic-error": "Qualcosa è andato storto. Riprova tra un momento o contatta support@freecodecamp.org se l'errore persiste.",
     "went-wrong": "Qualcosa è andato storto, controlla e riprova",
@@ -1290,7 +1276,6 @@
       "no-solution": "errore nella visualizzazione della soluzione, invia una email a support@freeCodeCamp.org per assistenza.",
       "no-solution-to-display": "Nessuna soluzione da visualizzare",
       "source": "Codice sorgente",
-      "footnote": "Se sospetti che uno di questi progetti violi la <2>politica di onestà accademica</2>, per favore <5>segnalalo al nostro team</5>.",
       "title": {
         "Build a Personal Portfolio Webpage": "Crea una pagina personale del portfolio",
         "Build a Random Quote Machine": "Crea una macchina di citazioni casuali",
@@ -1402,10 +1387,10 @@
       "learn-rag-mcp-fundamentals": "Impara i fondamenti di RAG e MCP",
       "introduction-to-precalculus": "Introduzione al precalcolo",
       "learn-oop-with-python": "Impara la programmazione orientata agli oggetti con Python",
-      "a2-english-for-developers": "Inglese A2 per sviluppatori (Beta)",
-      "a2-english-for-developers-cert": "Certificazione inglese A2 per sviluppatori (Beta)",
-      "b1-english-for-developers": "Inglese B1 per sviluppatori (Beta)",
-      "b1-english-for-developers-cert": "Certificazione inglese B1 per sviluppatori (Beta)",
+      "a2-english-for-developers": "A2 English for Developers",
+      "a2-english-for-developers-cert": "A2 English for Developers Certification",
+      "b1-english-for-developers": "B1 English for Developers",
+      "b1-english-for-developers-cert": "B1 English for Developers Certification",
       "responsive-web-design-v9": "Design web responsivo",
       "responsive-web-design-v9-cert": "Certificazione design web responsivo",
       "javascript-v9": "JavaScript",
@@ -1464,7 +1449,6 @@
       "learn-recursion-with-javascript": "Impara la ricorsione con JavaScript",
       "introduction-to-functional-programming-with-javascript": "Introduzione alla programmazione funzionale con JavaScript",
       "introduction-to-asynchronous-javascript": "Introduzione a JavaScript asincrono",
-      "learn-data-visualization-with-d3": "Impara la visualizzazione dei dati con D3",
       "introduction-to-python-basics": "Introduzione alle basi di Python",
       "learn-python-loops-and-sequences": "Impara loop e sequenze in Python",
       "learn-python-dictionaries-and-sets": "Impara dizionari e set in Python",
@@ -1481,7 +1465,6 @@
     "title": "Richiedi la tua certificazione",
     "intro": "Completa i passaggi seguenti per richiedere e visualizzare la tua {{i18nCertText}}",
     "complete-project": "Completa i progetti {{i18nCertText}}",
-    "accept-honesty": "Accetta la nostra politica di onestà accademica",
     "set-name": "Imposta il tuo nome e rendilo pubblico",
     "set-certs-public": "Imposta le tue certificazioni come pubbliche",
     "set-profile-public": "Imposta il tuo profilo come pubblico",
@@ -1624,7 +1607,6 @@
         "python": "Python",
         "data-analysis": "Analisi dei dati",
         "machine-learning": "Apprendimento automatico",
-        "d3": "D3",
         "api": "API",
         "information-security": "Sicurezza informatica",
         "computer-fundamentals": "Fondamenti di informatica",

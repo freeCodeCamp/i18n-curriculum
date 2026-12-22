@@ -1,4 +1,9 @@
 {
+  "404": {
+    "page-not-found": "Seite nicht gefunden",
+    "not-found": "404 Nicht gefunden:",
+    "heres-a-quote": "Wir konnten nicht finden, wonach Sie gesucht haben, aber hier ist ein Zitat:"
+  },
   "buttons": {
     "logged-in-cta-btn": "Loslegen (kostenlos)",
     "get-started": "Loslegen",
@@ -16,8 +21,6 @@
     "show-cert": "Zertifizierung anzeigen",
     "claim-cert": "Zertifizierung anfordern",
     "save-progress": "Fortschritt speichern",
-    "accepted-honesty": "Sie haben unserer Richtlinie zur akademischen Ehrlichkeit zugestimmt.",
-    "agree-honesty": "Ich stimme der Richtlinie zur akademischen Ehrlichkeit von freeCodeCamp zu.",
     "save-portfolio": "Dieses Portfolio-Element speichern",
     "remove-portfolio": "Dieses Portfolio-Element entfernen",
     "add-portfolio": "Neues Portfolio-Element hinzufügen",
@@ -219,7 +222,7 @@
     "learn-spanish-heading": "Professionelles Spanisch lernen:",
     "learn-chinese-heading": "Professionelles Chinesisch lernen:",
     "professional-certs-heading": "Professionelle Zertifikate:",
-    "interview-prep-heading": "Vorbereitung auf das Vorstellungsgespräch und die Jobsuche als Entwickler:",
+    "interview-prep-heading": "More ways to learn:",
     "legacy-curriculum-heading": "Unser archivierter Lehrplan:",
     "next-heading": "Probieren Sie unseren Beta-Lehrplan aus:",
     "upcoming-heading": "Kommender Lehrplan:",
@@ -241,9 +244,9 @@
         ]
       },
       {
-        "question": "Ist freeCodeCamp wirklich kostenlos?",
+        "question": "Is freeCodeCamp really free?",
         "answer": [
-          "Ja. Jeder Aspekt von freeCodeCamp ist zu 100 % kostenlos. Die Kurse, die Projekte und sogar die Zertifikate."
+          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
         ]
       },
       {
@@ -271,9 +274,9 @@
         ]
       },
       {
-        "question": "Wie erhalte ich die kostenlosen verifizierten Zertifikate?",
+        "question": "How do I earn the free verified certifications?",
         "answer": [
-          "Für jedes Zertifikat müssen Sie die 5 Zertifizierungsprojekte erstellen und alle Projekttests bestehen, um Ihr Zertifikat beanspruchen zu können."
+          "Pass the certification exam to be able to claim your certification."
         ]
       },
       {
@@ -344,7 +347,6 @@
       "account": "Konto",
       "certs": "Zertifizierungen",
       "legacy-certs": "Veraltete Zertifizierungen",
-      "honesty": "Richtlinie zur akademischen Ehrlichkeit",
       "internet": "Ihre Internetpräsenz",
       "portfolio": "Portfolio-Einstellungen",
       "privacy": "Datenschutz",
@@ -387,15 +389,6 @@
     "socrates": {
       "p1": "Sokrates",
       "p2": "Bietet maßgeschneiderte Hinweise basierend auf Ihrer Eingabe in Workshops. Sie können dies jederzeit deaktivieren."
-    },
-    "honesty": {
-      "p1": "Bevor Sie ein verifiziertes Zertifikat beanspruchen können, müssen Sie unser Versprechen zur akademischen Ehrlichkeit akzeptieren, das wie folgt lautet:",
-      "p2": "„Ich verstehe, dass Plagiat bedeutet, die Arbeit einer anderen Person zu kopieren und diese Arbeit so darzustellen, als wäre sie meine eigene, ohne den ursprünglichen Autor klar zu nennen.“",
-      "p3": "„Ich verstehe, dass Plagiat ein Akt der intellektuellen Unehrlichkeit ist und dass Personen normalerweise von der Universität ausgeschlossen oder von ihrem Arbeitsplatz entlassen werden, wenn sie beim Plagiieren erwischt werden.“",
-      "p4": "„Abgesehen von der Verwendung von Open-Source-Bibliotheken wie jQuery und Bootstrap sowie kurzen Code-Schnipseln, die klar dem ursprünglichen Autor zugeordnet sind, wurde 100 % des Codes in meinen Projekten von mir selbst oder zusammen mit einer anderen Person geschrieben, mit der ich das freeCodeCamp-Curriculum in Echtzeit im Pair Programming durchlaufe.“",
-      "p5": "„Ich verspreche, dass ich keine meiner Arbeiten auf freeCodeCamp.org plagiiert habe. Ich verstehe, dass das Team von freeCodeCamp.org meine Projekte überprüfen wird, um dies zu bestätigen.“",
-      "p6": "In Fällen, in denen wir eindeutiges Plagiat feststellen, ersetzen wir das Zertifikat der betreffenden Person durch eine Nachricht, dass „Dieses Konto nach Überprüfung wegen akademischer Unehrlichkeit markiert wurde.“",
-      "p7": "Als akademische Einrichtung, die leistungsbasierte Zertifikate vergibt, nehmen wir akademische Ehrlichkeit sehr ernst. Wenn Sie Fragen zu dieser Richtlinie haben oder vermuten, dass jemand dagegen verstoßen hat, können Sie eine E-Mail an <0>{{email}}</0> senden, und wir werden den Fall untersuchen."
     },
     "classroom-mode": {
       "heading": "Klassenzimmer-Modus",
@@ -517,7 +510,6 @@
       "shop": "Shop",
       "support": "Support",
       "sponsors": "Sponsoren",
-      "honesty": "Akademische Ehrlichkeit",
       "coc": "Verhaltenskodex",
       "privacy": "Datenschutzrichtlinie",
       "tos": "Nutzungsbedingungen",
@@ -777,8 +769,7 @@
       "exit-header": "Prüfung verlassen",
       "exit": "Sind Sie sicher, dass Sie die Prüfung verlassen möchten? Ihr Fortschritt geht verloren.",
       "exit-yes": "Ja, ich möchte die Prüfung verlassen",
-      "exit-no": "Nein, ich möchte die Prüfung fortsetzen",
-      "not-honest": "Sie müssen die <0>Richtlinie zur akademischen Ehrlichkeit akzeptieren</0>, um diese Prüfung abzulegen"
+      "exit-no": "Nein, ich möchte die Prüfung fortsetzen"
     },
     "ms": {
       "link-header": "Verknüpfen Sie Ihr Microsoft-Konto",
@@ -807,6 +798,7 @@
       "practice": "Üben",
       "video": "Video"
     },
+    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
     "archive": {
       "title": "Archivierte Kursinhalte",
       "content-not-updated": "Der Inhalt dieses Abschnitts wird nicht mehr aktualisiert, steht Ihnen aber weiterhin zum Lernen zur Verfügung. Wir empfehlen, <0>unser aktuelles Curriculum</0> auszuprobieren."
@@ -863,7 +855,6 @@
     "help-us-reach-20k": "Spenden Sie jetzt, um unserer Wohltätigkeitsorganisation zu helfen, in diesem Jahr 20.000 monatliche Unterstützer zu erreichen.",
     "beta-certification": "Diese Zertifizierung befindet sich derzeit in der Beta-Phase. Bitte erwägen Sie eine Spende, um die Fertigstellung der Entwicklung zu unterstützen.",
     "unfinished-certification": "Diese Zertifizierung befindet sich in aktiver Entwicklung. Obwohl derzeit keine Zertifizierung verfügbar ist, wird bald eine erhältlich sein. In der Zwischenzeit können Sie die unten erstellten Kurse erkunden.",
-    "consider-donating": "Bitte erwägen Sie eine Spende, um die Fertigstellung der Entwicklung zu unterstützen.",
     "unfinished-certification-2": "Diese Zertifizierung erfordert erheblichen Zeit- und Arbeitsaufwand. Wenn Sie jetzt beginnen, sind Sie möglicherweise bereit für die Abschlussprüfung, wenn wir sie in den kommenden Monaten einführen.",
     "consider-donating-2": "Wenn Sie uns bei der Beschleunigung der Entwicklung dieses Curriculums helfen möchten, erwägen Sie bitte, Unterstützer unserer Wohltätigkeitsorganisation zu werden.",
     "help-us-develop": "Helfen Sie uns, kostenlose professionelle Programmier-Zertifizierungen für alle zu entwickeln.",
@@ -989,11 +980,6 @@
     "what": "Was möchten Sie melden?",
     "submit": "Bericht absenden"
   },
-  "404": {
-    "page-not-found": "Seite nicht gefunden",
-    "not-found": "404 Nicht gefunden:",
-    "heres-a-quote": "Wir konnten nicht finden, wonach Sie gesucht haben, aber hier ist ein Zitat:"
-  },
   "search": {
     "label": "Suche",
     "placeholder": {
@@ -1018,7 +1004,7 @@
     "brand-new-account": "Willkommen bei Ihrem brandneuen freeCodeCamp-Konto. Legen wir los.",
     "duplicate-account-warning": "Wenn Sie sich bei einem bestehenden Konto anmelden wollten, anstatt dieses Konto zu erstellen, <0>klicken Sie hier, um dieses Konto zu löschen</0> und versuchen Sie es mit einer anderen E-Mail-Adresse.",
     "quincy": "- Quincy Larson, der Lehrer, der freeCodeCamp.org gegründet hat",
-    "email-blast": "Jeden Freitag sende ich eine E-Mail mit 5 Links zu Programmierung und Informatik. Ich sende diese an etwa 6 Millionen Menschen. Möchten Sie diese auch erhalten?",
+    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
     "update-email-1": "Aktualisieren Sie Ihre E-Mail-Adresse",
     "update-email-2": "Aktualisieren Sie hier Ihre E-Mail-Adresse:",
     "email": "E-Mail",
@@ -1128,7 +1114,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "Wir konnten keine E-Mail von Ihrem gewählten Anbieter abrufen. Bitte versuchen Sie einen anderen Anbieter oder verwenden Sie die Option „Weiter mit E-Mail“.",
-    "honest-first": "Um eine Zertifizierung zu erhalten, müssen Sie zuerst unserer Richtlinie zur akademischen Ehrlichkeit zustimmen.",
+    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
     "really-weird": "Etwas wirklich Seltsames ist passiert. Wenn es erneut auftritt, erwägen Sie bitte, ein Problem unter https://github.com/freeCodeCamp/freeCodeCamp/issues/new zu melden.",
     "generic-error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es in einem Moment erneut oder kontaktieren Sie support@freecodecamp.org, falls der Fehler weiterhin besteht.",
     "went-wrong": "Etwas ist schiefgelaufen, bitte überprüfen Sie es und versuchen Sie es erneut.",
@@ -1290,7 +1276,6 @@
       "no-solution": "Fehler beim Anzeigen der Lösung, senden Sie eine E-Mail an support@freeCodeCamp.org, um Hilfe zu erhalten.",
       "no-solution-to-display": "Keine Lösung zum Anzeigen vorhanden",
       "source": "Quelle",
-      "footnote": "Wenn Sie vermuten, dass eines dieser Projekte gegen die <2>Richtlinie zur akademischen Ehrlichkeit</2> verstößt, <5>melden Sie dies bitte unserem Team</5>.",
       "title": {
         "Build a Personal Portfolio Webpage": "Persönliche Portfolio-Webseite erstellen",
         "Build a Random Quote Machine": "Maschine für zufällige Zitate erstellen",
@@ -1402,10 +1387,10 @@
       "learn-rag-mcp-fundamentals": "Grundlagen von RAG und MCP lernen",
       "introduction-to-precalculus": "Einführung in die Analysis",
       "learn-oop-with-python": "Objektorientierte Programmierung mit Python lernen",
-      "a2-english-for-developers": "A2 Englisch für Entwickler (Beta)",
-      "a2-english-for-developers-cert": "Zertifizierung für A2 Englisch für Entwickler (Beta)",
-      "b1-english-for-developers": "B1 Englisch für Entwickler (Beta)",
-      "b1-english-for-developers-cert": "Zertifizierung für B1 Englisch für Entwickler (Beta)",
+      "a2-english-for-developers": "A2 English for Developers",
+      "a2-english-for-developers-cert": "A2 English for Developers Certification",
+      "b1-english-for-developers": "B1 English for Developers",
+      "b1-english-for-developers-cert": "B1 English for Developers Certification",
       "responsive-web-design-v9": "Responsives Webdesign",
       "responsive-web-design-v9-cert": "Zertifizierung für responsives Webdesign",
       "javascript-v9": "JavaScript",
@@ -1464,7 +1449,6 @@
       "learn-recursion-with-javascript": "Rekursion mit JavaScript lernen",
       "introduction-to-functional-programming-with-javascript": "Einführung in funktionale Programmierung mit JavaScript",
       "introduction-to-asynchronous-javascript": "Einführung in asynchrones JavaScript",
-      "learn-data-visualization-with-d3": "Datenvisualisierung mit D3 lernen",
       "introduction-to-python-basics": "Einführung in die Python-Grundlagen",
       "learn-python-loops-and-sequences": "Python-Schleifen und -Folgen lernen",
       "learn-python-dictionaries-and-sets": "Python-Wörterbücher und -Sets lernen",
@@ -1481,7 +1465,6 @@
     "title": "Fordern Sie Ihre Zertifizierung an",
     "intro": "Schließen Sie die folgenden Schritte ab, um Ihre {{i18nCertText}} anzufordern und anzuzeigen",
     "complete-project": "Schließen Sie {{i18nCertText}}-Projekte ab",
-    "accept-honesty": "Akzeptieren Sie unsere Richtlinie zur akademischen Ehrlichkeit",
     "set-name": "Geben Sie Ihren Namen ein und machen Sie ihn öffentlich",
     "set-certs-public": "Stellen Sie Ihre Zertifizierungseinstellungen auf öffentlich",
     "set-profile-public": "Stellen Sie Ihre Profileinstellungen auf öffentlich",
@@ -1624,7 +1607,6 @@
         "python": "Python",
         "data-analysis": "Datenanalyse",
         "machine-learning": "Maschinelles Lernen",
-        "d3": "D3",
         "api": "APIs",
         "information-security": "Informationssicherheit",
         "computer-fundamentals": "Grundlagen der Informatik",
