@@ -5,8 +5,8 @@ on:
     inputs:
       english_start_commit:
         description: >-
-          Full SHA of the freeCodeCamp main commit the locales last matched.
-          Leave empty to start where the last merged sync pull request ended.
+          Leave empty to continue from the last automated sync. To start from a
+          different point, enter the full SHA of a freeCodeCamp main commit.
         required: false
         type: string
 
@@ -38,6 +38,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             .github/scripts/sync-curriculum-with-fcc-main
+            client
             curriculum/challenges
 
       - name: Fetch freeCodeCamp main

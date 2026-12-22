@@ -8,17 +8,17 @@
 # CAMPERBOT_EMAIL, GH_TOKEN (camperbot's token), and the GITHUB_* defaults.
 set -euo pipefail
 
-if [ -z "$(git status --porcelain -- curriculum/challenges)" ]; then
+if [ -z "$(git status --porcelain -- curriculum/challenges client)" ]; then
   echo "Every locale already matches English at $TARGET."
   echo "merged=false" >> "$GITHUB_OUTPUT"
   exit 0
 fi
 
-title='chore(curriculum): sync English curriculum changes'
+title='chore(i18n): sync English curriculum and client string changes'
 
 git config user.name camperbot
 git config user.email "$CAMPERBOT_EMAIL"
-git add --all -- curriculum/challenges
+git add --all -- curriculum/challenges client
 git commit --quiet --file - <<EOF
 $title
 
@@ -31,7 +31,7 @@ git push --quiet --force \
 
 body="$RUNNER_TEMP/body.md"
 cat > "$body" <<EOF
-Applies English challenge changes from $ENGLISH_REPO main to every locale.
+Applies English challenge and client string changes from $ENGLISH_REPO main to every locale.
 
 - English main commit: $ENGLISH_REPO@$TARGET
 - Previous English main commit: $ENGLISH_REPO@$START

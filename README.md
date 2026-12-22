@@ -6,9 +6,11 @@ This repository holds the translations of the freeCodeCamp curriculum. The [free
 
 ### Sync i18n with English curriculum
 
-The [Sync curriculum with freeCodeCamp main](https://github.com/freeCodeCamp/i18n-curriculum/actions/workflows/sync-curriculum-with-fcc-main.yml) workflow copies English challenge changes from freeCodeCamp `main` into every locale. It then opens and merges a pull request in this repository, and runs the Update i18n-curriculum submodule workflow.
+The [Sync curriculum with freeCodeCamp main](https://github.com/freeCodeCamp/i18n-curriculum/actions/workflows/sync-curriculum-with-fcc-main.yml) workflow copies English challenge and client string (UI text and course intros) changes from freeCodeCamp `main` into every locale. It then opens and merges a pull request in this repository, and runs the Update i18n-curriculum submodule workflow.
 
-Run it manually when an English challenge change on freeCodeCamp `main` needs to reach the locales, such as adding, removing, or reordering steps.
+Run it manually when an English challenge change on freeCodeCamp `main` needs to reach the locales, such as adding, removing, or reordering steps, or when client strings change.
+
+Client strings are synced one by one. A string that is new or reworded in English appears in English in every locale until it is translated. A string removed from English is removed from every locale. All other translations stay.
 
 By default, the workflow starts from the last checkpoint: the freeCodeCamp `main` commit in the camperbot commit message of the last merged sync pull request.
 
