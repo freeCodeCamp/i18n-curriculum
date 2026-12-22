@@ -1,6 +1,7 @@
-// Applies English challenge changes between two freeCodeCamp commits to every
-// locale in this repo, then checks that each locale has exactly the English
-// file set. Dependency-free so it runs on a bare runner.
+// Applies English challenge and client string changes between two freeCodeCamp
+// commits to every locale in this repo, then checks that each locale has
+// exactly the English set of challenge files. Dependency-free so it runs on a
+// bare runner.
 //
 // Usage:
 //   node apply-english-changes.mjs --english-repo <dir> --from <sha> \
@@ -11,6 +12,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+
+import { syncClientStrings } from './client-strings.mjs';
 
 const ENGLISH_DIR = 'curriculum/challenges/english/';
 const CHALLENGES_DIR = 'curriculum/challenges';
@@ -370,8 +373,24 @@ export function formatSummary(countsByLocale) {
       `| ${locale} | ${added} | ${modified} | ${deleted} | ${renamed} |`
   );
   return [
+    'Challenge files:',
+    '',
     '| Locale | Added | Modified | Deleted | Renamed |',
     '| --- | ---: | ---: | ---: | ---: |',
+    ...rows
+  ].join('\n');
+}
+
+function formatStringsSummary(countsByLocale) {
+  const rows = Object.entries(countsByLocale).map(
+    ([locale, { added, modified, deleted }]) =>
+      `| ${locale} | ${added} | ${modified} | ${deleted} |`
+  );
+  return [
+    'Client strings:',
+    '',
+    '| Locale | Added | Modified | Deleted |',
+    '| --- | ---: | ---: | ---: |',
     ...rows
   ].join('\n');
 }
@@ -408,7 +427,12 @@ function main() {
     i18nRepo: values['i18n-repo']
   };
 
-  const summary = formatSummary(syncLocales(options));
+  const challengeCounts = syncLocales(options);
+  const stringCounts = syncClientStrings({
+    ...options,
+    locales: listLocales(options.i18nRepo)
+  });
+  const summary = `${formatSummary(challengeCounts)}\n\n${formatStringsSummary(stringCounts)}`;
   console.log(summary);
 
   const differences = findFileSetDifferences(options);
