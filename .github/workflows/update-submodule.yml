@@ -40,12 +40,31 @@ jobs:
           REPOSITORY: freeCodeCamp/freeCodeCamp
           BRANCH: chore/update-i18n-curriculum-submodule
         run: |
+          # The checkout has only the newest submodule commits, and the list
+          # below needs every commit in between. File contents are not needed.
+          git -C curriculum/i18n-curriculum fetch --quiet --unshallow --filter=blob:none
+
+          old=$(git rev-parse HEAD~1:curriculum/i18n-curriculum)
+          new=$(git rev-parse HEAD:curriculum/i18n-curriculum)
+          body="$RUNNER_TEMP/body.md"
+          {
+            echo "This PR was opened auto-magically by camperbot."
+            echo
+            echo "Changes from $GITHUB_REPOSITORY:"
+            echo
+            # Squash commits end in `(#123)`, which only links to the right
+            # pull request from another repository with the full name.
+            git -C curriculum/i18n-curriculum log --reverse --format='- %s' \
+              "$old..$new" -- client curriculum \
+              | sed -E "s|\(#([0-9]+)\)$|($GITHUB_REPOSITORY#\1)|"
+          } > "$body"
+
           pr=$(gh pr list --repo "$REPOSITORY" --head "$BRANCH" --state open \
-            --json url --jq '.[0].url // empty')
+            --json number --jq '.[0].number // empty')
           if [ -n "$pr" ]; then
-            echo "$pr is already open and now has the latest update."
+            gh api --method PATCH "repos/$REPOSITORY/pulls/$pr" -F body=@"$body" --silent
             exit 0
           fi
           gh pr create --repo "$REPOSITORY" --base main --head "$BRANCH" \
             --title "chore(i18n,learn): update i18n-curriculum submodule" \
-            --body "This PR was opened auto-magically by camperbot."
+            --body-file "$body"
