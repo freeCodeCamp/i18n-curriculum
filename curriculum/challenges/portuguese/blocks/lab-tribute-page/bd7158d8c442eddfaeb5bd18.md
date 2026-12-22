@@ -1,33 +1,32 @@
 ---
 id: bd7158d8c442eddfaeb5bd18
-title: Criar uma página de homenagem
+title: Build a Tribute Page
 challengeType: 25
 demoType: onClick
 dashedName: build-a-tribute-page
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-**Objetivo:** Cumprir as user stories abaixo e fazer todos os testes passarem para completar o laboratório.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**Histórias de Usuário:**
+**User Stories:**
 
-1. A página de homenagem deve ter um elemento `main` com o `id` `main` correspondente, que envolva todos os demais elementos.
-1. Deve haver um elemento com `id` `title`, que contenha uma string (ou seja, um texto) que descreva a pessoa a quem a página presta homenagem (por exemplo, "Dr. Norman Borlaug").
-1. Você deve ver um elemento `figure` ou um elemento `div` com um `id` de `img-div`.
-1. Dentro do elemento `#img-div`, deve haver um elemento `img` com um `id="image"` correspondente.
-1. Dentro do elemento `#img-div`, deve haver um elemento com um `id="img-caption"` correspondente que contenha um conteúdo textual descrevendo a imagem mostrada em `#img-div`.
-1. Deve haver um elemento com `id="tribute-info"`, que contenha conteúdo textual descrevendo a pessoa a quem a página presta homenagem.
-1. Você deve ver um elemento `a` com um correspondente `id="tribute-link"`, que linka para um site externo, contendo informações adicionais sobre o assunto da página de homenagem. DICA: Você deve dar ao seu elemento um atributo `target` e configurá-lo como `_blank` para que seu link abra em uma nova aba.
-1. O elemento `#image` deve usar `max-width` e `height` para redimensionar de forma responsiva, em relação à largura de seu elemento pai, sem exceder seu tamanho original.
-1. O elemento `img` deve ser centralizado dentro de seu elemento pai.
+1. Your tribute page should have a `main` element with a corresponding `id` of `main`, which contains all other elements.
+1. You should see an element with an `id` of `title`, which contains a string (i.e. text), that describes the subject of the tribute page (e.g. "Dr. Norman Borlaug").
+1. You should see either a `figure` or a `div` element with an `id` of `img-div`.
+1. Within the `#img-div` element, you should see an `img` element with a corresponding `id="image"`.
+1. Within the `#img-div` element, you should see an element with a corresponding `id="img-caption"` that contains textual content describing the image shown in `#img-div`.
+1. You should see an element with a corresponding `id="tribute-info"`, which contains textual content describing the subject of the tribute page.
+1. You should see an `a` element with a corresponding `id="tribute-link"`, which links to an outside site, that contains additional information about the subject of the tribute page. HINT: You must give your element an attribute of `target` and set it to `_blank` in order for your link to open in a new tab.
+1. Your `#image` should use `max-width` and `height` properties to resize responsively, relative to the width of its parent element, without exceeding its original size.
+1. Your `img` element should be centered within its parent element.
 
-**Nota:** Certifique-se de vincular sua folha de estilos no seu HTML e aplicar seu CSS.
+**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
 
 # --hints--
 
-Você deve ter um elemento `main` com o `id` `main`.
+You should have a `main` element with an `id` of `main`.
 
 ```js
 const el = document.getElementById('main');
@@ -35,7 +34,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'MAIN');
 ```
 
-Os elementos `#img-div`, `#image`, `#img-caption`, `#tribute-info` e `#tribute-link` devem estar aninhados dentro de `#main`.
+Your `#img-div`, `#image`, `#img-caption`, `#tribute-info`, and `#tribute-link` should all be descendants of `#main`.
 
 ```js
 const el1 = document.querySelector('#main #img-div');
@@ -50,14 +49,14 @@ assert.isNotNull(el4);
 assert.isNotNull(el5);
 ```
 
-Você deve ter um elemento com o `id` `title`.
+You should have an element with an `id` of `title`.
 
 ```js
 const el = document.getElementById('title');
 assert.isNotNull(el);
 ```
 
-O elemento `#title` não deve estar vazio.
+Your `#title` should not be empty.
 
 ```js
 const el = document.getElementById('title');
@@ -65,7 +64,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText.trim());
 ```
 
-Você deve ter um elemento `figure` ou um elemento `div` com o `id` `img-div`.
+You should have a `figure` or `div` element with an `id` of `img-div`.
 
 ```js
 const el = document.getElementById('img-div');
@@ -73,7 +72,7 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGURE');
 ```
 
-Você deve ter um elemento `img` com o `id` `image`.
+You should have an `img` element with an `id` of `image`.
 
 ```js
 const el = document.getElementById('image');
@@ -81,14 +80,14 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'IMG');
 ```
 
-O elemento `#image` deve estar aninhado dentro de `#img-div`.
+Your `#image` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #image');
 assert.isNotNull(el);
 ```
 
-Você deve ter um elemento `figcaption` ou um elemento `div` com o `id` `img-caption`.
+You should have a `figcaption` or `div` element with an `id` of `img-caption`.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -96,14 +95,14 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGCAPTION');
 ```
 
-O elemento `#img-caption` deve estar aninhado dentro de `#img-div`.
+Your `#img-caption` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #img-caption');
 assert.isNotNull(el);
 ```
 
-O elemento `#img-caption` não deve estar vazio.
+Your `#img-caption` should not be empty.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -111,14 +110,14 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-Você deve ter um elemento com o `id` `tribute-info`.
+You should have an element with an `id` of `tribute-info`.
 
 ```js
 const el = document.getElementById('tribute-info');
 assert.isNotNull(el);
 ```
 
-O elemento `#tribute-info` não deve estar vazio.
+Your `#tribute-info` should not be empty.
 
 ```js
 const el = document.getElementById('tribute-info');
@@ -126,7 +125,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-Você deve ter um elemento `a` com o `id` `tribute-link`.
+You should have an `a` element with an `id` of `tribute-link`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -134,7 +133,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-O elemento `#tribute-link` deve ter o atributo `href` e um valor.
+Your `#tribute-link` should have an `href` attribute and value.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -143,7 +142,7 @@ assert.isNotNull(el.href);
 assert.isNotEmpty(el.href);
 ```
 
-O elemento `#tribute-link` deve ter um atributo `target` definido como `_blank`.
+Your `#tribute-link` should have a `target` attribute set to `_blank`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -151,7 +150,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-O elemento `img` deve ter o atributo `display` com o valor `block`.
+Your `img` element should have a `display` of `block`.
 
 ```js
 const img = document.getElementById('image');
@@ -160,7 +159,7 @@ const style = imgStyle?.getPropertyValue('display');
 assert.strictEqual(style, 'block');
 ```
 
-O elemento `#image` deve ter o atributo `max-width` com o valor `100%`.
+Your `#image` should have a `max-width` of `100%`.
 
 ```js
 const img = document.getElementById('image');
@@ -169,7 +168,7 @@ const style = imgStyle?.getPropertyValue('max-width');
 assert.strictEqual(style, '100%');
 ```
 
-O elemento `#image` deve ter o atributo `height` com o valor `auto`.
+Your `#image` should have a `height` of `auto`.
 
 ```js
 // taken from the testable-projects repo
@@ -183,7 +182,7 @@ img?.style.setProperty('display', oldDisplayValue, oldDisplayPriority);
 assert.strictEqual(heightValue, 'auto');
 ```
 
-O elemento `#image` deve ser centralizado dentro de seu elemento pai.
+Your `#image` should be centered within its parent.
 
 ```js
 // taken from the testable-projects repo

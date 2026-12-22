@@ -1,4 +1,9 @@
 {
+  "404": {
+    "page-not-found": "Ukurasa haukupatikana",
+    "not-found": "404 Haikupatikana:",
+    "heres-a-quote": "Hatuwezi kupata kile ulichokuwa unatafuta, lakini hapa kuna nukuu:"
+  },
   "buttons": {
     "logged-in-cta-btn": "Anza sasa (ni bure)",
     "get-started": "Anza",
@@ -16,8 +21,6 @@
     "show-cert": "Onyesha cheti",
     "claim-cert": "Dai cheti",
     "save-progress": "Hifadhi maendeleo",
-    "accepted-honesty": "Umekubali sera yetu ya uadilifu wa akademia.",
-    "agree-honesty": "Nakubali sera ya uadilifu wa akademia ya freeCodeCamp.",
     "save-portfolio": "Hifadhi kipengee hiki cha portfolio",
     "remove-portfolio": "Ondoa kipengee hiki cha portfolio",
     "add-portfolio": "Ongeza kipengee kipya cha portfolio",
@@ -219,7 +222,7 @@
     "learn-spanish-heading": "Jifunze Kihispania cha kitaalamu:",
     "learn-chinese-heading": "Jifunze Kichina cha kitaalamu:",
     "professional-certs-heading": "Vyeti vya kitaalamu:",
-    "interview-prep-heading": "Jiandae kwa mahojiano ya kazi ya msanidi programu:",
+    "interview-prep-heading": "More ways to learn:",
     "legacy-curriculum-heading": "Mafunzo yetu yaliyohifadhiwa:",
     "next-heading": "Jaribu mtaala wetu wa beta:",
     "upcoming-heading": "Mtaala unaokuja:",
@@ -241,9 +244,9 @@
         ]
       },
       {
-        "question": "Je, freeCodeCamp ni bure kweli?",
+        "question": "Is freeCodeCamp really free?",
         "answer": [
-          "Ndiyo. Kila kipengele cha freeCodeCamp ni bure kabisa. Kozi, miradi, na hata vyeti."
+          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
         ]
       },
       {
@@ -271,9 +274,9 @@
         ]
       },
       {
-        "question": "Ninapataje vyeti vya bure vilivyothibitishwa?",
+        "question": "How do I earn the free verified certifications?",
         "answer": [
-          "Kwa kila cheti, unahitaji kujenga miradi yake 5 ya kupata cheti, na kupata mitihani yote ya mradi kupita ili uweze kudai cheti chako."
+          "Pass the certification exam to be able to claim your certification."
         ]
       },
       {
@@ -344,7 +347,6 @@
       "account": "Akaunti",
       "certs": "Vyeti",
       "legacy-certs": "Vyeti vya zamani",
-      "honesty": "Sera ya uadilifu wa akademia",
       "internet": "Uwepo wako mtandaoni",
       "portfolio": "Mipangilio ya portfolio",
       "privacy": "Faragha",
@@ -387,15 +389,6 @@
     "socrates": {
       "p1": "Socrates",
       "p2": "Hutoa vidokezo maalum kulingana na ingizo lako katika warsha. Unaweza kuzima wakati wowote."
-    },
-    "honesty": {
-      "p1": "Kabla hujadai cheti kilichothibitishwa, lazima ukubali Ahadi yetu ya uadilifu wa akademia, inayosema:",
-      "p2": "\"Ninaelewa kuwa wizi wa kazi ni kunakili kazi ya mtu mwingine na kuwasilisha kama ni yangu, bila kumtaja mwandishi wa awali kwa uwazi.\"",
-      "p3": "\"Ninaelewa kuwa wizi wa kazi ni kitendo cha ukosefu wa uadilifu wa kiakili, na watu kawaida huondolewa chuo au kufukuzwa kazi wanapogunduliwa kufanya hivyo.\"",
-      "p4": "\"Mbali na kutumia maktaba za chanzo huru kama jQuery na Bootstrap, na vipande vidogo vya msimbo vilivyo wazi vikiwa na sifa za mwandishi wa awali, asilimia 100 ya msimbo katika miradi yangu niliuandika mimi, au pamoja na mtu mwingine anayepitia mtaala wa freeCodeCamp ambaye tulikuwa tukifanya programu kwa pamoja kwa wakati halisi.\"",
-      "p5": "\"Naahidi kuwa sikufanya wizi wa kazi yoyote ya freeCodeCamp.org. Ninaelewa kuwa timu ya freeCodeCamp.org itakagua miradi yangu kuthibitisha hili.\"",
-      "p6": "Katika hali ambapo tunagundua visa vya wazi vya wizi wa kazi, tutabadilisha cheti cha mtu husika na ujumbe unaosema \"Baada ya ukaguzi, akaunti hii imewekwa alama kwa uadilifu wa akademia.\"",
-      "p7": "Kama taasisi ya elimu inayotoa vyeti vinavyotegemea mafanikio, tunachukua uadilifu wa akademia kwa uzito mkubwa. Ikiwa una maswali kuhusu sera hii, au unashuku mtu amekiuka, unaweza kutuma barua pepe kwa <0>{{email}}</0> na tutachunguza."
     },
     "classroom-mode": {
       "heading": "Hali ya darasa la vitu",
@@ -517,7 +510,6 @@
       "shop": "Duka",
       "support": "Msaada",
       "sponsors": "Wadau",
-      "honesty": "Uadilifu wa akademia",
       "coc": "Kanuni za maadili",
       "privacy": "Sera ya faragha",
       "tos": "Masharti ya huduma",
@@ -777,8 +769,7 @@
       "exit-header": "Toka kwenye mtihani",
       "exit": "Una uhakika unataka kuondoka kwenye mtihani? Utapoteza maendeleo yote uliyoyafanya.",
       "exit-yes": "Ndiyo, nataka kuondoka kwenye mtihani",
-      "exit-no": "Hapana, ningependa kuendelea na mtihani",
-      "not-honest": "Unahitaji <0>kubali sera ya uadilifu wa akademia</0> ili kuchukua mtihani huu"
+      "exit-no": "Hapana, ningependa kuendelea na mtihani"
     },
     "ms": {
       "link-header": "Unganisha akaunti yako ya Microsoft",
@@ -807,6 +798,7 @@
       "practice": "Mazoezi",
       "video": "Video"
     },
+    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
     "archive": {
       "title": "Mafunzo yaliyohifadhiwa",
       "content-not-updated": "Yaliyomo katika sehemu hii hayasasishwa, lakini bado yanapatikana ili uendelee kujifunza. Tunapendekeza ujaribu <0>mtaala wetu wa sasa</0>."
@@ -863,7 +855,6 @@
     "help-us-reach-20k": "Toa mchango sasa kusaidia shirika letu la hisani kufikia lengo letu la wafuasi 20,000 kila mwezi mwaka huu.",
     "beta-certification": "Cheti hiki kiko katika awamu ya beta. Tafadhali fikiria kutoa mchango kusaidia kukamilisha ukuzaji wake.",
     "unfinished-certification": "Cheti hiki kiko katika hatua ya ukuzaji hai. Ingawa hakuna cheti kinachoweza kudaiwa kwa sasa, kitapatikana hivi karibuni. Wakati huo, unaweza kuchunguza kozi tulizotengeneza hapa chini.",
-    "consider-donating": "Tafadhali fikiria kutoa mchango kusaidia kukamilisha ukuzaji wake.",
     "unfinished-certification-2": "Cheti hiki kitachukua muda mwingi na juhudi kukamilika. Ukianza sasa, unaweza kuwa tayari kuchukua mtihani wa mwisho tunapouzindua miezi ijayo.",
     "consider-donating-2": "Ikiwa unataka kutusaidia kuharakisha ukuzaji wa mtaala huu, tafadhali fikiria kuwa msaidizi wa shirika letu la hisani.",
     "help-us-develop": "Tusaidie kuendeleza vyeti vya kitaalamu vya programu bure kwa wote.",
@@ -989,11 +980,6 @@
     "what": "Ungependa kuripoti nini?",
     "submit": "Wasilisha ripoti"
   },
-  "404": {
-    "page-not-found": "Ukurasa haukupatikana",
-    "not-found": "404 Haikupatikana:",
-    "heres-a-quote": "Hatuwezi kupata kile ulichokuwa unatafuta, lakini hapa kuna nukuu:"
-  },
   "search": {
     "label": "Tafuta",
     "placeholder": {
@@ -1018,7 +1004,7 @@
     "brand-new-account": "Karibu kwenye akaunti yako mpya kabisa ya freeCodeCamp. Tuanze sasa.",
     "duplicate-account-warning": "Ikiwa ulikusudia kuingia kwenye akaunti iliyopo badala ya kuunda hii, <0>bofya hapa kufuta akaunti hii</0> na jaribu anwani nyingine ya barua pepe.",
     "quincy": "- Quincy Larson, mwalimu aliyeanzisha freeCodeCamp.org",
-    "email-blast": "Kila Ijumaa nituma barua pepe yenye viungo 5 kuhusu programu na sayansi ya kompyuta. Nawatumia watu milioni 6. Je, ungependa nipitishie pia?",
+    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
     "update-email-1": "Sahihisha anwani yako ya barua pepe",
     "update-email-2": "Sahihisha anwani yako ya barua pepe hapa:",
     "email": "Barua pepe",
@@ -1128,7 +1114,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "Hatuwezi kupata barua pepe kutoka kwa mtoa huduma uliyemchagua. Tafadhali jaribu mtoa huduma mwingine au tumia chaguo la 'Endelea na Barua Pepe'.",
-    "honest-first": "Ili kudai cheti, lazima kwanza ukubali sera yetu ya uadilifu wa akademia",
+    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
     "really-weird": "Kitu cha kushangaza sana kimetokea, ikiwa kitajirudia, tafadhali fikiria kuanzisha tatizo kwenye https://github.com/freeCodeCamp/freeCodeCamp/issues/new",
     "generic-error": "Kitu kimeenda vibaya. Tafadhali jaribu tena baada ya muda au wasiliana na support@freecodecamp.org ikiwa tatizo linaendelea.",
     "went-wrong": "Kitu kimeenda vibaya, tafadhali angalia na jaribu tena",
@@ -1290,7 +1276,6 @@
       "no-solution": "hitilafu katika kuonyesha suluhisho, tuma barua pepe kwa support@freeCodeCamp.org kupata msaada.",
       "no-solution-to-display": "Hakuna suluhisho la kuonyesha",
       "source": "Chanzo",
-      "footnote": "Ikiwa unadhani kuwa miradi yoyote kati ya hii inakiuka <2>sera ya uadilifu wa akademia</2>, tafadhali <5>ripoti hili kwa timu yetu</5>.",
       "title": {
         "Build a Personal Portfolio Webpage": "Jenga ukurasa wa portfolio binafsi",
         "Build a Random Quote Machine": "Jenga mashine ya nukuu za bahati nasibu",
@@ -1402,10 +1387,10 @@
       "learn-rag-mcp-fundamentals": "Jifunze misingi ya RAG na MCP",
       "introduction-to-precalculus": "Utangulizi wa prekalukasi",
       "learn-oop-with-python": "Jifunze OOP kwa Python",
-      "a2-english-for-developers": "Kiingereza cha A2 kwa wasanidi programu (Beta)",
-      "a2-english-for-developers-cert": "Cheti cha Kiingereza cha A2 kwa wasanidi programu (Beta)",
-      "b1-english-for-developers": "Kiingereza cha B1 kwa wasanidi programu (Beta)",
-      "b1-english-for-developers-cert": "Cheti cha Kiingereza cha B1 kwa wasanidi programu (Beta)",
+      "a2-english-for-developers": "A2 English for Developers",
+      "a2-english-for-developers-cert": "A2 English for Developers Certification",
+      "b1-english-for-developers": "B1 English for Developers",
+      "b1-english-for-developers-cert": "B1 English for Developers Certification",
       "responsive-web-design-v9": "Ubunifu wa tovuti unaojibadilisha kulingana na kifaa",
       "responsive-web-design-v9-cert": "Cheti cha ubunifu wa tovuti unaojibadilisha kulingana na kifaa",
       "javascript-v9": "JavaScript",
@@ -1464,7 +1449,6 @@
       "learn-recursion-with-javascript": "Jifunze kurudia kwa JavaScript",
       "introduction-to-functional-programming-with-javascript": "Utangulizi wa programu utendaji kwa JavaScript",
       "introduction-to-asynchronous-javascript": "Utangulizi wa JavaScript isiyo ya wakati mmoja",
-      "learn-data-visualization-with-d3": "Jifunze uwakilishi wa data kwa picha kwa D3",
       "introduction-to-python-basics": "Utangulizi wa Misingi ya Python",
       "learn-python-loops-and-sequences": "Jifunze Mizunguko na Mfululizo wa Python",
       "learn-python-dictionaries-and-sets": "Jifunze Kamusi na Seti za Python",
@@ -1481,7 +1465,6 @@
     "title": "Dai Cheti Chako",
     "intro": "Kamilisha hatua zifuatazo kudai na kuona {{i18nCertText}} yako",
     "complete-project": "Kamilisha Miradi ya {{i18nCertText}}",
-    "accept-honesty": "Kubali Sera yetu ya uadilifu wa akademia",
     "set-name": "Weka jina lako, na lifanye liwe la umma",
     "set-certs-public": "Weka mipangilio ya cheti chako kuwa ya umma",
     "set-profile-public": "Weka mipangilio ya wasifu wako kuwa ya umma",
@@ -1624,7 +1607,6 @@
         "python": "Python",
         "data-analysis": "Uchambuzi wa data",
         "machine-learning": "Kujifunza mashine",
-        "d3": "D3",
         "api": "API",
         "information-security": "Usalama wa habari",
         "computer-fundamentals": "Misingi ya kompyuta",

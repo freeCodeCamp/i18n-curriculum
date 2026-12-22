@@ -1,125 +1,124 @@
 ---
 id: 69dd63d1dcdeccb7b39ba4c3
-title: 建置校對工具
+title: Build a Proofreading Tool
 challengeType: 26
 dashedName: build-a-proofreading-tool
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-在這個實驗中，你將建置一個校對工具，用來分析陣列中的字，找出回文和重複片語。
+In this lab, you will build a proofreading tool that analyzes arrays of words for palindromes and repeated phrases.
 
-回文是指正著讀和反著讀都相同的字。例如，`"racecar"` 和 `"level"` 是回文，但 `"hello"` 不是。
+A palindrome is a word that reads the same forwards and backwards. For example, `"racecar"` and `"level"` are palindromes, but `"hello"` is not.
 
-片語是一連串連續的字。例如，在 `["the", "cat", "sat", "the", "cat"]` 中，片語 `"the cat"`（由 2 個字組成）出現在位置 0 和 3。
+A phrase is a sequence of consecutive words. For example, in `["the", "cat", "sat", "the", "cat"]`, the phrase `"the cat"` (a sequence of 2 words) appears at positions 0 and 3.
 
-**目標：** 完成以下使用者故事並通過所有測試以完成實驗。
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**使用者故事：**
+**User Stories:**
 
-1. 你應該定義一個名為 `isPalindrome` 的函式，接受一個 `word` 字串作為引數。若該字正著讀和反著讀相同（不分大小寫），應傳回 `true`，否則傳回 `false`。
+1. You should define a function named `isPalindrome` that takes a `word` string as its argument. It should return `true` if the word reads the same forwards and backwards (case-insensitive), and `false` otherwise.
 
-2. 你應該定義一個名為 `findPalindromeBreaks` 的函式，接受一個 `words` 陣列作為引數。應傳回一個包含非回文字的字索引陣列。若輸入為空，應傳回空陣列。
+2. You should define a function named `findPalindromeBreaks` that takes a `words` array as its argument. It should return an array of indices of words that are not palindromes. It should return an empty array if the input is empty.
 
-3. 你應該定義一個名為 `findRepeatedPhrases` 的函式，接受一個 `words` 陣列和一個 `phraseLength` 數字作為引數。應傳回一個陣列，包含所有出現超過一次的 `phraseLength` 個連續字的起始索引（包含第一次出現的索引）。若 `phraseLength` 大於或等於 `words` 的長度，應傳回空陣列。重疊的序列也應該被計算在內。
+3. You should define a function named `findRepeatedPhrases` that takes a `words` array and a `phraseLength` number as arguments. It should return an array of all start indices where a sequence of `phraseLength` consecutive words appears more than once in the array — including the index of the first occurrence. It should return an empty array if `phraseLength` is greater than or equal to the length of `words`. Overlapping sequences should also be counted.
 
-4. 你應該定義一個名為 `analyzeTexts` 的函式，接受一個 `texts` 陣列和一個 `phraseLength` 數字作為引數。應處理 `texts` 中的每個元素（每個元素都是字陣列），並傳回一個物件陣列，每個物件包含 `repeatedPhrases` 和 `palindromeBreaks` 屬性。若 `texts` 為空，應傳回空陣列。
+4. You should define a function named `analyzeTexts` that takes a `texts` array and a `phraseLength` number as arguments. It should process each element of `texts` (each an array of words) and return an array of objects, each with `repeatedPhrases` and `palindromeBreaks` properties. It should return an empty array if `texts` is empty.
 
 # --hints--
 
-`isPalindrome` 應該是一個函式。
+`isPalindrome` should be a function.
 
 ```js
 assert.isFunction(isPalindrome);
 ```
 
-`isPalindrome` 應該對回文傳回 `true`。
+`isPalindrome` should return `true` for a palindrome.
 
 ```js
 assert.isTrue(isPalindrome("racecar"));
 assert.isTrue(isPalindrome("a"));
 ```
 
-`isPalindrome` 應該不分大小寫地傳回 `true`。
+`isPalindrome` should return `true` regardless of case.
 
 ```js
 assert.isTrue(isPalindrome("Level"));
 ```
 
-`isPalindrome` 應該對非回文傳回 `false`。
+`isPalindrome` should return `false` for a non-palindrome.
 
 ```js
 assert.isFalse(isPalindrome("hello"));
 ```
 
-`findPalindromeBreaks` 應該是一個函式。
+`findPalindromeBreaks` should be a function.
 
 ```js
 assert.isFunction(findPalindromeBreaks);
 ```
 
-`findPalindromeBreaks` 應該對空輸入傳回空陣列。
+`findPalindromeBreaks` should return an empty array for empty input.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks([]), []);
 ```
 
-`findPalindromeBreaks` 應該傳回非回文字的索引。
+`findPalindromeBreaks` should return the indices of non-palindromes.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "hello", "level"]), [1]);
 ```
 
-`findPalindromeBreaks` 當所有字都是回文時，應傳回空陣列。
+`findPalindromeBreaks` should return an empty array when all words are palindromes.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "level", "aba"]), []);
 ```
 
-`findRepeatedPhrases` 應該是一個函式。
+`findRepeatedPhrases` should be a function.
 
 ```js
 assert.isFunction(findRepeatedPhrases);
 ```
 
-`findRepeatedPhrases` 當 `phraseLength` 大於或等於 `words` 的長度時，應傳回空陣列。
+`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than or equal to the length of `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat"], 2), []);
 ```
 
-`findRepeatedPhrases` 當 `phraseLength` 大於 `words` 的長度時，應傳回空陣列。
+`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than the length of `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the"], 2), []);
 ```
 
-`findRepeatedPhrases` 應該傳回所有片語重複出現的起始索引，包括第一次出現的索引。
+`findRepeatedPhrases` should return all start indices where the phrase repeats, including the first occurrence.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat", "sat", "the", "cat"], 2), [0, 3]);
 ```
 
-`findRepeatedPhrases` 應該傳回所有重疊重複片語的起始索引。
+`findRepeatedPhrases` should return all start indices for overlapping repeated phrases.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["ba", "ba", "ba"], 2), [0, 1]);
 ```
 
-`analyzeTexts` 應該是一個函式。
+`analyzeTexts` should be a function.
 
 ```js
 assert.isFunction(analyzeTexts);
 ```
 
-`analyzeTexts` 應該對空輸入傳回空陣列。
+`analyzeTexts` should return an empty array for empty input.
 
 ```js
 assert.sameDeepOrderedMembers(analyzeTexts([], 2), []);
 ```
 
-`analyzeTexts` 的結果物件應包含 `repeatedPhrases` 和 `palindromeBreaks` 屬性。
+`analyzeTexts` result objects should have `repeatedPhrases` and `palindromeBreaks` properties.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"]], 2);
@@ -127,7 +126,7 @@ assert.property(result[0], "repeatedPhrases");
 assert.property(result[0], "palindromeBreaks");
 ```
 
-`analyzeTexts` 應該正確彙整每個文字的結果。
+`analyzeTexts` should correctly aggregate results for each text.
 
 ```js
 const result = analyzeTexts([["racecar", "hello", "level", "hello"]], 1);
@@ -135,7 +134,7 @@ assert.sameDeepOrderedMembers(result[0].repeatedPhrases, [1, 3]);
 assert.sameDeepOrderedMembers(result[0].palindromeBreaks, [1, 3]);
 ```
 
-`analyzeTexts` 應該處理多個文字並為每個文字傳回結果。
+`analyzeTexts` should process multiple texts and return a result for each.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"], ["level", "world", "level"]], 1);

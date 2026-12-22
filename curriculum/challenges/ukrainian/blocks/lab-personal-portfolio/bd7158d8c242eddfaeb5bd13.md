@@ -1,42 +1,41 @@
 ---
 id: bd7158d8c242eddfaeb5bd13
-title: створіть персональне портфоліо
+title: Build a Personal Portfolio
 challengeType: 25
 dashedName: build-a-personal-portfolio
 demoType: onClick
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-**Мета:** Виконайте наведені нижче історії користувача та пройдіть усі тести, щоб завершити лабораторну роботу.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**Історії користувача:**
+**User Stories:**
 
-1. Ваше портфоліо має містити розділ привітання з `id` `welcome-section`.
-2. Розділ привітання має містити елемент `h1`, який містить текст.
-3. Ваше портфоліо має містити розділ проєктів з `id` `project-section`.
-4. Розділ проєктів має містити принаймні один елемент з класом `class` `project-tile`, щоб розмістити проєкт.
-5. Розділ проєктів має містити принаймні одне посилання на проєкт.
-6. Ваше портфоліо має містити панель навігації з ідентифікатором `navbar`.
-7. Панель навігації має містити принаймні одне посилання, на яке можна натиснути, щоб перейти до різних розділів сторінки.
-8. Ваше портфоліо має містити посилання з ідентифікатором `profile-link`, яке відкриває ваш профіль GitHub або freeCodeCamp у новій вкладці.
-9. Ваше портфоліо має містити принаймні один медіазапит.
-10. Висота розділу привітання має дорівнювати висоті вікна перегляду.
-11. Панель навігації має завжди бути зверху вікна перегляду.
+1. Your portfolio should have a welcome section with an `id` of `welcome-section`.
+2. The welcome section should have an `h1` element that contains text.
+3. Your portfolio should have a projects section with an `id` of `project-section`.
+4. The projects section should contain at least one element with a `class` of `project-tile` to hold a project.
+5. The projects section should contain at least one link to a project.
+6. Your portfolio should have a navbar with an id of `navbar`.
+7. The navbar should contain at least one link that you can click on to navigate to different sections of the page.
+8. Your portfolio should have a link with an id of `profile-link`, which opens your GitHub or freeCodeCamp profile in a new tab.
+9. Your portfolio should have at least one media query.
+10. The height of the welcome section should be equal to the height of the viewport.
+11. The navbar should always be at the top of the viewport.
 
-**Примітка:** Обов’язково підключіть свій файл стилів у HTML і застосуйте CSS.
+**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
 
 # --hints--
 
-Ваше портфоліо має містити розділ "Welcome" з `id` `welcome-section`.
+Your portfolio should have a "Welcome" section with an `id` of `welcome-section`.
 
 ```js
 const el = document.getElementById('welcome-section');
 assert.isNotNull(el);
 ```
 
-Ваш елемент `#welcome-section` має містити елемент `h1`.
+Your `#welcome-section` element should contain an `h1` element.
 
 ```js
 assert.isAbove(
@@ -46,7 +45,7 @@ assert.isAbove(
 );
 ```
 
-У вас не має бути порожніх елементів `h1` всередині елемента `#welcome-section`.
+You should not have any empty `h1` elements within `#welcome-section` element.
 
 ```js
 assert.isAbove(
@@ -56,14 +55,14 @@ assert.isAbove(
 );
 ```
 
-Вам потрібно мати розділ "Projects" з `id` `project-section`.
+You should have a "Projects" section with an `id` of `project-section`.
 
 ```js
 const el = document.getElementById('project-section');
 assert.isNotNull(el);
 ```
 
-Ваше портфоліо має містити принаймні один елемент з класом `project-tile`.
+Your portfolio should contain at least one element with a class of `project-tile`.
 
 ```js
 assert.isAbove(
@@ -72,20 +71,20 @@ assert.isAbove(
 );
 ```
 
-Ваш елемент `#project-section` має містити принаймні один елемент `a`.
+Your `#project-section` element should contain at least one `a` element.
 
 ```js
 assert.isAbove(document.querySelectorAll('#project-section a').length, 0);
 ```
 
-Ваше портфоліо має містити панель навігації з `id` `navbar`.
+Your portfolio should have a navbar with an `id` of `navbar`.
 
 ```js
 const el = document.getElementById('navbar');
 assert.isNotNull(el);
 ```
 
-Ваш елемент `#navbar` має містити принаймні один елемент `a`, атрибут `href` якого починається з `#`.
+Your `#navbar` element should contain at least one `a` element whose `href` attribute starts with `#`.
 
 ```js
 const links = [...document.querySelectorAll('#navbar a')].filter(
@@ -95,7 +94,7 @@ const links = [...document.querySelectorAll('#navbar a')].filter(
 assert.isAbove(links.length, 0, 'Navbar should contain an anchor link ');
 ```
 
-Ваше портфоліо має містити елемент `a` з `id` `profile-link`.
+Your portfolio should have an `a` element with an `id` of `profile-link`.
 
 ```js
 const el = document.getElementById('profile-link');
@@ -103,7 +102,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-Ваш елемент `#profile-link` має мати атрибут `target` зі значенням `_blank`.
+Your `#profile-link` element should have a `target` attribute of `_blank`.
 
 ```js
 const el = document.getElementById('profile-link');
@@ -111,7 +110,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-Ваше портфоліо має використовувати принаймні один медіазапит.
+Your portfolio should use at least one media query.
 
 ```js
 const htmlSourceAttr = Array.from(document.querySelectorAll('source')).map(el => el.getAttribute('media'))
@@ -119,7 +118,7 @@ const cssCheck = new __helpers.CSSHelp(document).getCSSRules('media')
 assert.isTrue(cssCheck.length > 0 || htmlSourceAttr.length > 0);
 ```
 
-Ваш елемент `#navbar` має завжди бути зверху вікна перегляду.
+Your `#navbar` element should always be at the top of the viewport.
 
 ```js
   const timeout = milliseconds =>

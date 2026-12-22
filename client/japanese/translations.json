@@ -1,4 +1,9 @@
 {
+  "404": {
+    "page-not-found": "ページが見つかりません",
+    "not-found": "404 見つかりません：",
+    "heres-a-quote": "お探しのものは見つかりませんでしたが、こちらに引用があります："
+  },
   "buttons": {
     "logged-in-cta-btn": "始める（無料です）",
     "get-started": "始める",
@@ -16,8 +21,6 @@
     "show-cert": "認定を表示",
     "claim-cert": "認定を取得",
     "save-progress": "進捗を保存",
-    "accepted-honesty": "学術的誠実さポリシーに同意しています。",
-    "agree-honesty": "freeCodeCampの学術的誠実さポリシーに同意します。",
     "save-portfolio": "このポートフォリオ項目を保存",
     "remove-portfolio": "このポートフォリオ項目を削除",
     "add-portfolio": "新しいポートフォリオ項目を追加",
@@ -219,7 +222,7 @@
     "learn-spanish-heading": "プロフェッショナルスペイン語学習：",
     "learn-chinese-heading": "プロフェッショナル中国語学習：",
     "professional-certs-heading": "プロフェッショナル認定証明書：",
-    "interview-prep-heading": "開発者の面接・就職準備：",
+    "interview-prep-heading": "More ways to learn:",
     "legacy-curriculum-heading": "アーカイブされた講座：",
     "next-heading": "ベータ版カリキュラムを試す：",
     "upcoming-heading": "今後のカリキュラム：",
@@ -241,9 +244,9 @@
         ]
       },
       {
-        "question": "本当にfreeCodeCampは無料ですか？",
+        "question": "Is freeCodeCamp really free?",
         "answer": [
-          "はい。freeCodeCampのすべての要素は100％無料です。コース、プロジェクト、認定証明書も含まれます。"
+          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
         ]
       },
       {
@@ -271,9 +274,9 @@
         ]
       },
       {
-        "question": "無料の認定証明書はどうやって取得しますか？",
+        "question": "How do I earn the free verified certifications?",
         "answer": [
-          "各認定証明書の5つの認定プロジェクトを作成し、すべてのプロジェクトテストに合格すると認定証明書を申請できます。"
+          "Pass the certification exam to be able to claim your certification."
         ]
       },
       {
@@ -344,7 +347,6 @@
       "account": "アカウント",
       "certs": "認定証明書",
       "legacy-certs": "レガシー認定証明書",
-      "honesty": "学術的誠実さポリシー",
       "internet": "あなたのインターネット上の存在",
       "portfolio": "ポートフォリオ設定",
       "privacy": "プライバシー",
@@ -387,15 +389,6 @@
     "socrates": {
       "p1": "ソクラテス",
       "p2": "ワークショップでの入力に基づいたカスタマイズされたヒントを提供します。いつでもオフにできます。"
-    },
-    "honesty": {
-      "p1": "認定証明書を取得する前に、学術的誠実さの誓約を受け入れる必要があります。内容は以下の通りです：",
-      "p2": "「私は、盗用とは他人の作品をコピーし、元の著者を明確に示さずに自分のものとして提示することだと理解しています。」",
-      "p3": "「盗用は知的誠実さの欠如であり、発覚すると大学から退学処分や職を失うことが多いと理解しています。」",
-      "p4": "「jQueryやブートストラップなどのオープンソースライブラリや、元の著者が明確に示された短いコード断片を除き、私のプロジェクトのコードはすべて私自身、またはfreeCodeCampのカリキュラムを一緒に進めているペアプログラミングの相手とリアルタイムで書いたものです。」",
-      "p5": "「私はfreeCodeCamp.orgの作品を盗用していないことを誓います。freeCodeCamp.orgのチームがこれを確認するためにプロジェクトを監査することを理解しています。」",
-      "p6": "明確な盗用が発覚した場合、そのアカウントの認定証明書は「審査の結果、このアカウントは学術的誠実さに違反していると判断されました」というメッセージに置き換えられます。",
-      "p7": "私たちは成果に基づく認定を行う教育機関として、学術的誠実さを非常に重視しています。このポリシーについて質問がある場合や違反の疑いがある場合は、<0>{{email}}</0>までメールを送ってください。調査します。"
     },
     "classroom-mode": {
       "heading": "クラスルームモード",
@@ -517,7 +510,6 @@
       "shop": "ショップ",
       "support": "サポート",
       "sponsors": "スポンサー",
-      "honesty": "学術的誠実さ",
       "coc": "行動規範",
       "privacy": "プライバシーポリシー",
       "tos": "利用規約",
@@ -777,8 +769,7 @@
       "exit-header": "試験を終了する",
       "exit": "本当に試験を離れますか？進行状況は失われます。",
       "exit-yes": "はい、試験を離れます",
-      "exit-no": "いいえ、試験を続けます",
-      "not-honest": "この試験を受けるには、<0>学術的誠実さポリシーを承認する</0>必要があります。"
+      "exit-no": "いいえ、試験を続けます"
     },
     "ms": {
       "link-header": "Microsoftアカウントを連携する",
@@ -807,6 +798,7 @@
       "practice": "練習",
       "video": "ビデオ"
     },
+    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
     "archive": {
       "title": "アーカイブされたコースワーク",
       "content-not-updated": "このセクションの内容は更新されていませんが、学習を続けるためにご利用いただけます。<0>現在のカリキュラム</0>を試すことをお勧めします。"
@@ -863,7 +855,6 @@
     "help-us-reach-20k": "今すぐ寄付して、今年の月間支援者20,000人の目標達成を支援してください。",
     "beta-certification": "この認定は現在ベータ版です。開発完了の支援として寄付をご検討ください。",
     "unfinished-certification": "この認定は現在開発中です。現時点で取得可能な認定はありませんが、まもなく利用可能になります。その間、以下の作成済みコースをご覧いただけます。",
-    "consider-donating": "開発完了の支援として寄付をご検討ください。",
     "unfinished-certification-2": "この認定の完了にはかなりの時間と努力が必要です。今始めれば、数か月後に試験が開始されたときに受験できる準備ができているかもしれません。",
     "consider-donating-2": "このカリキュラムの開発を加速したい場合は、私たちのチャリティの支援者になることをご検討ください。",
     "help-us-develop": "すべての人のための無料のプロフェッショナルプログラミング認定の開発を支援してください。",
@@ -989,11 +980,6 @@
     "what": "何を報告しますか？",
     "submit": "報告を提出する"
   },
-  "404": {
-    "page-not-found": "ページが見つかりません",
-    "not-found": "404 見つかりません：",
-    "heres-a-quote": "お探しのものは見つかりませんでしたが、こちらに引用があります："
-  },
   "search": {
     "label": "検索",
     "placeholder": {
@@ -1018,7 +1004,7 @@
     "brand-new-account": "新しいfreeCodeCampアカウントへようこそ。さあ始めましょう。",
     "duplicate-account-warning": "既存のアカウントにサインインするつもりでこのアカウントを作成した場合は、<0>ここをクリックしてこのアカウントを削除する</0>か、別のメールアドレスを試してください。",
     "quincy": "- freeCodeCamp.orgを創設した教師、Quincy Larson",
-    "email-blast": "毎週金曜日にプログラミングとコンピューターサイエンスに関する5つのリンクをメールで送っています。約600万人に送信しています。あなたにも送ってよろしいですか？",
+    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
     "update-email-1": "メールアドレスを更新する",
     "update-email-2": "ここでメールアドレスを更新してください：",
     "email": "メール",
@@ -1128,7 +1114,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "選択したプロバイダーからメールアドレスを取得できませんでした。別のプロバイダーを試すか、「メールで続行」オプションを使用してください。",
-    "honest-first": "認定を申請するには、まず学術的誠実さポリシーに同意する必要があります。",
+    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
     "really-weird": "非常に奇妙なことが起きました。再度発生した場合は、https://github.com/freeCodeCamp/freeCodeCamp/issues/new で問題を報告してください。",
     "generic-error": "問題が発生しました。しばらくしてから再度お試しいただくか、問題が続く場合は support@freecodecamp.org までご連絡ください。",
     "went-wrong": "問題が発生しました。内容を確認して再度お試しください。",
@@ -1290,7 +1276,6 @@
       "no-solution": "解決策の表示にエラーが発生しました。support@freeCodeCamp.orgにメールでお問い合わせください。",
       "no-solution-to-display": "表示する解決策がありません",
       "source": "ソース",
-      "footnote": "これらのプロジェクトのいずれかが<2>学術的誠実さポリシー</2>に違反していると思われる場合は、<5>当チームに報告してください</5>。",
       "title": {
         "Build a Personal Portfolio Webpage": "個人ポートフォリオウェブページを作成する",
         "Build a Random Quote Machine": "ランダム引用マシンを作成する",
@@ -1402,10 +1387,10 @@
       "learn-rag-mcp-fundamentals": "RAGとMCPの基礎を学ぶ",
       "introduction-to-precalculus": "前期微積分入門",
       "learn-oop-with-python": "Pythonで学ぶOOP",
-      "a2-english-for-developers": "開発者向けA2英語（ベータ）",
-      "a2-english-for-developers-cert": "開発者向けA2英語認定証（ベータ）",
-      "b1-english-for-developers": "開発者向けB1英語（ベータ）",
-      "b1-english-for-developers-cert": "開発者向けB1英語認定証（ベータ）",
+      "a2-english-for-developers": "A2 English for Developers",
+      "a2-english-for-developers-cert": "A2 English for Developers Certification",
+      "b1-english-for-developers": "B1 English for Developers",
+      "b1-english-for-developers-cert": "B1 English for Developers Certification",
       "responsive-web-design-v9": "レスポンシブウェブデザイン",
       "responsive-web-design-v9-cert": "レスポンシブウェブデザイン認定証",
       "javascript-v9": "JavaScript",
@@ -1464,7 +1449,6 @@
       "learn-recursion-with-javascript": "JavaScriptで再帰を学ぶ",
       "introduction-to-functional-programming-with-javascript": "JavaScriptの関数型プログラミング入門",
       "introduction-to-asynchronous-javascript": "非同期JavaScript入門",
-      "learn-data-visualization-with-d3": "D3でデータの可視化を学ぶ",
       "introduction-to-python-basics": "Python基礎入門",
       "learn-python-loops-and-sequences": "Pythonのループとシーケンスを学ぶ",
       "learn-python-dictionaries-and-sets": "Pythonの辞書とセットを学ぶ",
@@ -1481,7 +1465,6 @@
     "title": "認定を取得する",
     "intro": "以下のステップを完了して{{i18nCertText}}を取得および表示してください",
     "complete-project": "{{i18nCertText}}のプロジェクトを完了する",
-    "accept-honesty": "学術的誠実さポリシーに同意する",
     "set-name": "名前を設定して公開する",
     "set-certs-public": "認定設定を公開にする",
     "set-profile-public": "プロフィール設定を公開にする",
@@ -1624,7 +1607,6 @@
         "python": "Python",
         "data-analysis": "データ分析",
         "machine-learning": "機械学習",
-        "d3": "D3",
         "api": "API",
         "information-security": "情報セキュリティ",
         "computer-fundamentals": "コンピューター基礎",

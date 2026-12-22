@@ -1,4 +1,9 @@
 {
+  "404": {
+    "page-not-found": "الصفحة غير موجودة",
+    "not-found": "404 غير موجود:",
+    "heres-a-quote": "لم نتمكن من العثور على ما تبحث عنه، لكن إليك اقتباسًا:"
+  },
   "buttons": {
     "logged-in-cta-btn": "ابدأ الآن (مجاني)",
     "get-started": "ابدأ",
@@ -16,8 +21,6 @@
     "show-cert": "عرض الشهادة",
     "claim-cert": "المطالبة بالشهادة",
     "save-progress": "حفظ التقدم",
-    "accepted-honesty": "لقد وافقت على سياسة الأمانة الأكاديمية لدينا.",
-    "agree-honesty": "أوافق على سياسة الأمانة الأكاديمية في freeCodeCamp.",
     "save-portfolio": "حفظ هذا العنصر في معرض الأعمال",
     "remove-portfolio": "إزالة هذا العنصر من معرض الأعمال",
     "add-portfolio": "إضافة عنصر جديد إلى معرض الأعمال",
@@ -219,7 +222,7 @@
     "learn-spanish-heading": "تعلم الإسبانية المهنية:",
     "learn-chinese-heading": "تعلم الصينية المهنية:",
     "professional-certs-heading": "الشهادات المهنية:",
-    "interview-prep-heading": "استعد لمقابلة العمل كمطور:",
+    "interview-prep-heading": "More ways to learn:",
     "legacy-curriculum-heading": "دوراتنا المؤرشفة:",
     "next-heading": "جرّب منهجنا التجريبي:",
     "upcoming-heading": "المنهج القادم:",
@@ -241,9 +244,9 @@
         ]
       },
       {
-        "question": "هل freeCodeCamp مجاني حقًا؟",
+        "question": "Is freeCodeCamp really free?",
         "answer": [
-          "نعم. كل جانب من freeCodeCamp مجاني 100%. الدورات، المشاريع، وحتى الشهادات."
+          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
         ]
       },
       {
@@ -271,9 +274,9 @@
         ]
       },
       {
-        "question": "كيف أحصل على الشهادات الموثقة المجانية؟",
+        "question": "How do I earn the free verified certifications?",
         "answer": [
-          "لكل شهادة، تحتاج إلى بناء 5 مشاريع الشهادة الخاصة بها، واجتياز جميع اختبارات المشاريع لتتمكن من المطالبة بشهادتك."
+          "Pass the certification exam to be able to claim your certification."
         ]
       },
       {
@@ -344,7 +347,6 @@
       "account": "الحساب",
       "certs": "الشهادات",
       "legacy-certs": "الشهادات الموروثة",
-      "honesty": "سياسة الأمانة الأكاديمية",
       "internet": "حضورك على الإنترنت",
       "portfolio": "إعدادات معرض الأعمال",
       "privacy": "الخصوصية",
@@ -387,15 +389,6 @@
     "socrates": {
       "p1": "سقراط",
       "p2": "يقدم تلميحات مخصصة بناءً على مُدخلاتك في ورش العمل. يمكنك إيقافه في أي وقت."
-    },
-    "honesty": {
-      "p1": "قبل أن تطالب بشهادة موثَّقة، يجب أن تقبل تعهد الأمانة الأكاديمية لدينا، الذي ينص على:",
-      "p2": "\"أفهم أن الانتحال يعني نسخ عمل شخص آخر وتقديمه كما لو كان عملي، دون نسب واضح للمؤلف الأصلي.\"",
-      "p3": "\"أفهم أن الانتحال فعل عدم أمانة فكرية، وأن الأشخاص عادةً ما يُطردون من الجامعة أو يُفصلون من وظائفهم إذا تم ضبطهم على الانتحال.\"",
-      "p4": "\"باستثناء استخدام مكتبات مفتوحة المصدر مثل jQuery وBootstrap، وقطع شفرة قصيرة تُنسب بوضوح لمؤلفها الأصلي، فإن 100% من الشفرة في مشاريعي كتبتها بنفسي، أو مع شخص آخر يمر بمنهج freeCodeCamp وكنت أبرمج معه بشكل زوجي في الوقت الحقيقي.\"",
-      "p5": "\"أتعهد بأني لم أنقل أي عمل من freeCodeCamp.org. أفهم أن فريق freeCodeCamp.org سيفحص مشاريعي لتأكيد ذلك.\"",
-      "p6": "في الحالات التي نكتشف فيها حالات انتحال واضحة، سنستبدل شهادة الشخص المعني برسالة تقول \"بعد المراجعة، تم وضع علامة على هذا الحساب بسبب عدم الأمانة الأكاديمية.\"",
-      "p7": "كمؤسسة أكاديمية تمنح شهادات قائمة على الإنجاز، نأخذ الأمانة الأكاديمية على محمل الجد. إذا كان لديك أي أسئلة حول هذه السياسة، أو تشك في انتهاكها، يمكنك مراسلة <0>{{email}}</0> وسنحقق في الأمر."
     },
     "classroom-mode": {
       "heading": "وضع الفصل الدراسي",
@@ -517,7 +510,6 @@
       "shop": "المتجر",
       "support": "الدعم",
       "sponsors": "الرعاة",
-      "honesty": "الأمانة الأكاديمية",
       "coc": "مدونة السلوك",
       "privacy": "سياسة الخصوصية",
       "tos": "شروط الخدمة",
@@ -777,8 +769,7 @@
       "exit-header": "خروج من الاختبار",
       "exit": "هل أنت متأكد من رغبتك في مغادرة الاختبار؟ ستفقد أي تقدم أحرزته.",
       "exit-yes": "نعم، أريد مغادرة الاختبار",
-      "exit-no": "لا، أود الاستمرار في الاختبار",
-      "not-honest": "يجب أن <0>تقبل سياسة الأمانة الأكاديمية</0> لأداء هذا الاختبار"
+      "exit-no": "لا، أود الاستمرار في الاختبار"
     },
     "ms": {
       "link-header": "اربط حساب Microsoft الخاص بك",
@@ -807,6 +798,7 @@
       "practice": "ممارسة",
       "video": "فيديو"
     },
+    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
     "archive": {
       "title": "المقررات المؤرشفة",
       "content-not-updated": "المحتوى في هذا القسم غير محدث، لكنه لا يزال متاحًا لتعزيز تعلمك. ننصح بتجربة <0>منهجنا الحالي</0>."
@@ -863,7 +855,6 @@
     "help-us-reach-20k": "تبرع الآن لمساعدة جمعيتنا الخيرية في الوصول إلى هدف 20,000 داعم شهريًا هذا العام.",
     "beta-certification": "هذه الشهادة في مرحلة بيتا حاليًا. يرجى التفكير في التبرع لدعم إكمال تطويرها.",
     "unfinished-certification": "هذه الشهادة قيد التطوير النشط حاليًا. لا توجد شهادة يمكن المطالبة بها في الوقت الحالي، لكنها ستكون متاحة قريبًا. في هذه الأثناء، يمكنك استكشاف الدورات التي أنشأناها أدناه.",
-    "consider-donating": "يرجى التفكير في التبرع لدعم إكمال تطويرها.",
     "unfinished-certification-2": "ستحتاج هذه الشهادة إلى وقت وجهد كبيرين لإكمالها. إذا بدأت الآن، قد تكون مستعدًا لأداء الاختبار النهائي عند إطلاقه في الأشهر القادمة.",
     "consider-donating-2": "إذا أردت مساعدتنا في تسريع تطوير هذا المنهج، يرجى التفكير في أن تصبح داعمًا لجمعيتنا الخيرية.",
     "help-us-develop": "ساعدنا في تطوير شهادات برمجة مهنية مجانية للجميع.",
@@ -989,11 +980,6 @@
     "what": "ماذا تريد أن تبلغ عنه؟",
     "submit": "إرسال التقرير"
   },
-  "404": {
-    "page-not-found": "الصفحة غير موجودة",
-    "not-found": "404 غير موجود:",
-    "heres-a-quote": "لم نتمكن من العثور على ما تبحث عنه، لكن إليك اقتباسًا:"
-  },
   "search": {
     "label": "بحث",
     "placeholder": {
@@ -1018,7 +1004,7 @@
     "brand-new-account": "مرحبًا بك في حسابك الجديد على freeCodeCamp. لنبدأ.",
     "duplicate-account-warning": "إذا كنت تقصد تسجيل الدخول إلى حساب موجود بدلاً من إنشاء هذا الحساب، <0>انقر هنا لحذف هذا الحساب</0> وجرب بريدًا إلكترونيًا آخر.",
     "quincy": "- كوينسي لارسون، المعلم الذي أسس freeCodeCamp.org",
-    "email-blast": "كل يوم جمعة أرسل بريدًا إلكترونيًا يحتوي على 5 روابط عن البرمجة وعلوم الحاسوب. أرسلها إلى حوالي 6 ملايين شخص. هل تود أن أرسلها لك أيضًا؟",
+    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
     "update-email-1": "تحديث عنوان بريدك الإلكتروني",
     "update-email-2": "قم بتحديث عنوان بريدك الإلكتروني هنا:",
     "email": "البريد الإلكتروني",
@@ -1128,7 +1114,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "لم نتمكن من استرداد بريد إلكتروني من المزود الذي اخترته. جرب مزودًا آخر أو استخدم خيار \"المتابعة بالبريد الإلكتروني\".",
-    "honest-first": "للحصول على شهادة، يجب أولاً الموافقة على سياسة الأمانة الأكاديمية لدينا",
+    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
     "really-weird": "حدث شيء غريب حقًا، إذا تكرر، يرجى رفع مشكلة على https://github.com/freeCodeCamp/freeCodeCamp/issues/new",
     "generic-error": "حدث خطأ ما. حاول مرة أخرى بعد لحظة أو اتصل بـ support@freecodecamp.org إذا استمر الخطأ.",
     "went-wrong": "حدث خطأ ما، يرجى التحقق والمحاولة مرة أخرى",
@@ -1290,7 +1276,6 @@
       "no-solution": "خطأ في عرض الحل، راسل support@freeCodeCamp.org للحصول على المساعدة.",
       "no-solution-to-display": "لا يوجد حل للعرض",
       "source": "المصدر",
-      "footnote": "إذا كنت تشك في أن أيًا من هذه المشاريع ينتهك <2>سياسة الأمانة الأكاديمية</2>، يرجى <5>الإبلاغ عن ذلك لفريقنا</5>.",
       "title": {
         "Build a Personal Portfolio Webpage": "بناء صفحة ويب معرض أعمال شخصية",
         "Build a Random Quote Machine": "بناء آلة اقتباسات عشوائية",
@@ -1402,10 +1387,10 @@
       "learn-rag-mcp-fundamentals": "تعلم أساسيات RAG وMCP",
       "introduction-to-precalculus": "مقدمة في الحساب المسبق",
       "learn-oop-with-python": "تعلم البرمجة الكائنية بلغة Python",
-      "a2-english-for-developers": "الإنجليزية A2 للمطورين (نسخة تجريبية)",
-      "a2-english-for-developers-cert": "شهادة الإنجليزية A2 للمطورين (نسخة تجريبية)",
-      "b1-english-for-developers": "الإنجليزية B1 للمطورين (نسخة تجريبية)",
-      "b1-english-for-developers-cert": "شهادة الإنجليزية B1 للمطورين (نسخة تجريبية)",
+      "a2-english-for-developers": "A2 English for Developers",
+      "a2-english-for-developers-cert": "A2 English for Developers Certification",
+      "b1-english-for-developers": "B1 English for Developers",
+      "b1-english-for-developers-cert": "B1 English for Developers Certification",
       "responsive-web-design-v9": "تصميم الويب المتجاوب",
       "responsive-web-design-v9-cert": "شهادة تصميم الويب المتجاوب",
       "javascript-v9": "JavaScript",
@@ -1464,7 +1449,6 @@
       "learn-recursion-with-javascript": "تعلم العودية مع JavaScript",
       "introduction-to-functional-programming-with-javascript": "مقدمة في البرمجة الوظيفية مع JavaScript",
       "introduction-to-asynchronous-javascript": "مقدمة في JavaScript غير المتزامن",
-      "learn-data-visualization-with-d3": "تعلم تمثيل البيانات مع D3",
       "introduction-to-python-basics": "مقدمة في أساسيات Python",
       "learn-python-loops-and-sequences": "تعلم الحلقات والمتتاليات في Python",
       "learn-python-dictionaries-and-sets": "تعلم القواميس والمجموعات في Python",
@@ -1481,7 +1465,6 @@
     "title": "اطلب شهادتك",
     "intro": "أكمل الخطوات التالية لطلب وعرض {{i18nCertText}}",
     "complete-project": "أكمل مشاريع {{i18nCertText}}",
-    "accept-honesty": "اقبل سياسة الأمانة الأكاديمية الخاصة بنا",
     "set-name": "حدد اسمك واجعله عامًا",
     "set-certs-public": "اجعل إعدادات شهادتك عامة",
     "set-profile-public": "اجعل إعدادات ملفك الشخصي عامة",
@@ -1624,7 +1607,6 @@
         "python": "Python",
         "data-analysis": "تحليل البيانات",
         "machine-learning": "تعلم الآلة",
-        "d3": "D3",
         "api": "واجهات برمجة التطبيقات",
         "information-security": "أمن المعلومات",
         "computer-fundamentals": "أساسيات الحاسوب",

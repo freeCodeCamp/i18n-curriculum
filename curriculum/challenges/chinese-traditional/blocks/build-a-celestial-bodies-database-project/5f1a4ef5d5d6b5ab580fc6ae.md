@@ -1,22 +1,22 @@
 ---
 id: 5f1a4ef5d5d6b5ab580fc6ae
-title: 建置一個 Celestial Bodies 資料庫
-challengeType: 13
+title: Build a Celestial Bodies Database
+challengeType: 12
 url: freeCodeCamp/learn-celestial-bodies-database
 dashedName: build-a-celestial-bodies-database
 ---
 
 # --description--
 
-這是取得你的認證所需的專案之一。對於這個專案，你將使用 PostgreSQL 建置一個天體的資料庫。
+This is one of the required projects to earn your certification. For this project, you will build a database of celestial bodies using PostgreSQL.
 
 # --instructions--
 
-**重要：** 在你通過所有專案測試後，將你的資料庫匯出成 `universe.sql` 檔案，以便你完成步驟 2。虛擬機器內會有如何操作的說明。
+**Important:** After you pass all the project tests, save a dump of your database into a `universe.sql` file so you can complete step 2. There will be instructions how to do that within the virtual machine.
 
 # --notes--
 
-必要的檔案：`universe.sql`
+Required files: `universe.sql`
 
 # --hints--
 

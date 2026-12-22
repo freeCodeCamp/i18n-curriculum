@@ -1,4 +1,9 @@
 {
+  "404": {
+    "page-not-found": "找不到頁面",
+    "not-found": "404 找不到：",
+    "heres-a-quote": "我們找不到你要的內容，但這裡有一句名言："
+  },
   "buttons": {
     "logged-in-cta-btn": "開始學習（免費）",
     "get-started": "開始學習",
@@ -16,8 +21,6 @@
     "show-cert": "顯示證書",
     "claim-cert": "領取證書",
     "save-progress": "儲存進度",
-    "accepted-honesty": "你已同意我們的學術誠信政策。",
-    "agree-honesty": "我同意 freeCodeCamp 的學術誠信政策。",
     "save-portfolio": "儲存此作品集項目",
     "remove-portfolio": "移除此作品集項目",
     "add-portfolio": "新增作品集項目",
@@ -219,7 +222,7 @@
     "learn-spanish-heading": "學習專業西班牙語：",
     "learn-chinese-heading": "學習專業中文：",
     "professional-certs-heading": "專業認證：",
-    "interview-prep-heading": "準備開發者面試求職：",
+    "interview-prep-heading": "More ways to learn:",
     "legacy-curriculum-heading": "我們的歷史課程：",
     "next-heading": "試用我們的測試版課程：",
     "upcoming-heading": "即將推出的課程：",
@@ -241,9 +244,9 @@
         ]
       },
       {
-        "question": "freeCodeCamp 真的是免費的嗎？",
+        "question": "Is freeCodeCamp really free?",
         "answer": [
-          "是的。freeCodeCamp 的所有內容都是 100% 免費。課程、專案，甚至認證都是免費的。"
+          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
         ]
       },
       {
@@ -271,9 +274,9 @@
         ]
       },
       {
-        "question": "我該如何取得免費可驗證認證？",
+        "question": "How do I earn the free verified certifications?",
         "answer": [
-          "每個認證都需要完成其 5 個認證專案，並通過所有專案測試，才能申請認證。"
+          "Pass the certification exam to be able to claim your certification."
         ]
       },
       {
@@ -344,7 +347,6 @@
       "account": "帳戶",
       "certs": "認證",
       "legacy-certs": "舊版認證",
-      "honesty": "學術誠信政策",
       "internet": "你的網際網路存在",
       "portfolio": "作品集設定",
       "privacy": "隱私",
@@ -387,15 +389,6 @@
     "socrates": {
       "p1": "Socrates",
       "p2": "根據你在工作坊的輸入提供量身提示。你可以隨時關閉此功能。"
-    },
-    "honesty": {
-      "p1": "在你申請驗證認證前，必須接受我們的學術誠信承諾，內容如下：",
-      "p2": "「我了解抄襲是指複製他人的作品，卻未清楚標示原作者，並將該作品當作自己的呈現。」",
-      "p3": "「我了解抄襲是智識不誠實的行為，若被抓到，通常會被大學開除或被公司解雇。」",
-      "p4": "「除了使用像 jQuery 和 Bootstrap 這類開源函式庫，以及明確標示原作者的短程式碼片段外，我專案中的程式碼 100% 由我本人撰寫，或與另一位同時進行 freeCodeCamp 課程並即時配對寫程式的夥伴共同完成。」",
-      "p5": "「我承諾我沒有抄襲任何 freeCodeCamp.org 的作品。我了解 freeCodeCamp.org 團隊會審核我的專案以確認此事。」",
-      "p6": "若發現明確的抄襲情況，我們將以「經審查，此帳戶因學術不誠實而被標記」的訊息取代該使用者的認證。",
-      "p7": "作為授予成就認證的學術機構，我們非常重視學術誠信。若你對此政策有任何疑問，或懷疑有人違反，請寄信至 <0>{{email}}</0>，我們會進行調查。"
     },
     "classroom-mode": {
       "heading": "教室模式",
@@ -517,7 +510,6 @@
       "shop": "商店",
       "support": "支援",
       "sponsors": "贊助商",
-      "honesty": "學術誠信",
       "coc": "行為準則",
       "privacy": "隱私政策",
       "tos": "服務條款",
@@ -777,8 +769,7 @@
       "exit-header": "離開考試",
       "exit": "你確定要離開考試嗎？你將失去所有進度。",
       "exit-yes": "是，我想離開考試",
-      "exit-no": "否，我想繼續考試",
-      "not-honest": "你需要 <0>接受學術誠信政策</0> 才能參加此考試"
+      "exit-no": "否，我想繼續考試"
     },
     "ms": {
       "link-header": "連結你的 Microsoft 帳號",
@@ -807,6 +798,7 @@
       "practice": "練習",
       "video": "影片"
     },
+    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
     "archive": {
       "title": "已存檔課程",
       "content-not-updated": "本區內容不再更新，但仍可供你進一步學習。我們建議你試試<0>我們目前的課程</0>。"
@@ -863,7 +855,6 @@
     "help-us-reach-20k": "現在捐款，幫助我們的慈善機構今年達成 20,000 名每月支持者的目標。",
     "beta-certification": "此認證目前處於測試階段。請考慮捐款支持其開發完成。",
     "unfinished-certification": "此認證正在積極開發中。雖然目前尚無可申請的認證，但很快就會推出。你可以先探索我們已創建的課程。",
-    "consider-donating": "請考慮捐款支持其開發完成。",
     "unfinished-certification-2": "此認證需要你投入大量時間和努力完成。如果你現在開始，未來幾個月推出最終考試時，你可能已準備好參加。",
     "consider-donating-2": "如果你想幫助我們加速課程開發，請考慮成為我們慈善機構的支持者。",
     "help-us-develop": "幫助我們開發免費的專業程式設計認證。",
@@ -989,11 +980,6 @@
     "what": "你想要回報什麼？",
     "submit": "提交回報"
   },
-  "404": {
-    "page-not-found": "找不到頁面",
-    "not-found": "404 找不到：",
-    "heres-a-quote": "我們找不到你要的內容，但這裡有一句名言："
-  },
   "search": {
     "label": "搜尋",
     "placeholder": {
@@ -1018,7 +1004,7 @@
     "brand-new-account": "歡迎使用你的全新 freeCodeCamp 帳號。讓我們開始吧。",
     "duplicate-account-warning": "如果你是想登入既有帳號而非建立此帳號，<0>點此刪除此帳號</0>並嘗試其他電子郵件地址。",
     "quincy": "－ Quincy Larson，freeCodeCamp.org 創辦人兼老師",
-    "email-blast": "我每週五會寄送一封包含 5 個程式設計與計算機科學連結的電子郵件，寄給約 600 萬人。你也想收到嗎？",
+    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
     "update-email-1": "更新你的電子郵件位址",
     "update-email-2": "在此更新你的電子郵件位址：",
     "email": "電子郵件",
@@ -1128,7 +1114,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "我們無法從你選擇的提供者取得電子郵件。請嘗試其他提供者或使用「以電子郵件繼續」選項。",
-    "honest-first": "要申請認證，你必須先同意我們的學術誠信政策",
+    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
     "really-weird": "發生了非常奇怪的狀況，如果再次發生，請考慮在 https://github.com/freeCodeCamp/freeCodeCamp/issues/new 提出問題",
     "generic-error": "發生錯誤。請稍後再試，若錯誤持續，請聯絡 support@freecodecamp.org。",
     "went-wrong": "發生錯誤，請檢查後再試一次",
@@ -1290,7 +1276,6 @@
       "no-solution": "顯示解法時出錯，請寄信至 support@freeCodeCamp.org 尋求協助。",
       "no-solution-to-display": "無解法可顯示",
       "source": "原始碼",
-      "footnote": "如果你懷疑這些專案有違反 <2>學術誠信政策</2>，請 <5>向我們團隊舉報</5>。",
       "title": {
         "Build a Personal Portfolio Webpage": "建置個人作品集網頁",
         "Build a Random Quote Machine": "建置隨機名言機器",
@@ -1402,10 +1387,10 @@
       "learn-rag-mcp-fundamentals": "學習 RAG 與 MCP 基礎",
       "introduction-to-precalculus": "微積分預備課程",
       "learn-oop-with-python": "Python 物件導向程式設計",
-      "a2-english-for-developers": "開發者 A2 英語（測試版）",
-      "a2-english-for-developers-cert": "開發者 A2 英語證書（測試版）",
-      "b1-english-for-developers": "開發者 B1 英語（測試版）",
-      "b1-english-for-developers-cert": "開發者 B1 英語證書（測試版）",
+      "a2-english-for-developers": "A2 English for Developers",
+      "a2-english-for-developers-cert": "A2 English for Developers Certification",
+      "b1-english-for-developers": "B1 English for Developers",
+      "b1-english-for-developers-cert": "B1 English for Developers Certification",
       "responsive-web-design-v9": "響應式網頁設計",
       "responsive-web-design-v9-cert": "響應式網頁設計證書",
       "javascript-v9": "JavaScript",
@@ -1464,7 +1449,6 @@
       "learn-recursion-with-javascript": "學習 JavaScript 遞迴",
       "introduction-to-functional-programming-with-javascript": "JavaScript 函式式程式設計入門",
       "introduction-to-asynchronous-javascript": "JavaScript 非同步入門",
-      "learn-data-visualization-with-d3": "學習使用 D3 進行資料視覺化",
       "introduction-to-python-basics": "Python 基礎入門",
       "learn-python-loops-and-sequences": "學習 Python 迴圈與序列",
       "learn-python-dictionaries-and-sets": "學習 Python 字典與集合",
@@ -1481,7 +1465,6 @@
     "title": "領取你的認證",
     "intro": "完成以下步驟以領取並查看你的 {{i18nCertText}}",
     "complete-project": "完成 {{i18nCertText}} 專案",
-    "accept-honesty": "接受我們的學術誠信政策",
     "set-name": "設定你的名字並公開",
     "set-certs-public": "將你的認證設定為公開",
     "set-profile-public": "將你的評測設定為公開",
@@ -1624,7 +1607,6 @@
         "python": "Python",
         "data-analysis": "資料分析",
         "machine-learning": "機器學習",
-        "d3": "D3",
         "api": "API",
         "information-security": "資訊安全",
         "computer-fundamentals": "電腦基礎",

@@ -1,33 +1,32 @@
 ---
 id: bd7158d8c442eddfaeb5bd18
-title: بناء صفحة تكريم
+title: Build a Tribute Page
 challengeType: 25
 demoType: onClick
 dashedName: build-a-tribute-page
-saveSubmissionToDB: true
 ---
 
 # --description--
 
-**الهدف:** إكمال قصص المستخدم أدناه واجتياز جميع الاختبارات لإتمام المختبر.
+**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
 
-**قصص المستخدم:**
+**User Stories:**
 
-1. يجب أن تحتوي صفحة التكريم على عنصر `main` مع خاصية `id` مساوية لـ `main`، ويحتوي هذا العنصر على جميع العناصر الأخرى.
-1. يجب أن ترى عنصرًا يحمل خاصية `id` باسم `title`، يحتوي على سلسلة نصية تصف موضوع صفحة التكريم (مثل "Dr. Norman Borlaug").
-1. يجب أن ترى إما عنصر `figure` أو `div` يحمل خاصية `id` باسم `img-div`.
-1. داخل عنصر `#img-div`، يجب أن ترى عنصر `img` يحمل خاصية `id="image"`.
-1. داخل عنصر `#img-div`، يجب أن ترى عنصرًا يحمل خاصية `id="img-caption"` يحتوي على محتوى نصي يصف الصورة المعروضة في `#img-div`.
-1. يجب أن ترى عنصرًا يحمل خاصية `id="tribute-info"` يحتوي على محتوى نصي يصف موضوع صفحة التكريم.
-1. يجب أن ترى عنصر `a` يحمل خاصية `id="tribute-link"`، يربط بموقع خارجي يحتوي على معلومات إضافية عن موضوع صفحة التكريم. تلميح: يجب أن تعطي هذا العنصر خاصية `target` وتضبطها على `_blank` لكي يفتح الرابط في تبويب جديد.
-1. يجب أن يستخدم `#image` خاصيتي `max-width` و `height` ليُعاد تحجيمه بشكل متجاوب، نسبةً إلى عرض العنصر الأب، دون تجاوز حجمه الأصلي.
-1. يجب أن يكون عنصر `img` في وسط العنصر الأب الخاص به.
+1. Your tribute page should have a `main` element with a corresponding `id` of `main`, which contains all other elements.
+1. You should see an element with an `id` of `title`, which contains a string (i.e. text), that describes the subject of the tribute page (e.g. "Dr. Norman Borlaug").
+1. You should see either a `figure` or a `div` element with an `id` of `img-div`.
+1. Within the `#img-div` element, you should see an `img` element with a corresponding `id="image"`.
+1. Within the `#img-div` element, you should see an element with a corresponding `id="img-caption"` that contains textual content describing the image shown in `#img-div`.
+1. You should see an element with a corresponding `id="tribute-info"`, which contains textual content describing the subject of the tribute page.
+1. You should see an `a` element with a corresponding `id="tribute-link"`, which links to an outside site, that contains additional information about the subject of the tribute page. HINT: You must give your element an attribute of `target` and set it to `_blank` in order for your link to open in a new tab.
+1. Your `#image` should use `max-width` and `height` properties to resize responsively, relative to the width of its parent element, without exceeding its original size.
+1. Your `img` element should be centered within its parent element.
 
-**ملاحظة:** تأكد من ربط ورقة الأنماط في ملف HTML وتطبيق CSS الخاص بك.
+**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
 
 # --hints--
 
-يجب أن يكون لديك عنصر `main` مع `id` هو `main`.
+You should have a `main` element with an `id` of `main`.
 
 ```js
 const el = document.getElementById('main');
@@ -35,7 +34,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'MAIN');
 ```
 
-يجب أن تكون عناصر `#img-div` و`#image` و`#img-caption` و`#tribute-info` و`#tribute-link` جميعها عناصر تابعة لـ `#main`.
+Your `#img-div`, `#image`, `#img-caption`, `#tribute-info`, and `#tribute-link` should all be descendants of `#main`.
 
 ```js
 const el1 = document.querySelector('#main #img-div');
@@ -50,14 +49,14 @@ assert.isNotNull(el4);
 assert.isNotNull(el5);
 ```
 
-يجب أن يكون لديك عنصر مع `id` هو `title`.
+You should have an element with an `id` of `title`.
 
 ```js
 const el = document.getElementById('title');
 assert.isNotNull(el);
 ```
 
-يجب ألا يكون `#title` فارغًا.
+Your `#title` should not be empty.
 
 ```js
 const el = document.getElementById('title');
@@ -65,7 +64,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText.trim());
 ```
 
-يجب أن يكون لديك عنصر `figure` أو `div` مع `id` هو `img-div`.
+You should have a `figure` or `div` element with an `id` of `img-div`.
 
 ```js
 const el = document.getElementById('img-div');
@@ -73,7 +72,7 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGURE');
 ```
 
-يجب أن يكون لديك عنصر `img` مع `id` هو `image`.
+You should have an `img` element with an `id` of `image`.
 
 ```js
 const el = document.getElementById('image');
@@ -81,14 +80,14 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'IMG');
 ```
 
-يجب أن يكون `#image` عنصرًا تابعًا لـ `#img-div`.
+Your `#image` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #image');
 assert.isNotNull(el);
 ```
 
-يجب أن يكون لديك عنصر `figcaption` أو `div` مع `id` هو `img-caption`.
+You should have a `figcaption` or `div` element with an `id` of `img-caption`.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -96,14 +95,14 @@ assert.isNotNull(el);
 assert.isTrue(el.tagName === 'DIV' || el.tagName === 'FIGCAPTION');
 ```
 
-يجب أن يكون `#img-caption` عنصرًا تابعًا لـ `#img-div`.
+Your `#img-caption` should be a descendant of `#img-div`.
 
 ```js
 const el = document.querySelector('#img-div #img-caption');
 assert.isNotNull(el);
 ```
 
-يجب ألا يكون `#img-caption` فارغًا.
+Your `#img-caption` should not be empty.
 
 ```js
 const el = document.getElementById('img-caption');
@@ -111,14 +110,14 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-يجب أن يكون لديك عنصر مع `id` هو `tribute-info`.
+You should have an element with an `id` of `tribute-info`.
 
 ```js
 const el = document.getElementById('tribute-info');
 assert.isNotNull(el);
 ```
 
-يجب ألا يكون `#tribute-info` فارغًا.
+Your `#tribute-info` should not be empty.
 
 ```js
 const el = document.getElementById('tribute-info');
@@ -126,7 +125,7 @@ assert.isNotNull(el);
 assert.isNotEmpty(el.innerText);
 ```
 
-يجب أن يكون لديك عنصر `a` مع `id` هو `tribute-link`.
+You should have an `a` element with an `id` of `tribute-link`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -134,7 +133,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-يجب أن يحتوي `#tribute-link` على خاصية `href` وقيمة.
+Your `#tribute-link` should have an `href` attribute and value.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -143,7 +142,7 @@ assert.isNotNull(el.href);
 assert.isNotEmpty(el.href);
 ```
 
-يجب أن يحتوي `#tribute-link` على خاصية `target` مضبوطة على `_blank`.
+Your `#tribute-link` should have a `target` attribute set to `_blank`.
 
 ```js
 const el = document.getElementById('tribute-link');
@@ -151,7 +150,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-يجب أن يكون لعنصر `img` خاصية `display` بقيمة `block`.
+Your `img` element should have a `display` of `block`.
 
 ```js
 const img = document.getElementById('image');
@@ -160,7 +159,7 @@ const style = imgStyle?.getPropertyValue('display');
 assert.strictEqual(style, 'block');
 ```
 
-يجب أن يكون لـ `#image` خاصية `max-width` بقيمة `100%`.
+Your `#image` should have a `max-width` of `100%`.
 
 ```js
 const img = document.getElementById('image');
@@ -169,7 +168,7 @@ const style = imgStyle?.getPropertyValue('max-width');
 assert.strictEqual(style, '100%');
 ```
 
-يجب أن يكون لـ `#image` خاصية `height` بقيمة `auto`.
+Your `#image` should have a `height` of `auto`.
 
 ```js
 // taken from the testable-projects repo
@@ -183,7 +182,7 @@ img?.style.setProperty('display', oldDisplayValue, oldDisplayPriority);
 assert.strictEqual(heightValue, 'auto');
 ```
 
-يجب أن يكون `#image` مركزًا داخل العنصر الأب.
+Your `#image` should be centered within its parent.
 
 ```js
 // taken from the testable-projects repo
