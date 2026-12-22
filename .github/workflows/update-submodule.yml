@@ -3,12 +3,7 @@ name: Update i18n-curriculum submodule
 on:
   workflow_dispatch:
 
-env:
-  GITHUB_TOKEN: ${{ secrets.CROWDIN_CAMPERBOT_PAT }}
-  GH_TOKEN: ${{ secrets.CROWDIN_CAMPERBOT_PAT }}
-  CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_CAMPERBOT_SERVICE_TOKEN }}
-  CROWDIN_API_URL: 'https://freecodecamp.crowdin.com/api/v2/'
-  CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID_CURRICULUM }}
+permissions: {}
 
 jobs:
   update-i18n-curriculum-submodule:
@@ -40,12 +35,17 @@ jobs:
           git push -u origin chore/update-i18n-curriculum-submodule -f
 
       - name: Create PR
-        uses: freecodecamp/crowdin-action@main
         env:
-          PLUGIN: "pull-request"
           GH_TOKEN: ${{ secrets.CROWDIN_CAMPERBOT_PAT }}
-          BRANCH: "chore/update-i18n-curriculum-submodule"
-          REPOSITORY: "freeCodeCamp/freeCodeCamp"
-          BASE: "main"
-          TITLE: "chore(i18n,learn): update i18n-curriculum submodule"
-          BODY: "This PR was opened auto-magically by camperbot."
+          REPOSITORY: freeCodeCamp/freeCodeCamp
+          BRANCH: chore/update-i18n-curriculum-submodule
+        run: |
+          pr=$(gh pr list --repo "$REPOSITORY" --head "$BRANCH" --state open \
+            --json url --jq '.[0].url // empty')
+          if [ -n "$pr" ]; then
+            echo "$pr is already open and now has the latest update."
+            exit 0
+          fi
+          gh pr create --repo "$REPOSITORY" --base main --head "$BRANCH" \
+            --title "chore(i18n,learn): update i18n-curriculum submodule" \
+            --body "This PR was opened auto-magically by camperbot."
