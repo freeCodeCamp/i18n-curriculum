@@ -3,12 +3,10 @@ name: Sync curriculum with freeCodeCamp main
 on:
   workflow_dispatch:
     inputs:
-      english_start_commit:
-        description: >-
-          Leave empty to continue from the last automated sync. To start from a
-          different point, enter the full SHA of a freeCodeCamp main commit.
-        required: false
-        type: string
+      open_update_pr:
+        description: Open an update PR against the freeCodeCamp repo
+        type: boolean
+        default: true
 
 permissions: {}
 
@@ -59,7 +57,6 @@ jobs:
         id: start
         env:
           GH_TOKEN: ${{ github.token }}
-          INPUT_START: ${{ inputs.english_start_commit }}
           TARGET: ${{ steps.target.outputs.sha }}
         run: bash "$SCRIPTS/find-start-commit.sh"
 
@@ -85,7 +82,7 @@ jobs:
         run: bash "$SCRIPTS/publish-pull-request.sh"
 
       - name: Update the i18n-curriculum submodule in freeCodeCamp
-        if: steps.publish.outputs.merged == 'true'
+        if: steps.publish.outputs.merged == 'true' && inputs.open_update_pr
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run update-submodule.yml --repo "$GITHUB_REPOSITORY" --ref main

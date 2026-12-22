@@ -24,7 +24,7 @@ const isObject = value =>
 
 // The locale's version of `newEnglish`: the same keys in the same order, with
 // the translation wherever the English text is the same as in `oldEnglish`.
-export function mergeStrings(locale, oldEnglish, newEnglish) {
+function mergeStrings(locale, oldEnglish, newEnglish) {
   if (isObject(newEnglish)) {
     return Object.fromEntries(
       Object.entries(newEnglish).map(([key, value]) => [
@@ -58,7 +58,7 @@ export function mergeStrings(locale, oldEnglish, newEnglish) {
 // Writes JSON close to the layout of the English files, which the locale files
 // share, to keep diffs small. Objects always span several lines. A list of strings goes on one line when the English list fits there.
 // `extraWidth` is what else is on that line: the key and any trailing comma.
-export function formatStrings(value, english, indent = '', extraWidth = 0) {
+function formatStrings(value, english, indent = '', extraWidth = 0) {
   const inner = `${indent}  `;
   if (Array.isArray(value)) {
     const inline = list =>
