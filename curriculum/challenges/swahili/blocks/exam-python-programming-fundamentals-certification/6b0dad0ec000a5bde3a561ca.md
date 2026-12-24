@@ -1,6 +1,6 @@
 ---
 id: 6b0dad0ec000a5bde3a561ca
-title: Python Programming Fundamentals Certification Exam
+title: Mtihani wa cheti cha misingi ya programu ya Python
 challengeType: 30
 isExam: true
 dashedName: exam-python-programming-fundamentals-certification
@@ -8,26 +8,26 @@ dashedName: exam-python-programming-fundamentals-certification
 
 # --description--
 
-Start your exam in the exam environment app.
+Anza mtihani wako katika programu ya mazingira ya mtihani.
 
 # --instructions-- 
 
-This exam is quite challenging. So, while not required, we still recommend you complete the [Python Programming Fundamentals Curriculum](https://www.freecodecamp.org/learn/python-programming-fundamentals/). 
+Mtihani huu ni mgumu sana. Hivyo, ingawa hauhitajiki, bado tunapendekeza ukamilishe [Mtaala wa Misingi ya Programu ya Python](https://www.freecodecamp.org/learn/python-programming-fundamentals/).
 
-You can also practice your skills to really reinforce them by building the following bonus projects:
+Pia unaweza kufanya mazoezi ya ujuzi wako ili kuyathibitisha kwa kujenga miradi ya ziada ifuatayo:
 
-- [Build an RPG Character](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-rpg-character/build-an-rpg-character)
-- [Build a User Configuration Manager](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-user-configuration-manager/build-a-user-configuration-manager)
-- [Build an Order Processor](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-order-processor/build-an-order-processor)
-- [Build a Budget App](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-budget-app-v2/build-a-budget-app)
-- [Build a Polygon Area Calculator](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-polygon-area-calculator-v2/build-a-polygon-area-calculator)
+- [Jenga Mhusika wa RPG](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-rpg-character/build-an-rpg-character)
+- [Jenga Meneja wa Usanidi wa Mtumizi](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-user-configuration-manager/build-a-user-configuration-manager)
+- [Jenga Mchakato wa Oda](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-order-processor/build-an-order-processor)
+- [Jenga Programu ya Bajeti](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-budget-app-v2/build-a-budget-app)
+- [Jenga Kihesabuji cha Eneo la Mstatili](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-polygon-area-calculator-v2/build-a-polygon-area-calculator)
 
-And here are some additional free extracurricular resources you can use to further your mastery before taking the exam:
+Na hapa kuna rasilimali za ziada za ziada za bure unazoweza kutumia ili kuimarisha ujuzi wako kabla ya kuchukua mtihani:
 
-- [File Handling in Python – How to Create, Read, and Write to a File](https://www.freecodecamp.org/news/file-handling-in-python/)
-- [Python Write to File – Open, Read, Append, and Other File Handling Functions Explained](https://www.freecodecamp.org/news/python-write-to-file-open-read-append-and-other-file-handling-functions-explained)
-- [Entering into the World of Concurrency with Python](https://www.freecodecamp.org/news/concurrency-in-python)
-- [Python Requests – How to Interact with Web Services using Python](https://www.freecodecamp.org/news/how-to-interact-with-web-services-using-python/)
+- [Kushughulikia Mafaili katika Python – Jinsi ya Kuunda, Kusoma, na Kuandika Faili](https://www.freecodecamp.org/news/file-handling-in-python/)
+- [Kuandika Python kwa Faili – Fungua, Soma, Ongeza, na Funguo Nyingine za Kushughulikia Mafaili Zimefafanuliwa](https://www.freecodecamp.org/news/python-write-to-file-open-read-append-and-other-file-handling-functions-explained)
+- [Kuingia katika Ulimwengu wa Msimulizi kwa Python](https://www.freecodecamp.org/news/concurrency-in-python)
+- [Ombi za Python – Jinsi ya Kuingiliana na Huduma za Mtandao kwa kutumia Python](https://www.freecodecamp.org/news/how-to-interact-with-web-services-using-python/)
 
 # --hints--
 

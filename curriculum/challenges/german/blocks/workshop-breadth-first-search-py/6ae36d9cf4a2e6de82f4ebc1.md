@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: Schritt 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+Die Konsole zeigt jeden Knoten des Graphen an, aber nur diejenigen mit dem Wert `1` sind Nachbarn von `current`.
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Ersetzen Sie den `print`-Aufruf innerhalb Ihrer `for`-Schleife durch eine `if`-Anweisung, die überprüft, ob `is_connected` wahr ist. Geben Sie darin den String `Neighbor:` gefolgt von einem Leerzeichen und dem Wert von `neighbor` aus.
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+Sie sollten `print(neighbor, is_connected)` nicht in Ihrem Code haben.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+Sie sollten eine `if`-Anweisung innerhalb Ihrer `for`-Schleife haben, die überprüft, ob `is_connected` wahr ist.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Innerhalb Ihrer `if`-Anweisung sollten Sie den String `Neighbor:` gefolgt von einem Leerzeichen und dem Wert von `neighbor` ausgeben.
 
 ```js
 ({

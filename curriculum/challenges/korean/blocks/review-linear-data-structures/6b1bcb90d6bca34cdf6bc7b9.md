@@ -1,21 +1,21 @@
 ---
 id: 6b1bcb90d6bca34cdf6bc7b9
-title: Linear Data Structures Review
+title: 선형 자료 구조 검토
 challengeType: 31
 dashedName: review-linear-data-structures
 ---
 
 # --description--
 
-## Arrays
+## 배열
 
-- **Static Arrays**: Have a fixed size determined at initialization. Elements are stored in adjacent memory locations, which makes access very efficient. Their size cannot be changed while the program is running.
+- **정적 배열**: 초기화 시 크기가 고정됩니다. 요소들은 인접한 메모리 위치에 저장되어 접근이 매우 효율적입니다. 프로그램 실행 중에는 크기를 변경할 수 없습니다.
 
-- **Dynamic Arrays**: Can grow or shrink automatically while the program is running. When the array is full, its elements are copied into a new, larger array. The new size is chosen so that these expensive copies happen less frequently.
+- **동적 배열**: 프로그램 실행 중 자동으로 크기가 커지거나 작아질 수 있습니다. 배열이 가득 차면 요소들이 더 큰 새 배열로 복사됩니다. 새 크기는 이러한 비용이 큰 복사가 덜 자주 일어나도록 선택됩니다.
 
-- **Static Arrays in Python**: Python does not include traditional static arrays as built-in data structures. Other languages, like Java, do support them.
+- **Python의 정적 배열**: Python은 전통적인 정적 배열을 내장 자료 구조로 포함하지 않습니다. Java 같은 다른 언어들은 이를 지원합니다.
 
-### Python Lists (Dynamic Arrays)
+### Python 리스트(동적 배열)
 
 ```python
 numbers = [3, 4, 5, 6]
@@ -35,24 +35,24 @@ numbers.pop(2)  # Remove at specific index
 numbers.pop()   # Remove last element
 ```
 
-### Time Complexities for Dynamic Arrays
+### 동적 배열의 시간 복잡도
 
-- **Access**: O(1)
-- **Insert at end**: O(1) if there is space available, O(n) when resizing is needed
-- **Insert in middle**: O(n) because the elements after it need to be relocated
+- **접근**: O(1)
+- **끝에 삽입**: 공간이 있으면 O(1), 크기 조정이 필요하면 O(n)
+- **중간에 삽입**: 뒤에 있는 요소들을 재배치해야 하므로 O(n)
 
-### Choosing Between Static and Dynamic Arrays
+### 정적 배열과 동적 배열 선택하기
 
-- **Static Arrays**: When you know the number of elements in advance and need to access them frequently.
-- **Dynamic Arrays**: When the number of elements is unknown or changes over time, or when you will be frequently inserting and deleting elements.
+- **정적 배열**: 요소 수를 미리 알고 자주 접근해야 할 때
+- **동적 배열**: 요소 수가 불명확하거나 시간이 지나면서 변하거나 자주 삽입과 삭제가 일어날 때
 
-## Stacks
+## 스택
 
-- **Stacks**: Last-In, First-Out (LIFO) data structure. Stacks have two ends, top and bottom. Elements are added and removed from the top only.
+- **스택**: 후입선출(LIFO) 자료 구조입니다. 스택은 위와 아래 두 끝이 있으며, 요소는 위에서만 추가되고 제거됩니다.
 
-- **Push Operation**: Adding an element to the top of the stack. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **푸시 연산**: 스택 위에 요소를 추가합니다. Python 리스트를 사용할 때 공간이 있으면 O(1), 크기 조정이 필요하면 O(n) 시간이 걸립니다.
 
-- **Pop Operation**: Removing an element from the top of the stack. Time complexity: O(1). Space complexity: O(1).
+- **팝 연산**: 스택 위에서 요소를 제거합니다. 시간 복잡도: O(1). 공간 복잡도: O(1).
 
 ```python
 # Using a Python list as a stack, where the end of the list is the top
@@ -67,13 +67,13 @@ stack.append(3)
 top_element = stack.pop()  # Returns 3
 ```
 
-## Queues
+## 큐
 
-- **Queues**: First-In, First-Out (FIFO) data structure. Queues have two ends, front and back. Elements are added to the back and removed from the front.
+- **큐**: 선입선출(FIFO) 자료 구조입니다. 큐는 앞과 뒤 두 끝이 있으며, 요소는 뒤에서 추가되고 앞에서 제거됩니다.
 
-- **Enqueue Operation**: Adding an element to the back of the queue. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **인큐 연산**: 큐 뒤에 요소를 추가합니다. Python 리스트를 사용할 때 공간이 있으면 O(1), 크기 조정이 필요하면 O(n) 시간이 걸립니다.
 
-- **Dequeue Operation**: Removing an element from the front of the queue. The next element in line becomes the new front. Time complexity: O(1). Space complexity: O(1).
+- **디큐 연산**: 큐 앞에서 요소를 제거합니다. 다음 요소가 새 앞이 됩니다. 시간 복잡도: O(1). 공간 복잡도: O(1).
 
 ```python
 # Using a Python list as a queue, where the start of the list is the front
@@ -91,52 +91,52 @@ front_element = queue[0]  # 1
 front_element = queue.pop(0)  # Returns 1
 ```
 
-- **Note**: Removing the first element of a Python list with `.pop(0)` relocates all the remaining elements, so it takes O(n) time.
+- **참고**: Python 리스트에서 `.pop(0)`으로 첫 요소를 제거하면 나머지 모든 요소가 재배치되어 O(n) 시간이 걸립니다.
 
-## Linked Lists
+## 연결 리스트
 
-- **Linked Lists**: Linear data structure where each node stores data and a reference to the next node. Nodes are connected like a chain. Linked lists don't have a fixed size and can grow or shrink by updating the connections between the nodes.
+- **연결 리스트**: 각 노드가 데이터와 다음 노드에 대한 참조를 저장하는 선형 자료 구조입니다. 노드들이 사슬처럼 연결되어 있습니다. 연결 리스트는 크기가 고정되어 있지 않고 노드 간 연결을 업데이트하여 크기를 늘리거나 줄일 수 있습니다.
 
-- **Common Uses**: Implementing other data structures, such as stacks, queues, and deques, and graph algorithms like depth-first search and breadth-first search.
+- **주요 용도**: 스택, 큐, 덱 같은 다른 자료 구조 구현과 깊이 우선 탐색, 너비 우선 탐색 같은 그래프 알고리즘에 사용됩니다.
 
-### Singly Linked Lists
+### 단일 연결 리스트
 
-- **Structure**: Each node stores data and one reference to the next node.
-- **Traversal**: Can only move forward, from head to tail.
-- **Head Node**: First node in the list, usually the only directly accessible node. Traversal starts here.
-- **Tail Node**: Last node in the list. Its reference to the next node is `None`, which marks the end of the list.
+- **구조**: 각 노드는 데이터와 다음 노드에 대한 하나의 참조를 저장합니다.
+- **순회**: 머리에서 꼬리 방향으로만 이동할 수 있습니다.
+- **머리 노드**: 리스트의 첫 노드로 보통 유일하게 직접 접근 가능한 노드입니다. 순회는 여기서 시작합니다.
+- **꼬리 노드**: 리스트의 마지막 노드입니다. 다음 노드에 대한 참조가 `None`으로 리스트의 끝을 표시합니다.
 
-#### Inserting Nodes
+#### 노드 삽입하기
 
-- **Insert at beginning**: O(1) - connect the new node to the old head and make it the new head
-- **Insert at end**: O(n) - must traverse to the end, then connect the tail to the new node
-- **Insert in middle**: O(n) - must traverse to the position, then connect the previous node to the new node and the new node to the next node
-- **Space complexity**: O(1) - only the new node is created
+- **처음에 삽입**: O(1) - 새 노드를 기존 머리와 연결하고 새 머리로 만듭니다
+- **끝에 삽입**: O(n) - 끝까지 순회한 후 꼬리를 새 노드와 연결합니다
+- **중간에 삽입**: O(n) - 위치까지 순회한 후 이전 노드를 새 노드와, 새 노드를 다음 노드와 연결합니다
+- **공간 복잡도**: O(1) - 새 노드만 생성됩니다
 
-#### Removing Nodes
+#### 노드 제거하기
 
-- **Remove from beginning**: O(1) - make the next node the new head
-- **Remove from middle**: O(n) - must traverse to the node, then connect the previous node to the next node, forming a "bridge" over the removed node
-- **Remove from end**: O(n) - must traverse to the end, then remove the connection of the previous node, making it the new tail
-- **Space complexity**: O(1) - no additional memory is required
+- **처음에서 제거**: O(1) - 다음 노드를 새 머리로 만듭니다
+- **중간에서 제거**: O(n) - 노드까지 순회한 후 이전 노드를 다음 노드와 연결해 제거된 노드를 건너뜁니다
+- **끝에서 제거**: O(n) - 끝까지 순회한 후 이전 노드의 연결을 끊어 새 꼬리로 만듭니다
+- **공간 복잡도**: O(1) - 추가 메모리가 필요 없습니다
 
-### Doubly Linked Lists
+### 이중 연결 리스트
 
-- **Structure**: Each node stores data and two references: one to the next node and one to the previous node.
-- **Traversal**: Can move in both directions.
-- **Tail Reference**: It's common to keep a reference to the tail node in the list itself. This allows adding nodes at the end in O(1) time, without traversing the list, and starting a traversal from the end.
-- **Insertion and Deletion**: Work the same way as in singly linked lists, but two references per node need to be updated.
-- **Memory**: Requires more memory than singly linked lists because each node stores two references instead of one.
+- **구조**: 각 노드는 데이터와 두 개의 참조를 저장합니다: 다음 노드와 이전 노드에 대한 참조입니다.
+- **순회**: 양방향으로 이동할 수 있습니다.
+- **꼬리 참조**: 리스트 자체에 꼬리 노드에 대한 참조를 보관하는 것이 일반적입니다. 이를 통해 리스트를 순회하지 않고도 O(1) 시간에 끝에 노드를 추가하고 끝에서부터 순회를 시작할 수 있습니다.
+- **삽입과 삭제**: 단일 연결 리스트와 같은 방식으로 작동하지만 노드마다 두 개의 참조를 업데이트해야 합니다.
+- **메모리**: 각 노드가 하나 대신 두 개의 참조를 저장하므로 단일 연결 리스트보다 더 많은 메모리가 필요합니다.
 
-## When to Use Each Data Structure
+## 각 자료 구조 사용 시기
 
-- **Static Arrays**: When the number of elements is known in advance and fast, frequent access is needed
-- **Dynamic Arrays (Lists)**: When you need ordered, indexed access and don't know the size in advance
-- **Stacks**: When the last element added should be the first one removed (LIFO)
-- **Queues**: When elements should be processed in the order they were added (FIFO)
-- **Singly Linked Lists**: When the size changes often and you mostly insert and remove at the beginning
-- **Doubly Linked Lists**: When you need to traverse in both directions or add elements at the end efficiently, and the extra memory per node is acceptable
+- **정적 배열**: 요소 수를 미리 알고 빠르고 자주 접근해야 할 때
+- **동적 배열(리스트)**: 순서가 있고 인덱스로 접근해야 하며 크기를 미리 모를 때
+- **스택**: 마지막에 추가된 요소가 가장 먼저 제거되어야 할 때(LIFO)
+- **큐**: 요소가 추가된 순서대로 처리되어야 할 때(FIFO)
+- **단일 연결 리스트**: 크기가 자주 변하고 주로 처음에서 삽입과 제거가 일어날 때
+- **이중 연결 리스트**: 양방향 순회가 필요하거나 끝에 효율적으로 요소를 추가해야 하며 노드당 추가 메모리가 허용될 때
 
 # --assignment--
 
-Review the Linear Data Structures Review topics and concepts.
+선형 자료 구조 검토 주제와 개념을 검토하세요.

@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "Ukurasa haukupatikana",
-    "not-found": "404 Haikupatikana:",
-    "heres-a-quote": "Hatuwezi kupata kile ulichokuwa unatafuta, lakini hapa kuna nukuu:"
-  },
   "buttons": {
     "logged-in-cta-btn": "Anza sasa (ni bure)",
     "get-started": "Anza",
@@ -20,6 +15,7 @@
     "view-cert-title": "Tazama {{certTitle}}",
     "show-cert": "Onyesha cheti",
     "claim-cert": "Dai cheti",
+    "claiming-unavailable": "Kudai haipatikani",
     "save-progress": "Hifadhi maendeleo",
     "save-portfolio": "Hifadhi kipengee hiki cha portfolio",
     "remove-portfolio": "Ondoa kipengee hiki cha portfolio",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "Jifunze Kihispania cha kitaalamu:",
     "learn-chinese-heading": "Jifunze Kichina cha kitaalamu:",
     "professional-certs-heading": "Vyeti vya kitaalamu:",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "Njia zaidi za kujifunza:",
     "legacy-curriculum-heading": "Mafunzo yetu yaliyohifadhiwa:",
     "next-heading": "Jaribu mtaala wetu wa beta:",
     "upcoming-heading": "Mtaala unaokuja:",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "Je, freeCodeCamp ni bure kweli?",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "Ndiyo. Kila kipengele cha freeCodeCamp ni bure 100%. Kozi, miradi, mitihani, na hata vyeti."
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "Ninapataje vyeti vya bure vilivyothibitishwa?",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "Pita mtihani wa vyeti ili uweze kudai cheti chako."
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "Ili kuona data tunayoihifadhi kwenye akaunti yako, bofya kitufe cha \"Pakua data yako\" hapa chini",
     "disabled": "Vyeti vyako vitazimwa, ikiwa vimewekwa kuwa binafsi.",
     "private-name": "Jina lako halitaonekana kwenye vyeti vyako, ikiwa hili litawekwa kuwa binafsi.",
+    "cert-claiming-unavailable": "Vyeti vingi haviwezi kudaiwa sasa wakati tunapoandaa mitihani yetu mipya. Vyeti vyote ulivyopata bado ni vyako.",
     "claim-legacy": "Mara tu unapopata vyeti vifuatavyo vya freeCodeCamp, utaweza kudai {{cert}}:",
     "for": "Mipangilio ya {{username}}",
     "profile-note": "Unaweza kwenda <0>profaili yako</0> kusasisha taarifa zako binafsi.",
@@ -368,6 +365,7 @@
       "reset-item-1": "Maendeleo yako katika kila hatua/changamoto (changamoto zote zilizokamilika zitapotea)",
       "reset-item-2": "Msimbo wowote uliohifadhiwa, ikiwa ni pamoja na changamoto zilizokamilika sehemu, na msimbo wa mradi wa kupata cheti",
       "reset-item-3": "Vyeti vyote vilivyokamilika na kudaiwa",
+      "reset-item-xp": "XP na kiwango chako",
       "reset-p2": "Utawekwa tena kama siku yako ya kwanza kujiandikisha.",
       "reset-p3": "Hatuwezi kurejesha chochote baadaye, hata ukibadilisha mawazo.",
       "nevermind-2": "Sahau, sitaki kufuta maendeleo yangu yote",
@@ -522,9 +520,15 @@
     "skip-to-content": "Ruka hadi maudhui",
     "welcome-1": "Karibu tena, {{name}}.",
     "welcome-2": "Karibu kwenye freeCodeCamp.org",
+    "xp-total": "{{xp}} XP",
+    "level": "Kiwango {{level}}",
+    "next-level": "Kiwango kijacho: {{xp}} XP",
+    "xp-earned": "+{{xp}} XP",
+    "level-up": "Umefikia kiwango {{level}}!",
     "start-at-beginning": "Kama wewe ni mpya katika uandishi wa msimbo, tunapendekeza uanze <0>katika mwanzo</0>.",
     "happy-coding": "Furahia kuandika msimbo!",
     "upcoming-lessons": "Mafunzo yajayo",
+    "register-for-exams": "Jisajili kwa mitihani ya vyeti hapa: <0>https://exams.freecodecamp.org/</0>",
     "learn": "Jifunze",
     "add-subtitles": "Saidia kuboresha au kuongeza manukuu",
     "wrong-answer": "Samahani, hiyo si jibu sahihi. Jaribu tena?",
@@ -591,6 +595,7 @@
     "reset-warn-2": "Hii haiwezi kufutwa.",
     "reset-progress-heading": "Rejesha maendeleo ya {{label}}",
     "reset-progress-description": "Hii itafuta kabisa na kurejesha sehemu ya '{{label}}'. Maendeleo yako katika kila hatua/changamoto, pamoja na msimbo wowote uliouhifadhi, yatafutwa milele.",
+    "reset-progress-xp": "Pia utapoteza XP uliyopata kutokana nayo.",
     "reset-progress-warning": "Hatuwezi kurejesha chochote baadaye, hata kama utabadilisha mawazo.",
     "reset-progress-nevermind": "Sahau, sitaki kurejesha maendeleo yangu",
     "reset-progress-confirm": "Rejesha maendeleo yangu. Ninaelewa hii haiwezi kufutwa",
@@ -798,7 +803,7 @@
       "practice": "Mazoezi",
       "video": "Video"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "Mradi wa hiari wa maandalizi ya mtihani: {{title}}",
     "archive": {
       "title": "Mafunzo yaliyohifadhiwa",
       "content-not-updated": "Yaliyomo katika sehemu hii hayasasishwa, lakini bado yanapatikana ili uendelee kujifunza. Tunapendekeza ujaribu <0>mtaala wetu wa sasa</0>."
@@ -980,6 +985,11 @@
     "what": "Ungependa kuripoti nini?",
     "submit": "Wasilisha ripoti"
   },
+  "404": {
+    "page-not-found": "Ukurasa haukupatikana",
+    "not-found": "404 Haikupatikana:",
+    "heres-a-quote": "Hatuwezi kupata kile ulichokuwa unatafuta, lakini hapa kuna nukuu:"
+  },
   "search": {
     "label": "Tafuta",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "Karibu kwenye akaunti yako mpya kabisa ya freeCodeCamp. Tuanze sasa.",
     "duplicate-account-warning": "Ikiwa ulikusudia kuingia kwenye akaunti iliyopo badala ya kuunda hii, <0>bofya hapa kufuta akaunti hii</0> na jaribu anwani nyingine ya barua pepe.",
     "quincy": "- Quincy Larson, mwalimu aliyeanzisha freeCodeCamp.org",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "Kila Ijumaa nituma barua pepe yenye mafunzo, makala, na rasilimali muhimu kuhusu programu na sayansi ya kompyuta. Ninawatumia watu milioni 6. Je, ungependa nipitishie pia?",
     "update-email-1": "Sahihisha anwani yako ya barua pepe",
     "update-email-2": "Sahihisha anwani yako ya barua pepe hapa:",
     "email": "Barua pepe",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "Hatuwezi kupata barua pepe kutoka kwa mtoa huduma uliyemchagua. Tafadhali jaribu mtoa huduma mwingine au tumia chaguo la 'Endelea na Barua Pepe'.",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "Mtoa huduma wako wa kuingia hajathibitisha barua pepe yako. Tafadhali thibitisha kwa mtoa huduma wako, au tumia chaguo la 'Endelea na Barua Pepe'.",
     "really-weird": "Kitu cha kushangaza sana kimetokea, ikiwa kitajirudia, tafadhali fikiria kuanzisha tatizo kwenye https://github.com/freeCodeCamp/freeCodeCamp/issues/new",
     "generic-error": "Kitu kimeenda vibaya. Tafadhali jaribu tena baada ya muda au wasiliana na support@freecodecamp.org ikiwa tatizo linaendelea.",
     "went-wrong": "Kitu kimeenda vibaya, tafadhali angalia na jaribu tena",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "Inaonekana hujakamilisha hatua muhimu. Tafadhali kamilisha miradi inayohitajika kudai cheti cha {{name}}.",
     "already-claimed": "Inaonekana tayari umedai cheti cha {{name}}.",
     "cert-claim-success": "@{{username}}, umefanikiwa kudai cheti cha {{name}}! Hongera kwa niaba ya timu ya freeCodeCamp.org!",
+    "cert-claiming-unavailable": "Kudai vyeti kwa sasa haipatikani.",
     "wrong-name": "Kuna tatizo lililotokea katika uthibitisho wa {{name}}, tafadhali jaribu tena. Ikiwa tatizo linaendelea, unaweza kutuma ujumbe kwa support@freeCodeCamp.org kupata msaada.",
     "error-claiming": "Tatizo katika kudai {{certName}}",
     "username-not-found": "Hatuwezi kupata mtumizi mwenye jina la mtumizi \"{{username}}\"",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "Jifunze misingi ya RAG na MCP",
       "introduction-to-precalculus": "Utangulizi wa prekalukasi",
       "learn-oop-with-python": "Jifunze OOP kwa Python",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "Kiingereza A2 kwa wasanidi programu",
+      "a2-english-for-developers-cert": "Cheti cha Kiingereza A2 kwa wasanidi programu",
+      "b1-english-for-developers": "Kiingereza B1 kwa wasanidi programu",
+      "b1-english-for-developers-cert": "Cheti cha Kiingereza B1 kwa wasanidi programu",
       "responsive-web-design-v9": "Ubunifu wa tovuti unaojibadilisha kulingana na kifaa",
       "responsive-web-design-v9-cert": "Cheti cha ubunifu wa tovuti unaojibadilisha kulingana na kifaa",
       "javascript-v9": "JavaScript",

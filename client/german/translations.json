@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "Seite nicht gefunden",
-    "not-found": "404 Nicht gefunden:",
-    "heres-a-quote": "Wir konnten nicht finden, wonach Sie gesucht haben, aber hier ist ein Zitat:"
-  },
   "buttons": {
     "logged-in-cta-btn": "Loslegen (kostenlos)",
     "get-started": "Loslegen",
@@ -20,6 +15,7 @@
     "view-cert-title": "{{certTitle}} anzeigen",
     "show-cert": "Zertifizierung anzeigen",
     "claim-cert": "Zertifizierung anfordern",
+    "claiming-unavailable": "Beanspruchen nicht verfügbar",
     "save-progress": "Fortschritt speichern",
     "save-portfolio": "Dieses Portfolio-Element speichern",
     "remove-portfolio": "Dieses Portfolio-Element entfernen",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "Professionelles Spanisch lernen:",
     "learn-chinese-heading": "Professionelles Chinesisch lernen:",
     "professional-certs-heading": "Professionelle Zertifikate:",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "Weitere Lernmöglichkeiten:",
     "legacy-curriculum-heading": "Unser archivierter Lehrplan:",
     "next-heading": "Probieren Sie unseren Beta-Lehrplan aus:",
     "upcoming-heading": "Kommender Lehrplan:",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "Ist freeCodeCamp wirklich kostenlos?",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "Ja. Jeder Aspekt von freeCodeCamp ist zu 100 % kostenlos. Die Kurse, die Projekte, die Prüfungen und sogar die Zertifikate."
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "Wie erhalte ich die kostenlosen verifizierten Zertifikate?",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "Bestehen Sie die Zertifizierungsprüfung, um Ihr Zertifikat beanspruchen zu können."
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "Um zu sehen, welche Daten wir zu Ihrem Konto haben, klicken Sie auf die Schaltfläche „Daten herunterladen“ unten.",
     "disabled": "Ihre Zertifikate werden deaktiviert, wenn sie auf privat gesetzt sind.",
     "private-name": "Ihr Name wird auf Ihren Zertifikaten nicht erscheinen, wenn dies auf privat gesetzt ist.",
+    "cert-claiming-unavailable": "Die meisten Zertifikate können derzeit nicht beansprucht werden, während wir unsere neuen Prüfungen vorbereiten. Alle Zertifikate, die Sie bereits erworben haben, bleiben Ihnen erhalten.",
     "claim-legacy": "Sobald Sie die folgenden freeCodeCamp-Zertifikate erworben haben, können Sie das {{cert}} beanspruchen:",
     "for": "Einstellungen für {{username}}",
     "profile-note": "Sie können zu <0>Ihrem Profil</0> gehen, um Ihre persönlichen Informationen zu aktualisieren.",
@@ -368,6 +365,7 @@
       "reset-item-1": "Ihren Fortschritt bei jedem Schritt/jeder Aufgabe (alle abgeschlossenen Aufgaben gehen verloren)",
       "reset-item-2": "Jeglichen gespeicherten Code, einschließlich teilweise abgeschlossener Aufgaben und Code von Zertifizierungsprojekten",
       "reset-item-3": "Alle abgeschlossenen und beanspruchten Zertifizierungen",
+      "reset-item-xp": "Ihr XP und Level",
       "reset-p2": "Sie werden effektiv auf den allerersten Tag Ihrer Anmeldung zurückgesetzt.",
       "reset-p3": "Wir können diese Daten später nicht wiederherstellen, auch wenn Sie Ihre Meinung ändern.",
       "nevermind-2": "Nein, ich möchte nicht meinen gesamten Fortschritt löschen",
@@ -522,9 +520,15 @@
     "skip-to-content": "Zum Inhalt springen",
     "welcome-1": "Willkommen zurück, {{name}}.",
     "welcome-2": "Willkommen bei freeCodeCamp.org",
+    "xp-total": "{{xp}} XP",
+    "level": "Level {{level}}",
+    "next-level": "Nächstes Level: {{xp}} XP",
+    "xp-earned": "+{{xp}} XP",
+    "level-up": "Level {{level}} erreicht!",
     "start-at-beginning": "Wenn Sie neu im Programmieren sind, empfehlen wir Ihnen, <0>am Anfang zu beginnen</0>.",
     "happy-coding": "Viel Spaß beim Programmieren!",
     "upcoming-lessons": "Bevorstehende Lektionen",
+    "register-for-exams": "Melden Sie sich für Zertifizierungsprüfungen an unter: <0>https://exams.freecodecamp.org/</0>",
     "learn": "Lernen",
     "add-subtitles": "Helfen Sie mit, Untertitel zu verbessern oder hinzuzufügen",
     "wrong-answer": "Entschuldigung, das ist nicht die richtige Antwort. Versuchen Sie es noch einmal?",
@@ -591,6 +595,7 @@
     "reset-warn-2": "Dies kann nicht rückgängig gemacht werden.",
     "reset-progress-heading": "Fortschritt für {{label}} zurücksetzen",
     "reset-progress-description": "Dies löscht und setzt den Abschnitt '{{label}}' dauerhaft zurück. Ihr Fortschritt in jedem Schritt/jeder Aufgabe, einschließlich aller gespeicherten Codes, geht für immer verloren.",
+    "reset-progress-xp": "Sie verlieren auch die XP, die Sie dadurch verdient haben.",
     "reset-progress-warning": "Wir können nichts davon später für Sie wiederherstellen, auch wenn Sie Ihre Meinung ändern.",
     "reset-progress-nevermind": "Nein, ich möchte meinen Fortschritt nicht zurücksetzen",
     "reset-progress-confirm": "Meinen Fortschritt zurücksetzen. Ich verstehe, dass dies nicht rückgängig gemacht werden kann",
@@ -798,7 +803,7 @@
       "practice": "Üben",
       "video": "Video"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "Optionales Prüfungsvorbereitungsprojekt: {{title}}",
     "archive": {
       "title": "Archivierte Kursinhalte",
       "content-not-updated": "Der Inhalt dieses Abschnitts wird nicht mehr aktualisiert, steht Ihnen aber weiterhin zum Lernen zur Verfügung. Wir empfehlen, <0>unser aktuelles Curriculum</0> auszuprobieren."
@@ -980,6 +985,11 @@
     "what": "Was möchten Sie melden?",
     "submit": "Bericht absenden"
   },
+  "404": {
+    "page-not-found": "Seite nicht gefunden",
+    "not-found": "404 Nicht gefunden:",
+    "heres-a-quote": "Wir konnten nicht finden, wonach Sie gesucht haben, aber hier ist ein Zitat:"
+  },
   "search": {
     "label": "Suche",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "Willkommen bei Ihrem brandneuen freeCodeCamp-Konto. Legen wir los.",
     "duplicate-account-warning": "Wenn Sie sich bei einem bestehenden Konto anmelden wollten, anstatt dieses Konto zu erstellen, <0>klicken Sie hier, um dieses Konto zu löschen</0> und versuchen Sie es mit einer anderen E-Mail-Adresse.",
     "quincy": "- Quincy Larson, der Lehrer, der freeCodeCamp.org gegründet hat",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "Jeden Freitag sende ich eine E-Mail mit nützlichen Tutorials, Artikeln und Ressourcen zu Programmierung und Informatik. Ich sende diese an etwa 6 Millionen Menschen. Möchten Sie diese auch erhalten?",
     "update-email-1": "Aktualisieren Sie Ihre E-Mail-Adresse",
     "update-email-2": "Aktualisieren Sie hier Ihre E-Mail-Adresse:",
     "email": "E-Mail",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "Wir konnten keine E-Mail von Ihrem gewählten Anbieter abrufen. Bitte versuchen Sie einen anderen Anbieter oder verwenden Sie die Option „Weiter mit E-Mail“.",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "Ihr Anmeldeanbieter hat Ihre E-Mail nicht verifiziert. Bitte verifizieren Sie sie bei Ihrem Anbieter oder verwenden Sie die Option „Weiter mit E-Mail“.",
     "really-weird": "Etwas wirklich Seltsames ist passiert. Wenn es erneut auftritt, erwägen Sie bitte, ein Problem unter https://github.com/freeCodeCamp/freeCodeCamp/issues/new zu melden.",
     "generic-error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es in einem Moment erneut oder kontaktieren Sie support@freecodecamp.org, falls der Fehler weiterhin besteht.",
     "went-wrong": "Etwas ist schiefgelaufen, bitte überprüfen Sie es und versuchen Sie es erneut.",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "Es sieht so aus, als hätten Sie die erforderlichen Schritte noch nicht abgeschlossen. Bitte schließen Sie die notwendigen Projekte ab, um das {{name}}-Zertifikat zu erhalten.",
     "already-claimed": "Es sieht so aus, als hätten Sie das {{name}}-Zertifikat bereits erhalten.",
     "cert-claim-success": "@{{username}}, Sie haben das {{name}}-Zertifikat erfolgreich erhalten! Herzlichen Glückwunsch im Namen des freeCodeCamp.org-Teams!",
+    "cert-claiming-unavailable": "Das Beanspruchen von Zertifikaten ist derzeit nicht möglich.",
     "wrong-name": "Bei der Überprüfung von {{name}} ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut. Wenn der Fehler weiterhin auftritt, können Sie eine Nachricht an support@freeCodeCamp.org senden, um Hilfe zu erhalten.",
     "error-claiming": "Fehler beim Abrufen von {{certName}}",
     "username-not-found": "Wir konnten keinen Benutzer mit dem Benutzernamen „{{username}}“ finden.",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "Grundlagen von RAG und MCP lernen",
       "introduction-to-precalculus": "Einführung in die Analysis",
       "learn-oop-with-python": "Objektorientierte Programmierung mit Python lernen",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "A2 Englisch für Entwickler",
+      "a2-english-for-developers-cert": "Zertifikat A2 Englisch für Entwickler",
+      "b1-english-for-developers": "B1 Englisch für Entwickler",
+      "b1-english-for-developers-cert": "Zertifikat B1 Englisch für Entwickler",
       "responsive-web-design-v9": "Responsives Webdesign",
       "responsive-web-design-v9-cert": "Zertifizierung für responsives Webdesign",
       "javascript-v9": "JavaScript",

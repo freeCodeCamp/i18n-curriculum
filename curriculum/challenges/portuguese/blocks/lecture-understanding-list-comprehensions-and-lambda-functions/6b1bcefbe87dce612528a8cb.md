@@ -1,13 +1,13 @@
 ---
 id: 6b1bcefbe87dce612528a8cb
-title: What Are List Comprehensions and What Are Some Useful Functions to Work with Lists?
+title: O que são list comprehensions e quais são algumas funções úteis para trabalhar com listas?
 challengeType: 19
 dashedName: what-are-list-comprehensions-and-what-are-some-useful-functions-to-work-with-lists
 ---
 
 # --description--
 
-For the past few lessons, you have been getting comfortable working with loops like this:
+Nas últimas aulas, você tem se familiarizado com o uso de loops assim:
 
 ```py
 even_numbers = []
@@ -19,41 +19,41 @@ for num in range(21):
 print(even_numbers)
 ```
 
-This example creates a new empty list called `even_numbers` and loops through a sequence of numbers between `0` and `20`. Inside the loop, there's a condition that checks if the current number has a remainder of `0` when divided by `2`. This is used to determine if the number is even. If the condition is `True`, then the current `num` is appended at the end of the `even_numbers` list. Finally, we print the `even_numbers` list to the console.
+Este exemplo cria uma nova lista vazia chamada `even_numbers` e percorre uma sequência de números entre `0` e `20`. Dentro do loop, há uma condição que verifica se o número atual tem um resto de `0` quando dividido por `2`. Isto é usado para determinar se o número é par. Se a condição for `True`, então o `num` atual é adicionado ao final da lista `even_numbers`. Finalmente, imprimimos a lista `even_numbers` no console.
 
-## What Is List Comprehension?
+## O que é list comprehension?
 
-While this code works, there is a more concise way to write this that uses list comprehension instead. List comprehension allows you to create a new list in a single line by writing a loop directly within square brackets. This makes the code shorter and often easier to read.
+Embora esse código funcione, existe uma forma mais concisa de escrevê-lo usando list comprehension. A list comprehension permite criar uma nova lista em uma única linha escrevendo um loop diretamente dentro de colchetes. Isso torna o código mais curto e frequentemente mais fácil de ler.
 
-The basic syntax of a list comprehension looks like this:
+A sintaxe básica de uma list comprehension é assim:
 
 ```py
 [expression for item in iterable]
 ```
 
-For each item in the iterable, the expression before `for` is evaluated, and the result is added to the new list. Here is an example that creates a list with each number from `0` to `4` multiplied by `2`:
+Para cada item no iterável, a expressão antes do `for` é avaliada, e o resultado é adicionado à nova lista. Aqui está um exemplo que cria uma lista com cada número de `0` a `4` multiplicado por `2`:
 
 ```py
 doubled = [num * 2 for num in range(5)]
 print(doubled) # [0, 2, 4, 6, 8]
 ```
 
-## Filtering with a Trailing `if`
+## Filtrando com um `if` no final
 
-Optionally, you can add an `if` condition at the end of a list comprehension. Only the items for which the condition is truthy are added to the new list, while the other items are skipped.
+Opcionalmente, você pode adicionar uma condição `if` no final de uma list comprehension. Apenas os itens para os quais a condição é verdadeira são adicionados à nova lista, enquanto os outros são ignorados.
 
-Here is the even numbers example from earlier refactored using list comprehension:
+Aqui está o exemplo dos números pares de antes, reescrito usando list comprehension:
 
 ```py
 even_numbers = [num for num in range(21) if num % 2 == 0]
 print(even_numbers)
 ```
 
-In this refactored example, the `even_numbers` list is created using a single line of code. The list comprehension loops through numbers from `0` to `20`, and includes only those that are divisible by `2`. This approach is more compact and eliminates the need for a separate loop and conditional block.
+Neste exemplo refatorado, a lista `even_numbers` é criada usando uma única linha de código. A list comprehension percorre os números de `0` a `20` e inclui apenas aqueles que são divisíveis por `2`. Esta abordagem é mais compacta e elimina a necessidade de um loop separado e um bloco condicional.
 
-## Creating Separate Inner Lists
+## Criando listas internas separadas
 
-Earlier, you learned that `[[]] * 3` repeats references to one inner list. A comprehension can create a separate inner list on each iteration instead:
+Anteriormente, você aprendeu que `[[]] * 3` repete referências para uma única lista interna. Uma comprehension pode criar uma lista interna separada a cada iteração:
 
 ```py
 rows = [[] for _ in range(3)]
@@ -63,19 +63,19 @@ rows[0].append('hello')
 print(rows) # [['hello'], [], []]
 ```
 
-The expression `[]` is evaluated on each iteration, so each position refers to a different list. The loop variable is not used in the expression; the range only controls how many lists are created.
+A expressão `[]` é avaliada em cada iteração, então cada posição se refere a uma lista diferente. A variável do loop não é usada na expressão; o range apenas controla quantas listas são criadas.
 
-When a loop variable is not needed, Python developers conventionally name it `_` to signal that its value is intentionally ignored. `_` is still an ordinary variable name.
+Quando uma variável de loop não é necessária, desenvolvedores Python a nomeiam convencionalmente como `_` para indicar que seu valor é intencionalmente ignorado. `_` ainda é um nome de variável comum.
 
-## Using Conditional Expressions in List Comprehensions
+## Usando expressões condicionais em list comprehensions
 
-So far, you have used `if` and `else` to write conditional statements. Python also has a conditional expression, which is written in a single line and produces a value. Here is its syntax:
+Até agora, você usou `if` e `else` para escrever declarações condicionais. Python também tem uma expressão condicional, que é escrita em uma única linha e produz um valor. Aqui está sua sintaxe:
 
 ```py
 value_if_true if condition else value_if_false
 ```
 
-If the condition is truthy, the whole expression evaluates to the value before `if`. Otherwise, it evaluates to the value after `else`. Here is an example:
+Se a condição for verdadeira, toda a expressão avalia para o valor antes do `if`. Caso contrário, avalia para o valor depois do `else`. Aqui está um exemplo:
 
 ```py
 num = 7
@@ -83,11 +83,11 @@ label = 'Even' if num % 2 == 0 else 'Odd'
 print(label) # Odd
 ```
 
-Since `7` is not evenly divisible by `2`, the condition is `False`, and `'Odd'` is assigned to `label`.
+Como `7` não é divisível por `2` de forma exata, a condição é `False`, e `'Odd'` é atribuído a `label`.
 
-You can use a conditional expression as the expression before `for` in a list comprehension. In that case, it chooses a value for every item in the iterable, so the new list has the same number of items as the original. This is different from a trailing `if`, which can exclude items from the new list.
+Você pode usar uma expressão condicional como a expressão antes do `for` em uma list comprehension. Nesse caso, ela escolhe um valor para cada item no iterável, então a nova lista tem o mesmo número de itens que a original. Isso é diferente de um `if` no final, que pode excluir itens da nova lista.
 
-Let's take a look at an example:
+Vamos dar uma olhada em um exemplo:
 
 ```py
 numbers = [1, 2, 3, 4, 5]
@@ -95,17 +95,17 @@ result = [(num, 'Even') if num % 2 == 0 else (num, 'Odd') for num in numbers]
 print(result)
 ```
 
-In this example, we have a list of numbers and want to create a new list of tuples indicating which numbers are even or odd. In the first part of the list comprehension, we use an `if`/`else` conditional expression to check if the number is evenly divisible by `2`. If so, then the result is a tuple of that number followed by the word `Even`. Otherwise, the result is a tuple with the number followed by the word `Odd`.
+Neste exemplo, temos uma lista de números e queremos criar uma nova lista de tuplas indicando quais números são pares ou ímpares. Na primeira parte da list comprehension, usamos uma expressão condicional `if`/`else` para verificar se o número é divisível por `2`. Se for, o resultado é uma tupla com esse número seguida da palavra `Even`. Caso contrário, o resultado é uma tupla com o número seguida da palavra `Odd`.
 
-Here is what the result looks like printed in the console:
+Aqui está como o resultado aparece impresso no console:
 
 ```py
 [(1, 'Odd'), (2, 'Even'), (3, 'Odd'), (4, 'Even'), (5, 'Odd')]
 ```
 
-## Filtering Lists with `filter()`
+## Filtrando listas com `filter()`
 
-Another way to create a list starting from an existing iterable is the `filter()` function. Here is an example of creating a new list of just words longer than four characters:
+Outra forma de criar uma lista a partir de um iterável existente é a função `filter()`. Aqui está um exemplo de como criar uma nova lista apenas com palavras com mais de quatro caracteres:
 
 ```py
 words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
@@ -117,11 +117,11 @@ long_words = list(filter(is_long_word, words))
 print(long_words) # ['mountain', 'river', 'cloud']
 ```
 
-The `filter()` function is used to select elements from an iterable that meet a specific condition. The `filter()` function accepts a function and an iterable for its arguments. In this example, we are passing in an `is_long_word` function into the `filter()` function to check if the number of characters in the current word is greater than `4`. `is_long_word` is written without parentheses because you are passing the function itself, not calling it. The `filter()` function calls `is_long_word` on each word for you. Like `zip()`, the `filter()` function returns an iterator, which gives only the words that meet the condition. The `list()` function collects those words into a new list, which is assigned to the `long_words` variable.
+A função `filter()` é usada para selecionar elementos de um iterável que atendem a uma condição específica. A função `filter()` aceita uma função e um iterável como argumentos. Neste exemplo, estamos passando uma função `is_long_word` para a função `filter()` para verificar se o número de caracteres na palavra atual é maior que `4`. `is_long_word` é escrita sem parênteses porque você está passando a função em si, não chamando-a. A função `filter()` chama `is_long_word` em cada palavra para você. Assim como `zip()`, a função `filter()` retorna um iterador, que fornece apenas as palavras que atendem à condição. A função `list()` coleta essas palavras em uma nova lista, que é atribuída à variável `long_words`.
 
-## Transforming Lists with `map()`
+## Transformando listas com `map()`
 
-Aside from the `filter()` function, there are a few more functions that are helpful when working with lists. Another function to be aware of is the `map()` function, which takes an iterable and applies a function to each of its elements. Here is an example of using the `map()` function to convert a list of temperatures from Celsius to Fahrenheit:
+Além da função `filter()`, existem mais algumas funções que são úteis ao trabalhar com listas. Outra função para ficar atento é a função `map()`, que recebe um iterável e aplica uma função a cada um de seus elementos. Aqui está um exemplo de uso da função `map()` para converter uma lista de temperaturas de Celsius para Fahrenheit:
 
 ```py
 celsius = [0, 10, 20, 30, 40]
@@ -133,11 +133,11 @@ fahrenheit = list(map(to_fahrenheit, celsius))
 print(fahrenheit) # [32.0, 50.0, 68.0, 86.0, 104.0]
 ```
 
-Just like the `filter()` function, `map()` accepts a function and an iterable for its arguments. The `to_fahrenheit` function takes a temperature and converts it from Celsius to Fahrenheit. Again, `to_fahrenheit` is passed without parentheses, and `map()` calls it on each temperature in the `celsius` list. The `map()` function also returns an iterator, this time of the converted values, so `list()` is used again to collect them into a list.
+Assim como a função `filter()`, `map()` aceita uma função e um iterável como argumentos. A função `to_fahrenheit` recebe uma temperatura e a converte de Celsius para Fahrenheit. Novamente, `to_fahrenheit` é passada sem parênteses, e `map()` a chama em cada temperatura da lista `celsius`. A função `map()` também retorna um iterador, desta vez dos valores convertidos, então `list()` é usada novamente para coletá-los em uma lista.
 
-## Adding Up Values with `sum()`
+## Somando valores com `sum()`
 
-The last function we will look at is the `sum()` function. This function is used to get the sum from an iterable like a list or tuple. Here is an example of using the `sum()` function:
+A última função que vamos analisar é a função `sum()`. Esta função é usada para obter a soma de um iterável como uma lista ou tupla. Aqui está um exemplo de uso da função `sum()`:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -145,7 +145,7 @@ total = sum(numbers)
 print(total) # Result: 50
 ```
 
-You can also pass in an optional `start` argument which sets the initial value for the summation. Here is an updated example using the `start` argument as a positional argument:
+Você também pode passar um argumento opcional `start` que define o valor inicial para a soma. Aqui está um exemplo atualizado usando o argumento `start` como um argumento posicional:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -153,7 +153,7 @@ total = sum(numbers, 10) # positional argument
 print(total) # 60
 ```
 
-You can also choose to use the `start` argument as a keyword argument like this instead:
+Você também pode optar por usar o argumento `start` como um argumento nomeado assim:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -161,15 +161,15 @@ total = sum(numbers, start=10) # keyword argument
 print(total) # 60
 ```
 
-Both versions will produce the same result, but the keyword argument is a little more explicit.
+Ambas as versões produzirão o mesmo resultado, mas o argumento de palavra-chave é um pouco mais explícito.
 
-List comprehension as well as other functions like `map()`, `filter()`, and `sum()` might seem a little confusing at first. But with enough practice and time, you will start to feel more comfortable using them in your Python programs.
+Compreensão de listas assim como outras funções como `map()`, `filter()` e `sum()` podem parecer um pouco confusas no começo. Mas com prática e tempo suficientes, você começará a se sentir mais confortável usando-os em seus programas Python.
 
 # --questions--
 
 ## --text--
 
-Which of the following is the correct way to use list comprehension?
+Qual das seguintes é a maneira correta de usar list comprehension?
 
 ## --answers--
 
@@ -179,7 +179,7 @@ Which of the following is the correct way to use list comprehension?
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Revise o início da lição para a resposta.
 
 ---
 
@@ -195,7 +195,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Revise o início da lição para a resposta.
 
 ---
 
@@ -205,7 +205,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Revise o início da lição para a resposta.
 
 ## --video-solution--
 
@@ -213,7 +213,7 @@ Review the beginning of the lesson for the answer.
 
 ## --text--
 
-Which of the following functions takes an iterable and applies a function to each of its elements?
+Qual das seguintes funções recebe um iterável e aplica uma função a cada um de seus elementos?
 
 ## --answers--
 
@@ -221,7 +221,7 @@ Which of the following functions takes an iterable and applies a function to eac
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Pense na função que "mapeia" uma transformação em cada item de uma lista, um por um.
 
 ---
 
@@ -233,7 +233,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Pense na função que "mapeia" uma transformação em cada item de uma lista, um por um.
 
 ---
 
@@ -241,7 +241,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Pense na função que "mapeia" uma transformação em cada item de uma lista, um por um.
 
 ## --video-solution--
 
@@ -249,7 +249,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ## --text--
 
-What will be printed to the console?
+O que será impresso no console?
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -267,7 +267,7 @@ print(total) # ?
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Revise o final da lição para a resposta.
 
 ---
 
@@ -275,7 +275,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Revise o final da lição para a resposta.
 
 ---
 
@@ -283,7 +283,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Revise o final da lição para a resposta.
 
 ## --video-solution--
 

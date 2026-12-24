@@ -1,21 +1,21 @@
 ---
 id: 6b1bcb90d6bca34cdf6bc7b9
-title: Linear Data Structures Review
+title: 線性資料結構複習
 challengeType: 31
 dashedName: review-linear-data-structures
 ---
 
 # --description--
 
-## Arrays
+## 陣列
 
-- **Static Arrays**: Have a fixed size determined at initialization. Elements are stored in adjacent memory locations, which makes access very efficient. Their size cannot be changed while the program is running.
+- **靜態陣列**：大小在初始化時決定且固定。元素存放在相鄰的記憶體位置，使得存取非常高效。程式執行時無法改變其大小。
 
-- **Dynamic Arrays**: Can grow or shrink automatically while the program is running. When the array is full, its elements are copied into a new, larger array. The new size is chosen so that these expensive copies happen less frequently.
+- **動態陣列**：程式執行時可以自動擴增或縮減。當陣列已滿時，會將元素複製到一個新的、更大的陣列。新大小的選擇是為了讓這些昂貴的複製操作發生得較少。
 
-- **Static Arrays in Python**: Python does not include traditional static arrays as built-in data structures. Other languages, like Java, do support them.
+- **Python 的靜態陣列**：Python 沒有將傳統靜態陣列作為內建資料結構。其他語言，如 Java，則有支援。
 
-### Python Lists (Dynamic Arrays)
+### Python 列表（動態陣列）
 
 ```python
 numbers = [3, 4, 5, 6]
@@ -35,24 +35,24 @@ numbers.pop(2)  # Remove at specific index
 numbers.pop()   # Remove last element
 ```
 
-### Time Complexities for Dynamic Arrays
+### 動態陣列的時間複雜度
 
-- **Access**: O(1)
-- **Insert at end**: O(1) if there is space available, O(n) when resizing is needed
-- **Insert in middle**: O(n) because the elements after it need to be relocated
+- **存取**：O(1)
+- **尾端插入**：若有空間為 O(1)，需要調整大小時為 O(n)
+- **中間插入**：O(n)，因為後面的元素需要重新定位
 
-### Choosing Between Static and Dynamic Arrays
+### 靜態陣列與動態陣列的選擇
 
-- **Static Arrays**: When you know the number of elements in advance and need to access them frequently.
-- **Dynamic Arrays**: When the number of elements is unknown or changes over time, or when you will be frequently inserting and deleting elements.
+- **靜態陣列**：當你事先知道元素數量且需要頻繁存取時。
+- **動態陣列**：當元素數量未知或會隨時間變化，或你會頻繁插入和刪除元素時。
 
-## Stacks
+## 堆疊
 
-- **Stacks**: Last-In, First-Out (LIFO) data structure. Stacks have two ends, top and bottom. Elements are added and removed from the top only.
+- **堆疊**：後進先出（LIFO）的資料結構。堆疊有兩端，頂端和底端。元素只能從頂端添加和移除。
 
-- **Push Operation**: Adding an element to the top of the stack. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **推入操作**：將元素添加到堆疊頂端。使用 Python 列表時，若有空間則為 O(1) 時間，需調整大小時為 O(n)。
 
-- **Pop Operation**: Removing an element from the top of the stack. Time complexity: O(1). Space complexity: O(1).
+- **彈出操作**：從堆疊頂端移除元素。時間複雜度：O(1)。空間複雜度：O(1)。
 
 ```python
 # Using a Python list as a stack, where the end of the list is the top
@@ -67,13 +67,13 @@ stack.append(3)
 top_element = stack.pop()  # Returns 3
 ```
 
-## Queues
+## 佇列
 
-- **Queues**: First-In, First-Out (FIFO) data structure. Queues have two ends, front and back. Elements are added to the back and removed from the front.
+- **佇列**：先進先出（FIFO）的資料結構。佇列有兩端，前端和後端。元素從後端添加，從前端移除。
 
-- **Enqueue Operation**: Adding an element to the back of the queue. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **入佇列操作**：將元素添加到佇列後端。使用 Python 列表時，若有空間則為 O(1) 時間，需調整大小時為 O(n)。
 
-- **Dequeue Operation**: Removing an element from the front of the queue. The next element in line becomes the new front. Time complexity: O(1). Space complexity: O(1).
+- **出佇列操作**：從佇列前端移除元素。下一個元素成為新的前端。時間複雜度：O(1)。空間複雜度：O(1)。
 
 ```python
 # Using a Python list as a queue, where the start of the list is the front
@@ -91,52 +91,52 @@ front_element = queue[0]  # 1
 front_element = queue.pop(0)  # Returns 1
 ```
 
-- **Note**: Removing the first element of a Python list with `.pop(0)` relocates all the remaining elements, so it takes O(n) time.
+- **注意**：使用 `.pop(0)` 移除 Python 列表的第一個元素會重新定位所有剩餘元素，因此需要 O(n) 時間。
 
-## Linked Lists
+## 鏈結串列
 
-- **Linked Lists**: Linear data structure where each node stores data and a reference to the next node. Nodes are connected like a chain. Linked lists don't have a fixed size and can grow or shrink by updating the connections between the nodes.
+- **鏈結串列**：線性資料結構，每個節點儲存資料和指向下一個節點的引用。節點像串鏈一樣連接。鏈結串列沒有固定大小，可以透過更新節點間的連結來擴增或縮減。
 
-- **Common Uses**: Implementing other data structures, such as stacks, queues, and deques, and graph algorithms like depth-first search and breadth-first search.
+- **常見用途**：實作其他資料結構，如堆疊、佇列和雙端佇列，以及圖形演算法如深度優先搜尋和廣度優先搜尋。
 
-### Singly Linked Lists
+### 單向鏈結串列
 
-- **Structure**: Each node stores data and one reference to the next node.
-- **Traversal**: Can only move forward, from head to tail.
-- **Head Node**: First node in the list, usually the only directly accessible node. Traversal starts here.
-- **Tail Node**: Last node in the list. Its reference to the next node is `None`, which marks the end of the list.
+- **結構**：每個節點儲存資料和一個指向下一個節點的引用。
+- **巡訪**：只能向前移動，從頭節點到尾節點。
+- **頭節點**：列表中的第一個節點，通常是唯一可直接存取的節點。巡訪從這裡開始。
+- **尾節點**：列表中的最後一個節點。其指向下一個節點的引用為 `None`，標示列表結束。
 
-#### Inserting Nodes
+#### 插入節點
 
-- **Insert at beginning**: O(1) - connect the new node to the old head and make it the new head
-- **Insert at end**: O(n) - must traverse to the end, then connect the tail to the new node
-- **Insert in middle**: O(n) - must traverse to the position, then connect the previous node to the new node and the new node to the next node
-- **Space complexity**: O(1) - only the new node is created
+- **開頭插入**：O(1) - 將新節點連結到舊頭節點，並使其成為新頭節點
+- **尾端插入**：O(n) - 必須巡訪到尾端，然後將尾節點連結到新節點
+- **中間插入**：O(n) - 必須巡訪到指定位置，然後將前一節點連結到新節點，新節點連結到下一節點
+- **空間複雜度**：O(1) - 只建立新節點
 
-#### Removing Nodes
+#### 移除節點
 
-- **Remove from beginning**: O(1) - make the next node the new head
-- **Remove from middle**: O(n) - must traverse to the node, then connect the previous node to the next node, forming a "bridge" over the removed node
-- **Remove from end**: O(n) - must traverse to the end, then remove the connection of the previous node, making it the new tail
-- **Space complexity**: O(1) - no additional memory is required
+- **開頭移除**：O(1) - 使下一個節點成為新頭節點
+- **中間移除**：O(n) - 必須巡訪到該節點，然後將前一節點連結到下一節點，形成跨越被移除節點的「橋樑」
+- **尾端移除**：O(n) - 必須巡訪到尾端，然後移除前一節點的連結，使其成為新尾節點
+- **空間複雜度**：O(1) - 不需額外記憶體
 
-### Doubly Linked Lists
+### 雙向鏈結串列
 
-- **Structure**: Each node stores data and two references: one to the next node and one to the previous node.
-- **Traversal**: Can move in both directions.
-- **Tail Reference**: It's common to keep a reference to the tail node in the list itself. This allows adding nodes at the end in O(1) time, without traversing the list, and starting a traversal from the end.
-- **Insertion and Deletion**: Work the same way as in singly linked lists, but two references per node need to be updated.
-- **Memory**: Requires more memory than singly linked lists because each node stores two references instead of one.
+- **結構**：每個節點儲存資料和兩個引用：一個指向下一個節點，一個指向前一個節點。
+- **巡訪**：可以雙向移動。
+- **尾節點引用**：通常會在列表中保留尾節點的引用。這允許在 O(1) 時間內於尾端新增節點，無需巡訪列表，並可從尾端開始巡訪。
+- **插入與刪除**：與單向鏈結串列相同，但每個節點需更新兩個引用。
+- **記憶體**：比單向鏈結串列需要更多記憶體，因為每個節點儲存兩個引用而非一個。
 
-## When to Use Each Data Structure
+## 何時使用各種資料結構
 
-- **Static Arrays**: When the number of elements is known in advance and fast, frequent access is needed
-- **Dynamic Arrays (Lists)**: When you need ordered, indexed access and don't know the size in advance
-- **Stacks**: When the last element added should be the first one removed (LIFO)
-- **Queues**: When elements should be processed in the order they were added (FIFO)
-- **Singly Linked Lists**: When the size changes often and you mostly insert and remove at the beginning
-- **Doubly Linked Lists**: When you need to traverse in both directions or add elements at the end efficiently, and the extra memory per node is acceptable
+- **靜態陣列**：當元素數量事先已知且需要快速、頻繁存取時
+- **動態陣列（列表）**：當你需要有序且可索引的存取，且事先不知道大小時
+- **堆疊**：當最後加入的元素應該是第一個被移除（LIFO）時
+- **佇列**：當元素應該依加入順序被處理（FIFO）時
+- **單向鏈結串列**：當大小經常變動且主要在開頭插入和移除時
+- **雙向鏈結串列**：當你需要雙向巡訪或有效率地在尾端新增元素，且可接受每個節點額外的記憶體時
 
 # --assignment--
 
-Review the Linear Data Structures Review topics and concepts.
+複習線性資料結構複習的主題和概念。

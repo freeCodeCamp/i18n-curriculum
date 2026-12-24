@@ -1,21 +1,21 @@
 ---
 id: 6b1bcb90d6bca34cdf6bc7b9
-title: Linear Data Structures Review
+title: Revisione delle strutture dati lineari
 challengeType: 31
 dashedName: review-linear-data-structures
 ---
 
 # --description--
 
-## Arrays
+## Array
 
-- **Static Arrays**: Have a fixed size determined at initialization. Elements are stored in adjacent memory locations, which makes access very efficient. Their size cannot be changed while the program is running.
+- **Array statici**: hanno una dimensione fissa determinata all'inizializzazione. Gli elementi sono archiviati in posizioni di memoria adiacenti, il che rende molto efficiente consultarli. La loro dimensione non può essere modificata mentre il programma è in esecuzione.
 
-- **Dynamic Arrays**: Can grow or shrink automatically while the program is running. When the array is full, its elements are copied into a new, larger array. The new size is chosen so that these expensive copies happen less frequently.
+- **Array dinamici**: possono crescere o ridursi automaticamente mentre il programma è in esecuzione. Quando l'array è pieno, i suoi elementi vengono copiati in un nuovo array più grande. La nuova dimensione è scelta in modo che queste costose copie avvengano meno frequentemente.
 
-- **Static Arrays in Python**: Python does not include traditional static arrays as built-in data structures. Other languages, like Java, do support them.
+- **Array statici in Python**: Python non include array statici tradizionali come strutture dati integrate. Altri linguaggi, come Java, li supportano.
 
-### Python Lists (Dynamic Arrays)
+### Liste Python (array dinamici)
 
 ```python
 numbers = [3, 4, 5, 6]
@@ -35,24 +35,24 @@ numbers.pop(2)  # Remove at specific index
 numbers.pop()   # Remove last element
 ```
 
-### Time Complexities for Dynamic Arrays
+### Complessità temporali per array dinamici
 
-- **Access**: O(1)
-- **Insert at end**: O(1) if there is space available, O(n) when resizing is needed
-- **Insert in middle**: O(n) because the elements after it need to be relocated
+- **Consultare**: O(1)
+- **Inserire alla fine**: O(1) se c'è spazio disponibile, O(n) quando è necessario ridimensionare
+- **Inserire in mezzo**: O(n) perché gli elementi successivi devono essere spostati
 
-### Choosing Between Static and Dynamic Arrays
+### Scegliere tra array statici e dinamici
 
-- **Static Arrays**: When you know the number of elements in advance and need to access them frequently.
-- **Dynamic Arrays**: When the number of elements is unknown or changes over time, or when you will be frequently inserting and deleting elements.
+- **Array statici**: quando conosci il numero di elementi in anticipo e devi consultarli frequentemente.
+- **Array dinamici**: quando il numero di elementi è sconosciuto o cambia nel tempo, o quando inserirai e rimuoverai elementi frequentemente.
 
-## Stacks
+## Stack
 
-- **Stacks**: Last-In, First-Out (LIFO) data structure. Stacks have two ends, top and bottom. Elements are added and removed from the top only.
+- **Stack**: struttura dati Last-In, First-Out (LIFO). Gli stack hanno due estremità, cima e fondo. Gli elementi vengono aggiunti e rimossi solo dalla cima.
 
-- **Push Operation**: Adding an element to the top of the stack. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **Operazione push**: aggiungere un elemento in cima allo stack. Usando una lista Python, questo richiede tempo O(1) se c'è spazio disponibile, o O(n) quando è necessario ridimensionare.
 
-- **Pop Operation**: Removing an element from the top of the stack. Time complexity: O(1). Space complexity: O(1).
+- **Operazione pop**: rimuovere un elemento dalla cima dello stack. Complessità temporale: O(1). Complessità spaziale: O(1).
 
 ```python
 # Using a Python list as a stack, where the end of the list is the top
@@ -67,13 +67,13 @@ stack.append(3)
 top_element = stack.pop()  # Returns 3
 ```
 
-## Queues
+## Code
 
-- **Queues**: First-In, First-Out (FIFO) data structure. Queues have two ends, front and back. Elements are added to the back and removed from the front.
+- **Code**: struttura dati First-In, First-Out (FIFO). Le code hanno due estremità, fronte e retro. Gli elementi vengono aggiunti al retro e rimossi dal fronte.
 
-- **Enqueue Operation**: Adding an element to the back of the queue. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **Operazione enqueue**: aggiungere un elemento al retro della coda. Usando una lista Python, questo richiede tempo O(1) se c'è spazio disponibile, o O(n) quando è necessario ridimensionare.
 
-- **Dequeue Operation**: Removing an element from the front of the queue. The next element in line becomes the new front. Time complexity: O(1). Space complexity: O(1).
+- **Operazione dequeue**: rimuovere un elemento dal fronte della coda. L'elemento successivo diventa il nuovo fronte. Complessità temporale: O(1). Complessità spaziale: O(1).
 
 ```python
 # Using a Python list as a queue, where the start of the list is the front
@@ -91,52 +91,52 @@ front_element = queue[0]  # 1
 front_element = queue.pop(0)  # Returns 1
 ```
 
-- **Note**: Removing the first element of a Python list with `.pop(0)` relocates all the remaining elements, so it takes O(n) time.
+- **Nota**: rimuovere il primo elemento di una lista Python con `.pop(0)` sposta tutti gli elementi rimanenti, quindi richiede tempo O(n).
 
-## Linked Lists
+## Liste concatenate
 
-- **Linked Lists**: Linear data structure where each node stores data and a reference to the next node. Nodes are connected like a chain. Linked lists don't have a fixed size and can grow or shrink by updating the connections between the nodes.
+- **Liste concatenate**: struttura dati lineare in cui ogni nodo archivia dati e un riferimento al nodo successivo. I nodi sono collegati come una catena. Le liste concatenate non hanno dimensione fissa e possono crescere o ridursi aggiornando i collegamenti tra i nodi.
 
-- **Common Uses**: Implementing other data structures, such as stacks, queues, and deques, and graph algorithms like depth-first search and breadth-first search.
+- **Usi comuni**: implementare altre strutture dati, come stack, code e deque, e algoritmi su grafi come la ricerca in profondità e la ricerca in ampiezza.
 
-### Singly Linked Lists
+### Liste concatenate singole
 
-- **Structure**: Each node stores data and one reference to the next node.
-- **Traversal**: Can only move forward, from head to tail.
-- **Head Node**: First node in the list, usually the only directly accessible node. Traversal starts here.
-- **Tail Node**: Last node in the list. Its reference to the next node is `None`, which marks the end of the list.
+- **Struttura**: ogni nodo archivia dati e un riferimento al nodo successivo.
+- **Attraversamento**: si può muovere solo in avanti, dalla testa alla coda.
+- **Nodo testa**: primo nodo della lista, solitamente l'unico nodo accessibile direttamente. L'attraversamento inizia qui.
+- **Nodo coda**: ultimo nodo della lista. Il suo riferimento al nodo successivo è `None`, che segna la fine della lista.
 
-#### Inserting Nodes
+#### Inserimento di nodi
 
-- **Insert at beginning**: O(1) - connect the new node to the old head and make it the new head
-- **Insert at end**: O(n) - must traverse to the end, then connect the tail to the new node
-- **Insert in middle**: O(n) - must traverse to the position, then connect the previous node to the new node and the new node to the next node
-- **Space complexity**: O(1) - only the new node is created
+- **Inserire all'inizio**: O(1) - collega il nuovo nodo alla vecchia testa e rendilo la nuova testa
+- **Inserire alla fine**: O(n) - devi attraversare fino alla fine, poi collegare la coda al nuovo nodo
+- **Inserire in mezzo**: O(n) - devi attraversare fino alla posizione, poi collegare il nodo precedente al nuovo nodo e il nuovo nodo a quello successivo
+- **Complesso spaziale**: O(1) - viene creato solo il nuovo nodo
 
-#### Removing Nodes
+#### Rimozione di nodi
 
-- **Remove from beginning**: O(1) - make the next node the new head
-- **Remove from middle**: O(n) - must traverse to the node, then connect the previous node to the next node, forming a "bridge" over the removed node
-- **Remove from end**: O(n) - must traverse to the end, then remove the connection of the previous node, making it the new tail
-- **Space complexity**: O(1) - no additional memory is required
+- **Rimuovere dall'inizio**: O(1) - rendi il nodo successivo la nuova testa
+- **Rimuovere in mezzo**: O(n) - devi attraversare fino al nodo, poi collegare il nodo precedente a quello successivo, formando un "ponte" sopra il nodo rimosso
+- **Rimuovere dalla fine**: O(n) - devi attraversare fino alla fine, poi rimuovere il collegamento del nodo precedente, rendendolo la nuova coda
+- **Complesso spaziale**: O(1) - non è richiesta memoria aggiuntiva
 
-### Doubly Linked Lists
+### Liste concatenate doppie
 
-- **Structure**: Each node stores data and two references: one to the next node and one to the previous node.
-- **Traversal**: Can move in both directions.
-- **Tail Reference**: It's common to keep a reference to the tail node in the list itself. This allows adding nodes at the end in O(1) time, without traversing the list, and starting a traversal from the end.
-- **Insertion and Deletion**: Work the same way as in singly linked lists, but two references per node need to be updated.
-- **Memory**: Requires more memory than singly linked lists because each node stores two references instead of one.
+- **Struttura**: ogni nodo archivia dati e due riferimenti: uno al nodo successivo e uno al nodo precedente.
+- **Attraversamento**: si può muovere in entrambe le direzioni.
+- **Riferimento alla coda**: è comune mantenere un riferimento al nodo coda nella lista stessa. Questo permette di aggiungere nodi alla fine in tempo O(1), senza attraversare la lista, e di iniziare un attraversamento dalla fine.
+- **Inserimento e rimozione**: funzionano come nelle liste concatenate singole, ma devono essere aggiornati due riferimenti per nodo.
+- **Memoria**: richiede più memoria rispetto alle liste concatenate singole perché ogni nodo archivia due riferimenti invece di uno.
 
-## When to Use Each Data Structure
+## Quando usare ogni struttura dati
 
-- **Static Arrays**: When the number of elements is known in advance and fast, frequent access is needed
-- **Dynamic Arrays (Lists)**: When you need ordered, indexed access and don't know the size in advance
-- **Stacks**: When the last element added should be the first one removed (LIFO)
-- **Queues**: When elements should be processed in the order they were added (FIFO)
-- **Singly Linked Lists**: When the size changes often and you mostly insert and remove at the beginning
-- **Doubly Linked Lists**: When you need to traverse in both directions or add elements at the end efficiently, and the extra memory per node is acceptable
+- **Array statici**: quando il numero di elementi è noto in anticipo e serve un accesso veloce e frequente
+- **Array dinamici (liste)**: quando serve un accesso ordinato e indicizzato e non si conosce la dimensione in anticipo
+- **Stack**: quando l'ultimo elemento aggiunto deve essere il primo rimosso (LIFO)
+- **Code**: quando gli elementi devono essere processati nell'ordine in cui sono stati aggiunti (FIFO)
+- **Liste concatenate singole**: quando la dimensione cambia spesso e si inserisce o rimuove principalmente all'inizio
+- **Liste concatenate doppie**: quando serve attraversare in entrambe le direzioni o aggiungere elementi alla fine in modo efficiente, e la memoria extra per nodo è accettabile
 
 # --assignment--
 
-Review the Linear Data Structures Review topics and concepts.
+Rivedi gli argomenti e i concetti della revisione delle strutture dati lineari.

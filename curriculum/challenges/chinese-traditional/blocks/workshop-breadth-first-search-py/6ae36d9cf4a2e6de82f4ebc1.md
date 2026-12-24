@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: 第 9 步
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+主控台會顯示圖形的每個節點，但只有值為 `1` 的節點才是 `current` 的鄰居。
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+將你在 `for` 迴圈內的 `print` 呼叫取代成一個檢查 `is_connected` 是否為真值的 `if` 述語。在裡面，列印字串 `Neighbor:`，後面接一個空格和 `neighbor` 的值。
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+你的程式碼中不應該有 `print(neighbor, is_connected)`。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+你應該在 `for` 迴圈內有一個檢查 `is_connected` 是否為真值的 `if` 述語。
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+在你的 `if` 述語內，你應該列印字串 `Neighbor:`，後面接一個空格和 `neighbor` 的值。
 
 ```js
 ({

@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "الصفحة غير موجودة",
-    "not-found": "404 غير موجود:",
-    "heres-a-quote": "لم نتمكن من العثور على ما تبحث عنه، لكن إليك اقتباسًا:"
-  },
   "buttons": {
     "logged-in-cta-btn": "ابدأ الآن (مجاني)",
     "get-started": "ابدأ",
@@ -20,6 +15,7 @@
     "view-cert-title": "عرض {{certTitle}}",
     "show-cert": "عرض الشهادة",
     "claim-cert": "المطالبة بالشهادة",
+    "claiming-unavailable": "المطالبة غير متاحة",
     "save-progress": "حفظ التقدم",
     "save-portfolio": "حفظ هذا العنصر في معرض الأعمال",
     "remove-portfolio": "إزالة هذا العنصر من معرض الأعمال",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "تعلم الإسبانية المهنية:",
     "learn-chinese-heading": "تعلم الصينية المهنية:",
     "professional-certs-heading": "الشهادات المهنية:",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "طرق أكثر للتعلم:",
     "legacy-curriculum-heading": "دوراتنا المؤرشفة:",
     "next-heading": "جرّب منهجنا التجريبي:",
     "upcoming-heading": "المنهج القادم:",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "هل freeCodeCamp مجاني حقًا؟",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "نعم. كل جانب من freeCodeCamp مجاني 100%. الدورات، المشاريع، الاختبارات، وحتى الشهادات."
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "كيف أحصل على الشهادات الموثقة المجانية؟",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "اجتز اختبار الشهادة لتتمكن من المطالبة بشهادتك."
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "لرؤية البيانات التي نحتفظ بها عن حسابك، اضغط على زر \"تحميل بياناتك\" أدناه",
     "disabled": "سيتم تعطيل شهاداتك إذا تم تعيينها على خاص.",
     "private-name": "لن يظهر اسمك على شهاداتك إذا تم تعيين هذا الخيار على خاص.",
+    "cert-claiming-unavailable": "معظم الشهادات لا يمكن المطالبة بها الآن بينما نُحضّر اختباراتنا الجديدة. أي شهادات حصلت عليها سابقًا لا تزال ملكك.",
     "claim-legacy": "بمجرد حصولك على شهادات freeCodeCamp التالية، ستتمكن من المطالبة بـ {{cert}}:",
     "for": "إعدادات {{username}}",
     "profile-note": "يمكنك الذهاب إلى <0>ملفك الشخصي</0> لتحديث معلوماتك الشخصية.",
@@ -368,6 +365,7 @@
       "reset-item-1": "تقدمك في كل خطوة/تحدٍّ (سيُفقد كل التحديات المكتملة)",
       "reset-item-2": "أي شفرة محفوظة، بما في ذلك التحديات المكتملة جزئيًا، وشفرات مشاريع الشهادة",
       "reset-item-3": "كل الشهادات المكتملة والمطالَب بها",
+      "reset-item-xp": "نقاط الخبرة والمستوى الخاص بك",
       "reset-p2": "ستعود فعليًا إلى اليوم الأول الذي سجلت فيه.",
       "reset-p3": "لن نتمكن من استعادتها لاحقًا، حتى لو غيرت رأيك.",
       "nevermind-2": "لا بأس، لا أريد حذف كل تقدمي",
@@ -522,9 +520,15 @@
     "skip-to-content": "تخطي إلى المحتوى",
     "welcome-1": "مرحبًا بعودتك، {{name}}.",
     "welcome-2": "مرحبًا بك في freeCodeCamp.org",
+    "xp-total": "{{xp}} نقطة خبرة",
+    "level": "المستوى {{level}}",
+    "next-level": "المستوى التالي: {{xp}} نقطة خبرة",
+    "xp-earned": "+{{xp}} نقطة خبرة",
+    "level-up": "تم الوصول إلى المستوى {{level}}!",
     "start-at-beginning": "إذا كنت جديدًا في البرمجة، ننصحك <0>بالبدء من البداية</0>.",
     "happy-coding": "برمجة سعيدة!",
     "upcoming-lessons": "الدروس القادمة",
+    "register-for-exams": "سجّل لاختبارات الشهادة على: <0>https://exams.freecodecamp.org/</0>",
     "learn": "تعلم",
     "add-subtitles": "ساعد في تحسين أو إضافة الترجمة",
     "wrong-answer": "عذرًا، هذا ليس الجواب الصحيح. هل تريد المحاولة مرة أخرى؟",
@@ -591,6 +595,7 @@
     "reset-warn-2": "لا يمكن التراجع عن هذا الإجراء.",
     "reset-progress-heading": "إعادة تعيين التقدم في {{label}}",
     "reset-progress-description": "سيؤدي هذا إلى حذف وإعادة تعيين قسم '{{label}}' بشكل دائم. ستفقد تقدمك في كل خطوة/تحدٍّ، بما في ذلك أي شفرة محفوظة، إلى الأبد.",
+    "reset-progress-xp": "ستفقد أيضًا نقاط الخبرة التي حصلت عليها منه.",
     "reset-progress-warning": "لن نتمكن من استرجاع أي منها لاحقًا، حتى لو غيرت رأيك.",
     "reset-progress-nevermind": "لا بأس، لا أريد إعادة تعيين تقدمي",
     "reset-progress-confirm": "إعادة تعيين تقدمي. أفهم أن هذا لا يمكن التراجع عنه",
@@ -798,7 +803,7 @@
       "practice": "ممارسة",
       "video": "فيديو"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "مشروع تحضير اختياري للاختبار: {{title}}",
     "archive": {
       "title": "المقررات المؤرشفة",
       "content-not-updated": "المحتوى في هذا القسم غير محدث، لكنه لا يزال متاحًا لتعزيز تعلمك. ننصح بتجربة <0>منهجنا الحالي</0>."
@@ -980,6 +985,11 @@
     "what": "ماذا تريد أن تبلغ عنه؟",
     "submit": "إرسال التقرير"
   },
+  "404": {
+    "page-not-found": "الصفحة غير موجودة",
+    "not-found": "404 غير موجود:",
+    "heres-a-quote": "لم نتمكن من العثور على ما تبحث عنه، لكن إليك اقتباسًا:"
+  },
   "search": {
     "label": "بحث",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "مرحبًا بك في حسابك الجديد على freeCodeCamp. لنبدأ.",
     "duplicate-account-warning": "إذا كنت تقصد تسجيل الدخول إلى حساب موجود بدلاً من إنشاء هذا الحساب، <0>انقر هنا لحذف هذا الحساب</0> وجرب بريدًا إلكترونيًا آخر.",
     "quincy": "- كوينسي لارسون، المعلم الذي أسس freeCodeCamp.org",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "كل يوم جمعة أرسل بريدًا إلكترونيًا يحتوي على دروس ومقالات وموارد مفيدة عن البرمجة وعلوم الحاسوب. أرسلها لحوالي 6 ملايين شخص. هل تود أن أرسلها لك أيضًا؟",
     "update-email-1": "تحديث عنوان بريدك الإلكتروني",
     "update-email-2": "قم بتحديث عنوان بريدك الإلكتروني هنا:",
     "email": "البريد الإلكتروني",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "لم نتمكن من استرداد بريد إلكتروني من المزود الذي اخترته. جرب مزودًا آخر أو استخدم خيار \"المتابعة بالبريد الإلكتروني\".",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "مزود تسجيل الدخول الخاص بك لم يتحقق من بريدك الإلكتروني. يرجى التحقق منه مع المزود، أو استخدم خيار \"المتابعة بالبريد الإلكتروني\".",
     "really-weird": "حدث شيء غريب حقًا، إذا تكرر، يرجى رفع مشكلة على https://github.com/freeCodeCamp/freeCodeCamp/issues/new",
     "generic-error": "حدث خطأ ما. حاول مرة أخرى بعد لحظة أو اتصل بـ support@freecodecamp.org إذا استمر الخطأ.",
     "went-wrong": "حدث خطأ ما، يرجى التحقق والمحاولة مرة أخرى",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "يبدو أنك لم تكمل الخطوات اللازمة. يرجى إكمال المشاريع المطلوبة للمطالبة بشهادة {{name}}.",
     "already-claimed": "يبدو أنك قد طالبت بالفعل بشهادة {{name}}",
     "cert-claim-success": "@{{username}}، لقد طالبت بشهادة {{name}} بنجاح! تهانينا نيابة عن فريق freeCodeCamp.org!",
+    "cert-claiming-unavailable": "المطالبة بالشهادة غير متاحة حاليًا.",
     "wrong-name": "حدث خطأ في التحقق من {{name}}، يرجى المحاولة مرة أخرى. إذا استمر ظهور هذا الخطأ، يمكنك إرسال رسالة إلى support@freeCodeCamp.org للحصول على المساعدة.",
     "error-claiming": "خطأ في المطالبة بـ {{certName}}",
     "username-not-found": "لم نتمكن من العثور على مستخدم باسم المستخدم \"{{username}}\"",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "تعلم أساسيات RAG وMCP",
       "introduction-to-precalculus": "مقدمة في الحساب المسبق",
       "learn-oop-with-python": "تعلم البرمجة الكائنية بلغة Python",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "الإنجليزية A2 للمطوّرين",
+      "a2-english-for-developers-cert": "شهادة الإنجليزية A2 للمطوّرين",
+      "b1-english-for-developers": "الإنجليزية B1 للمطوّرين",
+      "b1-english-for-developers-cert": "شهادة الإنجليزية B1 للمطوّرين",
       "responsive-web-design-v9": "تصميم الويب المتجاوب",
       "responsive-web-design-v9-cert": "شهادة تصميم الويب المتجاوب",
       "javascript-v9": "JavaScript",

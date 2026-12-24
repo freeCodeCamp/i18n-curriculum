@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9f25f24e4ccfebf88c
-title: Step 12
+title: 第 12 步驟
 challengeType: 20
 dashedName: step-12
 ---
 
 # --description--
 
-Now the neighbors of `current` need to be visited too. Inside your `if` statement, after setting the distance of `neighbor`, add `neighbor` to the end of `queue`.
+現在也需要拜訪 `current` 的鄰居。在你的 `if` 述語內，設定完 `neighbor` 的距離後，將 `neighbor` 添加到 `queue` 的尾端。
 
-The console shows the whole search: the nodes are visited level by level, and node `3` is reached from node `1`, so it is skipped when node `2` is visited. Node `5` is never visited, so its distance stays `inf`.
+主控台顯示整個搜尋過程：節點是依層次拜訪的，節點 `3` 是從節點 `1` 到達的，所以在拜訪節點 `2` 時會跳過它。節點 `5` 從未被拜訪，因此它的距離保持為 `inf`。
 
 # --hints--
 
-Inside your `if` statement, you should append `neighbor` to `queue`.
+在你的 `if` 述語內，你應該將 `neighbor` 附加到 `queue`。
 
 ```js
 ({
@@ -24,7 +24,7 @@ Inside your `if` statement, you should append `neighbor` to `queue`.
 })
 ```
 
-`bfs(graph, 0)` should return `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
+`bfs(graph, 0)` 應該傳回 `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`。
 
 ```js
 ({

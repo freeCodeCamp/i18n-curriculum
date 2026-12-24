@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9f25f24e4ccfebf88c
-title: Step 12
+title: Hatua 12
 challengeType: 20
 dashedName: step-12
 ---
 
 # --description--
 
-Now the neighbors of `current` need to be visited too. Inside your `if` statement, after setting the distance of `neighbor`, add `neighbor` to the end of `queue`.
+Sasa majirani wa `current` pia wanahitaji kutembelewa. Ndani ya usemi wako wa `if`, baada ya kuweka umbali wa `neighbor`, ongeza `neighbor` mwishoni mwa `queue`.
 
-The console shows the whole search: the nodes are visited level by level, and node `3` is reached from node `1`, so it is skipped when node `2` is visited. Node `5` is never visited, so its distance stays `inf`.
+Konsoli inaonyesha utafutaji mzima: nodi zinatembelewa ngazi kwa ngazi, na nodi `3` inafikiwa kutoka nodi `1`, hivyo inarukwa wakati nodi `2` inapotembelewa. Nodi `5` haijatembelewa kamwe, hivyo umbali wake unabaki `inf`.
 
 # --hints--
 
-Inside your `if` statement, you should append `neighbor` to `queue`.
+Ndani ya usemi wako wa `if`, unapaswa kuongeza `neighbor` kwenye `queue`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ Inside your `if` statement, you should append `neighbor` to `queue`.
 })
 ```
 
-`bfs(graph, 0)` should return `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
+`bfs(graph, 0)` inapaswa kurudisha `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
 
 ```js
 ({

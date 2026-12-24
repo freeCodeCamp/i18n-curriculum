@@ -1,13 +1,13 @@
 ---
 id: 6b1bcefbe87dce612528a8cb
-title: What Are List Comprehensions and What Are Some Useful Functions to Work with Lists?
+title: リスト内包表記とは何か、そしてリスト操作に役立つ関数とは何か？
 challengeType: 19
 dashedName: what-are-list-comprehensions-and-what-are-some-useful-functions-to-work-with-lists
 ---
 
 # --description--
 
-For the past few lessons, you have been getting comfortable working with loops like this:
+ここ数レッスンで、次のようなループの使い方に慣れてきました。
 
 ```py
 even_numbers = []
@@ -19,41 +19,41 @@ for num in range(21):
 print(even_numbers)
 ```
 
-This example creates a new empty list called `even_numbers` and loops through a sequence of numbers between `0` and `20`. Inside the loop, there's a condition that checks if the current number has a remainder of `0` when divided by `2`. This is used to determine if the number is even. If the condition is `True`, then the current `num` is appended at the end of the `even_numbers` list. Finally, we print the `even_numbers` list to the console.
+この例では、`even_numbers` という新しい空のリストを作成し、`0` から `20` までの数値のシーケンスをループしています。ループ内では、現在の数値を `0` で割ったときの余りが `2` かどうかを条件でチェックしています。これは数値が偶数かどうかを判定するためです。条件が `True` の場合、現在の `num` が `even_numbers` リストの末尾に追加されます。最後に、`even_numbers` リストをコンソールに出力しています。
 
-## What Is List Comprehension?
+## リスト内包表記とは何ですか？
 
-While this code works, there is a more concise way to write this that uses list comprehension instead. List comprehension allows you to create a new list in a single line by writing a loop directly within square brackets. This makes the code shorter and often easier to read.
+このコードは動作しますが、リスト内包表記を使うともっと簡潔に書けます。リスト内包表記では、丸括弧の中に直接ループを書いて一行で新しいリストを作成できます。これによりコードが短くなり、読みやすくなることが多いです。
 
-The basic syntax of a list comprehension looks like this:
+リスト内包表記の基本的な構文は次のようになります：
 
 ```py
 [expression for item in iterable]
 ```
 
-For each item in the iterable, the expression before `for` is evaluated, and the result is added to the new list. Here is an example that creates a list with each number from `0` to `4` multiplied by `2`:
+イテラブルの各アイテムに対して、`for`の前の式が評価され、その結果が新しいリストに追加されます。例えば、`0`から`4`までの各数字に`2`を掛けたリストを作る例は次の通りです：
 
 ```py
 doubled = [num * 2 for num in range(5)]
 print(doubled) # [0, 2, 4, 6, 8]
 ```
 
-## Filtering with a Trailing `if`
+## 後置の`if`によるフィルタリング
 
-Optionally, you can add an `if` condition at the end of a list comprehension. Only the items for which the condition is truthy are added to the new list, while the other items are skipped.
+リスト内包表記の最後に`if`条件を追加することができます。条件が真となるアイテムだけが新しいリストに追加され、それ以外はスキップされます。
 
-Here is the even numbers example from earlier refactored using list comprehension:
+先ほどの偶数の例をリスト内包表記で書き直したものがこちらです：
 
 ```py
 even_numbers = [num for num in range(21) if num % 2 == 0]
 print(even_numbers)
 ```
 
-In this refactored example, the `even_numbers` list is created using a single line of code. The list comprehension loops through numbers from `0` to `20`, and includes only those that are divisible by `2`. This approach is more compact and eliminates the need for a separate loop and conditional block.
+この書き換え例では、`even_numbers` リストが1行のコードで作成されています。リスト内包表記は `0` から `20` までの数値をループし、`2` で割り切れる数だけを含めています。この方法はよりコンパクトで、別のループや条件ブロックが不要になります。
 
-## Creating Separate Inner Lists
+## 個別の内側リストを作成する
 
-Earlier, you learned that `[[]] * 3` repeats references to one inner list. A comprehension can create a separate inner list on each iteration instead:
+以前、`[[]] * 3`は1つの内側リストの参照を3回繰り返すことを学びました。内包表記を使うと、各イテレーションで別々の内側リストを作成できます：
 
 ```py
 rows = [[] for _ in range(3)]
@@ -63,19 +63,19 @@ rows[0].append('hello')
 print(rows) # [['hello'], [], []]
 ```
 
-The expression `[]` is evaluated on each iteration, so each position refers to a different list. The loop variable is not used in the expression; the range only controls how many lists are created.
+式`[]`は各イテレーションで評価されるため、それぞれの位置は異なるリストを指します。ループ変数は式内で使われず、rangeは作成するリストの数だけを制御します。
 
-When a loop variable is not needed, Python developers conventionally name it `_` to signal that its value is intentionally ignored. `_` is still an ordinary variable name.
+ループ変数が不要な場合、Pythonの開発者は慣例としてその変数名を`_`にします。これは値が意図的に無視されていることを示しますが、`_`は普通の変数名です。
 
-## Using Conditional Expressions in List Comprehensions
+## リスト内包表記で条件式を使う
 
-So far, you have used `if` and `else` to write conditional statements. Python also has a conditional expression, which is written in a single line and produces a value. Here is its syntax:
+これまで`if`と`else`を使って条件文を書いてきました。Pythonには1行で書けて値を返す条件式もあります。構文は次の通りです：
 
 ```py
 value_if_true if condition else value_if_false
 ```
 
-If the condition is truthy, the whole expression evaluates to the value before `if`. Otherwise, it evaluates to the value after `else`. Here is an example:
+条件が真なら、式全体は`if`の前の値に評価されます。そうでなければ、`else`の後の値に評価されます。例を示します：
 
 ```py
 num = 7
@@ -83,11 +83,11 @@ label = 'Even' if num % 2 == 0 else 'Odd'
 print(label) # Odd
 ```
 
-Since `7` is not evenly divisible by `2`, the condition is `False`, and `'Odd'` is assigned to `label`.
+`7`は`2`で割り切れないので条件は`False`となり、`label`には`'Odd'`が代入されます。
 
-You can use a conditional expression as the expression before `for` in a list comprehension. In that case, it chooses a value for every item in the iterable, so the new list has the same number of items as the original. This is different from a trailing `if`, which can exclude items from the new list.
+リスト内包表記の `for` の前の式として条件式を使うことができます。その場合、イテラブルの各アイテムに対して値を選ぶので、新しいリストは元のリストと同じ数のアイテムを持ちます。これは、末尾の `if` とは異なり、新しいリストからアイテムを除外することができます。
 
-Let's take a look at an example:
+例を見てみましょう。
 
 ```py
 numbers = [1, 2, 3, 4, 5]
@@ -95,17 +95,17 @@ result = [(num, 'Even') if num % 2 == 0 else (num, 'Odd') for num in numbers]
 print(result)
 ```
 
-In this example, we have a list of numbers and want to create a new list of tuples indicating which numbers are even or odd. In the first part of the list comprehension, we use an `if`/`else` conditional expression to check if the number is evenly divisible by `2`. If so, then the result is a tuple of that number followed by the word `Even`. Otherwise, the result is a tuple with the number followed by the word `Odd`.
+この例では、数字のリストがあり、どの数字が偶数か奇数かを示すタプルの新しいリストを作成したいです。リスト内包表記の最初の部分では、`if`/`else` 条件式を使って数字が `2` で割り切れるかどうかを確認します。割り切れる場合は、その数字に続いて `Even` という単語が入ったタプルが結果になります。そうでなければ、その数字に続いて `Odd` という単語が入ったタプルが結果になります。
 
-Here is what the result looks like printed in the console:
+コンソールに出力した結果は次のようになります。
 
 ```py
 [(1, 'Odd'), (2, 'Even'), (3, 'Odd'), (4, 'Even'), (5, 'Odd')]
 ```
 
-## Filtering Lists with `filter()`
+## `filter()` でリストをフィルタリングする
 
-Another way to create a list starting from an existing iterable is the `filter()` function. Here is an example of creating a new list of just words longer than four characters:
+既存のイテラブルからリストを作成する別の方法は `filter()` 関数です。こちらは4文字より長い単語だけを集めた新しいリストを作る例です。
 
 ```py
 words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
@@ -117,11 +117,11 @@ long_words = list(filter(is_long_word, words))
 print(long_words) # ['mountain', 'river', 'cloud']
 ```
 
-The `filter()` function is used to select elements from an iterable that meet a specific condition. The `filter()` function accepts a function and an iterable for its arguments. In this example, we are passing in an `is_long_word` function into the `filter()` function to check if the number of characters in the current word is greater than `4`. `is_long_word` is written without parentheses because you are passing the function itself, not calling it. The `filter()` function calls `is_long_word` on each word for you. Like `zip()`, the `filter()` function returns an iterator, which gives only the words that meet the condition. The `list()` function collects those words into a new list, which is assigned to the `long_words` variable.
+`filter()`関数は、特定の条件を満たすイテラブルの要素を選択するために使います。`filter()`は関数とイテラブルを引数に取ります。この例では、現在の単語の文字数が`4`より大きいかをチェックする`is_long_word`関数を`filter()`に渡しています。`is_long_word`は関数自体を渡すため、丸括弧なしで書きます。`filter()`は各単語に対して`is_long_word`を呼び出します。`zip()`と同様に、`filter()`は条件を満たす単語だけを返すイテレータを返します。`list()`関数がそれらの単語を新しいリストにまとめ、`long_words`変数に代入します。
 
-## Transforming Lists with `map()`
+## `map()` でリストを変換する
 
-Aside from the `filter()` function, there are a few more functions that are helpful when working with lists. Another function to be aware of is the `map()` function, which takes an iterable and applies a function to each of its elements. Here is an example of using the `map()` function to convert a list of temperatures from Celsius to Fahrenheit:
+`filter()` 関数以外にも、リスト操作に便利な関数がいくつかあります。もう一つ知っておきたいのは `map()` 関数で、これはイテラブルの各要素に関数を適用します。こちらは `map()` 関数を使って摂氏の温度リストを華氏に変換する例です。
 
 ```py
 celsius = [0, 10, 20, 30, 40]
@@ -133,11 +133,11 @@ fahrenheit = list(map(to_fahrenheit, celsius))
 print(fahrenheit) # [32.0, 50.0, 68.0, 86.0, 104.0]
 ```
 
-Just like the `filter()` function, `map()` accepts a function and an iterable for its arguments. The `to_fahrenheit` function takes a temperature and converts it from Celsius to Fahrenheit. Again, `to_fahrenheit` is passed without parentheses, and `map()` calls it on each temperature in the `celsius` list. The `map()` function also returns an iterator, this time of the converted values, so `list()` is used again to collect them into a list.
+`filter()`関数と同様に、`map()`も関数とイテラブルを引数に取ります。`to_fahrenheit`関数は温度を摂氏から華氏に変換します。`to_fahrenheit`も丸括弧なしで渡し、`map()`が`celsius`リストの各温度に対して呼び出します。`map()`も変換後の値のイテレータを返すため、`list()`でリストにまとめます。
 
-## Adding Up Values with `sum()`
+## `sum()` で値を合計する
 
-The last function we will look at is the `sum()` function. This function is used to get the sum from an iterable like a list or tuple. Here is an example of using the `sum()` function:
+最後に紹介するのは `sum()` 関数です。この関数はリストやタプルのようなイテラブルの合計を取得するために使います。こちらは `sum()` 関数の使用例です。
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -145,7 +145,7 @@ total = sum(numbers)
 print(total) # Result: 50
 ```
 
-You can also pass in an optional `start` argument which sets the initial value for the summation. Here is an updated example using the `start` argument as a positional argument:
+オプションの `start` 引数を渡すこともでき、これは合計の初期値を設定します。こちらは `start` 引数を位置引数として使った更新例です。
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -153,7 +153,7 @@ total = sum(numbers, 10) # positional argument
 print(total) # 60
 ```
 
-You can also choose to use the `start` argument as a keyword argument like this instead:
+また、`start` 引数をキーワード引数として使うこともできます。
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -161,15 +161,15 @@ total = sum(numbers, start=10) # keyword argument
 print(total) # 60
 ```
 
-Both versions will produce the same result, but the keyword argument is a little more explicit.
+どちらの方法でも同じ結果になりますが、キーワード引数のほうが少し明示的です。
 
-List comprehension as well as other functions like `map()`, `filter()`, and `sum()` might seem a little confusing at first. But with enough practice and time, you will start to feel more comfortable using them in your Python programs.
+リスト内包表記や `map()`、`filter()`、`sum()` のような関数は最初は少し混乱するかもしれません。でも練習と時間をかければ、Pythonプログラムで使いこなせるようになります。
 
 # --questions--
 
 ## --text--
 
-Which of the following is the correct way to use list comprehension?
+次のうち、リスト内包表記の正しい使い方はどれですか？
 
 ## --answers--
 
@@ -179,7 +179,7 @@ Which of the following is the correct way to use list comprehension?
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+答えはレッスンの最初の部分を確認してください。
 
 ---
 
@@ -195,7 +195,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+答えはレッスンの最初の部分を確認してください。
 
 ---
 
@@ -205,7 +205,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+答えはレッスンの最初の部分を確認してください。
 
 ## --video-solution--
 
@@ -213,7 +213,7 @@ Review the beginning of the lesson for the answer.
 
 ## --text--
 
-Which of the following functions takes an iterable and applies a function to each of its elements?
+次のうち、イテラブルを受け取り、その各要素に関数を適用する関数はどれですか？
 
 ## --answers--
 
@@ -221,7 +221,7 @@ Which of the following functions takes an iterable and applies a function to eac
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+リストの各要素に変換を「マップ」する関数を思い出してください。
 
 ---
 
@@ -233,7 +233,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+リストの各要素に変換を「マップ」する関数を思い出してください。
 
 ---
 
@@ -241,7 +241,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+リストの各要素に変換を「マップ」する関数を思い出してください。
 
 ## --video-solution--
 
@@ -249,7 +249,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ## --text--
 
-What will be printed to the console?
+コンソールに何が出力されますか？
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -267,7 +267,7 @@ print(total) # ?
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+レッスンの最後の部分を復習してください。
 
 ---
 
@@ -275,7 +275,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+レッスンの最後の部分を復習してください。
 
 ---
 
@@ -283,7 +283,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+レッスンの最後の部分を復習してください。
 
 ## --video-solution--
 

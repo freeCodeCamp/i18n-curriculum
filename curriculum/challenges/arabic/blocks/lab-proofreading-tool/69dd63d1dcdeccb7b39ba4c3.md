@@ -1,124 +1,124 @@
 ---
 id: 69dd63d1dcdeccb7b39ba4c3
-title: Build a Proofreading Tool
+title: بناء أداة مراجعة
 challengeType: 26
 dashedName: build-a-proofreading-tool
 ---
 
 # --description--
 
-In this lab, you will build a proofreading tool that analyzes arrays of words for palindromes and repeated phrases.
+في هذا المختبر، ستبني أداة مراجعة تحلل مصفوفات من الكلمات للكشف عن الكلمات المتناظرة والعبارات المكررة.
 
-A palindrome is a word that reads the same forwards and backwards. For example, `"racecar"` and `"level"` are palindromes, but `"hello"` is not.
+الكلمة المتناظرة هي كلمة تُقرأ نفسها من الأمام إلى الخلف. على سبيل المثال، `"racecar"` و`"level"` هما كلمتان متناظرتان، لكن `"hello"` ليست كذلك.
 
-A phrase is a sequence of consecutive words. For example, in `["the", "cat", "sat", "the", "cat"]`, the phrase `"the cat"` (a sequence of 2 words) appears at positions 0 and 3.
+العبارة هي متتالية من الكلمات المتتالية. على سبيل المثال، في `["the", "cat", "sat", "the", "cat"]`، تظهر العبارة `"the cat"` (متتالية من كلمتين) في المواضع 0 و3.
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**الهدف:** إكمال قصص المستخدم أدناه واجتياز جميع الاختبارات لإتمام المختبر.
 
-**User Stories:**
+**قصص المستخدم:**
 
-1. You should define a function named `isPalindrome` that takes a `word` string as its argument. It should return `true` if the word reads the same forwards and backwards (case-insensitive), and `false` otherwise.
+1. يجب أن تعرف دالة باسم `isPalindrome` تأخذ سلسلة نصية `word` كمعلمتها. يجب أن تُرجع `true` إذا كانت الكلمة تُقرأ نفسها من الأمام إلى الخلف (بغض النظر عن حالة الأحرف)، و`false` خلاف ذلك.
 
-2. You should define a function named `findPalindromeBreaks` that takes a `words` array as its argument. It should return an array of indices of words that are not palindromes. It should return an empty array if the input is empty.
+2. يجب أن تعرف دالة باسم `findPalindromeBreaks` تأخذ مصفوفة `words` كمعلمتها. يجب أن تُرجع مصفوفة من الفهارس للكلمات التي ليست متناظرة. يجب أن تُرجع مصفوفة فارغة إذا كان المُدخل فارغًا.
 
-3. You should define a function named `findRepeatedPhrases` that takes a `words` array and a `phraseLength` number as arguments. It should return an array of all start indices where a sequence of `phraseLength` consecutive words appears more than once in the array — including the index of the first occurrence. It should return an empty array if `phraseLength` is greater than or equal to the length of `words`. Overlapping sequences should also be counted.
+3. يجب أن تعرف دالة باسم `findRepeatedPhrases` تأخذ مصفوفة `words` ورقم `phraseLength` كمعلمتين. يجب أن تُرجع مصفوفة بكل فهارس البداية حيث تظهر متتالية من `phraseLength` كلمة متتالية أكثر من مرة في المصفوفة — بما في ذلك فهرس الظهور الأول. يجب أن تُرجع مصفوفة فارغة إذا كان `phraseLength` أكبر من أو يساوي طول `words`. يجب أيضًا احتساب المتتاليات المتداخلة.
 
-4. You should define a function named `analyzeTexts` that takes a `texts` array and a `phraseLength` number as arguments. It should process each element of `texts` (each an array of words) and return an array of objects, each with `repeatedPhrases` and `palindromeBreaks` properties. It should return an empty array if `texts` is empty.
+4. يجب أن تعرف دالة باسم `analyzeTexts` تأخذ مصفوفة `texts` ورقم `phraseLength` كمعلمتين. يجب أن تعالج كل عنصر من `texts` (كل منها مصفوفة كلمات) وتُرجع مصفوفة من الكائنات، كل منها يحتوي على خاصيتي `repeatedPhrases` و`palindromeBreaks`. يجب أن تُرجع مصفوفة فارغة إذا كانت `texts` فارغة.
 
 # --hints--
 
-`isPalindrome` should be a function.
+يجب أن تكون `isPalindrome` دالة.
 
 ```js
 assert.isFunction(isPalindrome);
 ```
 
-`isPalindrome` should return `true` for a palindrome.
+يجب أن تُرجع `isPalindrome` القيمة `true` للكلمة المتناظرة.
 
 ```js
 assert.isTrue(isPalindrome("racecar"));
 assert.isTrue(isPalindrome("a"));
 ```
 
-`isPalindrome` should return `true` regardless of case.
+يجب أن تُرجع `isPalindrome` القيمة `true` بغض النظر عن حالة الأحرف.
 
 ```js
 assert.isTrue(isPalindrome("Level"));
 ```
 
-`isPalindrome` should return `false` for a non-palindrome.
+يجب أن تُرجع `isPalindrome` القيمة `false` للكلمة غير المتناظرة.
 
 ```js
 assert.isFalse(isPalindrome("hello"));
 ```
 
-`findPalindromeBreaks` should be a function.
+يجب أن تكون `findPalindromeBreaks` دالة.
 
 ```js
 assert.isFunction(findPalindromeBreaks);
 ```
 
-`findPalindromeBreaks` should return an empty array for empty input.
+يجب أن تُرجع `findPalindromeBreaks` مصفوفة فارغة عند إدخال فارغ.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks([]), []);
 ```
 
-`findPalindromeBreaks` should return the indices of non-palindromes.
+يجب أن تُرجع `findPalindromeBreaks` فهارس الكلمات غير المتناظرة.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "hello", "level"]), [1]);
 ```
 
-`findPalindromeBreaks` should return an empty array when all words are palindromes.
+يجب أن تُرجع `findPalindromeBreaks` مصفوفة فارغة عندما تكون كل الكلمات متناظرة.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "level", "aba"]), []);
 ```
 
-`findRepeatedPhrases` should be a function.
+يجب أن تكون `findRepeatedPhrases` دالة.
 
 ```js
 assert.isFunction(findRepeatedPhrases);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than or equal to the length of `words`.
+يجب أن تُرجع `findRepeatedPhrases` مصفوفة فارغة عندما يكون `phraseLength` أكبر من أو يساوي طول `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat"], 2), []);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than the length of `words`.
+يجب أن تُرجع `findRepeatedPhrases` مصفوفة فارغة عندما يكون `phraseLength` أكبر من طول `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the"], 2), []);
 ```
 
-`findRepeatedPhrases` should return all start indices where the phrase repeats, including the first occurrence.
+يجب أن تُرجع `findRepeatedPhrases` كل فهارس البداية حيث تتكرر العبارة، بما في ذلك الظهور الأول.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat", "sat", "the", "cat"], 2), [0, 3]);
 ```
 
-`findRepeatedPhrases` should return all start indices for overlapping repeated phrases.
+يجب أن تُرجع `findRepeatedPhrases` كل فهارس البداية للعبارات المتكررة المتداخلة.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["ba", "ba", "ba"], 2), [0, 1]);
 ```
 
-`analyzeTexts` should be a function.
+يجب أن تكون `analyzeTexts` دالة.
 
 ```js
 assert.isFunction(analyzeTexts);
 ```
 
-`analyzeTexts` should return an empty array for empty input.
+يجب أن تُرجع `analyzeTexts` مصفوفة فارغة عند إدخال فارغ.
 
 ```js
 assert.sameDeepOrderedMembers(analyzeTexts([], 2), []);
 ```
 
-`analyzeTexts` result objects should have `repeatedPhrases` and `palindromeBreaks` properties.
+يجب أن تحتوي كائنات نتائج `analyzeTexts` على خاصيتي `repeatedPhrases` و`palindromeBreaks`.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"]], 2);
@@ -126,7 +126,7 @@ assert.property(result[0], "repeatedPhrases");
 assert.property(result[0], "palindromeBreaks");
 ```
 
-`analyzeTexts` should correctly aggregate results for each text.
+يجب أن تجمع `analyzeTexts` النتائج بشكل صحيح لكل نص.
 
 ```js
 const result = analyzeTexts([["racecar", "hello", "level", "hello"]], 1);
@@ -134,7 +134,7 @@ assert.sameDeepOrderedMembers(result[0].repeatedPhrases, [1, 3]);
 assert.sameDeepOrderedMembers(result[0].palindromeBreaks, [1, 3]);
 ```
 
-`analyzeTexts` should process multiple texts and return a result for each.
+يجب أن تعالج `analyzeTexts` عدة نصوص وتُرجع نتيجة لكل منها.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"], ["level", "world", "level"]], 1);

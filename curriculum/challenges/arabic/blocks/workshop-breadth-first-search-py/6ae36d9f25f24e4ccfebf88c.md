@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9f25f24e4ccfebf88c
-title: Step 12
+title: الخطوة 12
 challengeType: 20
 dashedName: step-12
 ---
 
 # --description--
 
-Now the neighbors of `current` need to be visited too. Inside your `if` statement, after setting the distance of `neighbor`, add `neighbor` to the end of `queue`.
+الآن يجب زيارة جيران `current` أيضًا. داخل جملة `if` الخاصة بك، بعد تعيين المسافة لـ `neighbor`، أضف `neighbor` إلى نهاية `queue`.
 
-The console shows the whole search: the nodes are visited level by level, and node `3` is reached from node `1`, so it is skipped when node `2` is visited. Node `5` is never visited, so its distance stays `inf`.
+تُظهر وحدة التحكم البحث الكامل: تُزار العقد مستوى بمستوى، وتُصل العقدة `3` من العقدة `1`، لذا تُتخطى عند زيارة العقدة `2`. العقدة `5` لا تُزار أبدًا، لذلك تبقى مسافتها `inf`.
 
 # --hints--
 
-Inside your `if` statement, you should append `neighbor` to `queue`.
+داخل جملة `if` الخاصة بك، يجب إلحاق `neighbor` بـ `queue`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ Inside your `if` statement, you should append `neighbor` to `queue`.
 })
 ```
 
-`bfs(graph, 0)` should return `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
+`bfs(graph, 0)` يجب أن تُرجع `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
 
 ```js
 ({

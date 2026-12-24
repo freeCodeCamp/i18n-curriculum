@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "找不到頁面",
-    "not-found": "404 找不到：",
-    "heres-a-quote": "我們找不到你要的內容，但這裡有一句名言："
-  },
   "buttons": {
     "logged-in-cta-btn": "開始學習（免費）",
     "get-started": "開始學習",
@@ -20,6 +15,7 @@
     "view-cert-title": "查看 {{certTitle}}",
     "show-cert": "顯示證書",
     "claim-cert": "領取證書",
+    "claiming-unavailable": "無法領取",
     "save-progress": "儲存進度",
     "save-portfolio": "儲存此作品集項目",
     "remove-portfolio": "移除此作品集項目",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "學習專業西班牙語：",
     "learn-chinese-heading": "學習專業中文：",
     "professional-certs-heading": "專業認證：",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "更多學習方式：",
     "legacy-curriculum-heading": "我們的歷史課程：",
     "next-heading": "試用我們的測試版課程：",
     "upcoming-heading": "即將推出的課程：",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "freeCodeCamp 真的是免費的嗎？",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "是的。freeCodeCamp 的每個部分都是 100% 免費。課程、專案、考試，甚至證書都是免費的。"
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "我該如何取得免費可驗證認證？",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "通過認證考試後即可領取你的證書。"
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "要查看我們持有你帳號的哪些資料，請點擊下方「下載你的資料」按鈕",
     "disabled": "若設定為私人，你的認證將被停用。",
     "private-name": "若設定為私人，你的名字將不會出現在認證上。",
+    "cert-claiming-unavailable": "我們正在準備新的考試，目前大多數證書無法領取。你已經獲得的證書仍然屬於你。",
     "claim-legacy": "當你取得以下 freeCodeCamp 認證後，即可申請 {{cert}}：",
     "for": "{{username}} 的設定",
     "profile-note": "你可以前往<0>你的個人檔案</0>更新個人資訊。",
@@ -368,6 +365,7 @@
       "reset-item-1": "你在每個步驟／挑戰的進度（所有已完成的挑戰將會遺失）",
       "reset-item-2": "任何已儲存的程式碼，包括部分完成的挑戰和認證專案程式碼",
       "reset-item-3": "所有已完成並領取的認證",
+      "reset-item-xp": "你的 XP 和層級",
       "reset-p2": "你將會回到註冊的第一天。",
       "reset-p3": "即使你改變主意，我們也無法為你恢復任何資料。",
       "nevermind-2": "算了，我不想刪除所有進度",
@@ -522,9 +520,15 @@
     "skip-to-content": "跳至內容",
     "welcome-1": "歡迎回來，{{name}}。",
     "welcome-2": "歡迎來到 freeCodeCamp.org",
+    "xp-total": "{{xp}} XP",
+    "level": "層級 {{level}}",
+    "next-level": "下一層級：{{xp}} XP",
+    "xp-earned": "+{{xp}} XP",
+    "level-up": "達到層級 {{level}}！",
     "start-at-beginning": "如果你是程式設計新手，我們建議你<0>從頭開始</0>。",
     "happy-coding": "祝你編碼愉快！",
     "upcoming-lessons": "即將到來的課程",
+    "register-for-exams": "在此註冊認證考試：<0>https://exams.freecodecamp.org/</0>",
     "learn": "學習",
     "add-subtitles": "協助改進或新增字幕",
     "wrong-answer": "抱歉，答案不正確。再試一次？",
@@ -591,6 +595,7 @@
     "reset-warn-2": "此操作無法復原。",
     "reset-progress-heading": "重設 {{label}} 的進度",
     "reset-progress-description": "這將永久刪除並重設「{{label}}」區段。你在每個步驟／挑戰的進度，包括任何已儲存的程式碼，都將永久遺失。",
+    "reset-progress-xp": "你也會失去從中獲得的 XP。",
     "reset-progress-warning": "即使你改變主意，我們也無法為你恢復任何資料。",
     "reset-progress-nevermind": "算了，我不想重設進度",
     "reset-progress-confirm": "重設我的進度。我了解此操作無法復原",
@@ -798,7 +803,7 @@
       "practice": "練習",
       "video": "影片"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "選用考試準備專案：{{title}}",
     "archive": {
       "title": "已存檔課程",
       "content-not-updated": "本區內容不再更新，但仍可供你進一步學習。我們建議你試試<0>我們目前的課程</0>。"
@@ -980,6 +985,11 @@
     "what": "你想要回報什麼？",
     "submit": "提交回報"
   },
+  "404": {
+    "page-not-found": "找不到頁面",
+    "not-found": "404 找不到：",
+    "heres-a-quote": "我們找不到你要的內容，但這裡有一句名言："
+  },
   "search": {
     "label": "搜尋",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "歡迎使用你的全新 freeCodeCamp 帳號。讓我們開始吧。",
     "duplicate-account-warning": "如果你是想登入既有帳號而非建立此帳號，<0>點此刪除此帳號</0>並嘗試其他電子郵件地址。",
     "quincy": "－ Quincy Larson，freeCodeCamp.org 創辦人兼老師",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "我每週五會寄送一封電子郵件，內含有用的程式設計與電腦科學教學、文章和資源，寄給約 600 萬人。你也想收到嗎？",
     "update-email-1": "更新你的電子郵件位址",
     "update-email-2": "在此更新你的電子郵件位址：",
     "email": "電子郵件",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "我們無法從你選擇的提供者取得電子郵件。請嘗試其他提供者或使用「以電子郵件繼續」選項。",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "你的登入提供者尚未驗證你的電子郵件。請向提供者驗證，或使用「以電子郵件繼續」選項。",
     "really-weird": "發生了非常奇怪的狀況，如果再次發生，請考慮在 https://github.com/freeCodeCamp/freeCodeCamp/issues/new 提出問題",
     "generic-error": "發生錯誤。請稍後再試，若錯誤持續，請聯絡 support@freecodecamp.org。",
     "went-wrong": "發生錯誤，請檢查後再試一次",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "看起來你還沒完成必要的步驟。請完成所需的專案以申請 {{name}} 證書。",
     "already-claimed": "看起來你已經申請過 {{name}} 證書了。",
     "cert-claim-success": "@{{username}}，你已成功申請 {{name}} 證書！freeCodeCamp.org 團隊恭喜你！",
+    "cert-claiming-unavailable": "目前無法領取認證。",
     "wrong-name": "驗證 {{name}} 時發生錯誤，請再試一次。如果持續收到此錯誤，請寄訊息至 support@freeCodeCamp.org 尋求協助。",
     "error-claiming": "申請 {{certName}} 時發生錯誤",
     "username-not-found": "找不到使用者名稱為「{{username}}」的用戶",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "學習 RAG 與 MCP 基礎",
       "introduction-to-precalculus": "微積分預備課程",
       "learn-oop-with-python": "Python 物件導向程式設計",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "開發者 A2 英語",
+      "a2-english-for-developers-cert": "開發者 A2 英語認證",
+      "b1-english-for-developers": "開發者 B1 英語",
+      "b1-english-for-developers-cert": "開發者 B1 英語認證",
       "responsive-web-design-v9": "響應式網頁設計",
       "responsive-web-design-v9-cert": "響應式網頁設計證書",
       "javascript-v9": "JavaScript",

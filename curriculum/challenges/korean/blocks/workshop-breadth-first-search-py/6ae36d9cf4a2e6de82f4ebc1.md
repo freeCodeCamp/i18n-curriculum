@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: 9단계
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+콘솔은 그래프의 모든 노드를 보여주지만, 값이 `1`인 노드만 `current`의 이웃입니다.
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+`for` 루프 안의 `print` 호출을 `is_connected`가 참인지 확인하는 `if` 문으로 바꾸세요. 그 안에서 문자열 `Neighbor:`와 공백, 그리고 `neighbor` 값을 출력하세요.
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+코드에 `print(neighbor, is_connected)`가 있으면 안 됩니다.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+`for` 루프 안에 `is_connected`가 참인지 확인하는 `if` 문이 있어야 합니다.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+`if` 문 안에서 문자열 `Neighbor:`와 공백, 그리고 `neighbor` 값을 출력해야 합니다.
 
 ```js
 ({

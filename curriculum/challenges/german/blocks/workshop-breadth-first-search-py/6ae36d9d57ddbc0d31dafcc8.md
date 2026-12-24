@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: Schritt 10
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+Jeder Nachbar von `current` ist eine Kante weiter von `root` entfernt als `current`.
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+Innerhalb Ihrer `if`-Anweisung setzen Sie nach dem `print`-Aufruf die Distanz von `neighbor` auf die Distanz von `current` plus `1`.
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+Die Konsole zeigt jetzt, dass die Knoten `1` und `2` in einer Distanz von `1` zum Knoten `0` sind.
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+Innerhalb Ihrer `if`-Anweisung sollten Sie die Distanz von `neighbor` auf die Distanz von `current` plus `1` setzen.
 
 ```js
 ({

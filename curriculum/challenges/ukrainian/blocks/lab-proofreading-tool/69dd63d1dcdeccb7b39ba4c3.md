@@ -1,124 +1,124 @@
 ---
 id: 69dd63d1dcdeccb7b39ba4c3
-title: Build a Proofreading Tool
+title: Створіть інструмент для редагування тексту
 challengeType: 26
 dashedName: build-a-proofreading-tool
 ---
 
 # --description--
 
-In this lab, you will build a proofreading tool that analyzes arrays of words for palindromes and repeated phrases.
+У цій лабораторній роботі ви створите інструмент для редагування тексту, який аналізує масиви слів на наявність паліндромів і повторюваних фраз.
 
-A palindrome is a word that reads the same forwards and backwards. For example, `"racecar"` and `"level"` are palindromes, but `"hello"` is not.
+Паліндром — це слово, яке читається однаково вперед і назад. Наприклад, `"racecar"` і `"level"` є паліндромами, а `"hello"` — ні.
 
-A phrase is a sequence of consecutive words. For example, in `["the", "cat", "sat", "the", "cat"]`, the phrase `"the cat"` (a sequence of 2 words) appears at positions 0 and 3.
+Фраза — це послідовність підряд ідущих слів. Наприклад, у `["the", "cat", "sat", "the", "cat"]` фраза `"the cat"` (послідовність із 2 слів) зустрічається на позиціях 0 і 3.
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**Мета:** Виконайте наведені нижче історії користувача та пройдіть усі тести, щоб завершити лабораторну роботу.
 
-**User Stories:**
+**Історія користувача:**
 
-1. You should define a function named `isPalindrome` that takes a `word` string as its argument. It should return `true` if the word reads the same forwards and backwards (case-insensitive), and `false` otherwise.
+1. Ви повинні визначити функцію з ім’ям `isPalindrome`, яка приймає рядок `word` як аргумент. Вона має повертати `true`, якщо слово читається однаково вперед і назад (без урахування регістру), інакше — `false`.
 
-2. You should define a function named `findPalindromeBreaks` that takes a `words` array as its argument. It should return an array of indices of words that are not palindromes. It should return an empty array if the input is empty.
+2. Ви повинні визначити функцію з ім’ям `findPalindromeBreaks`, яка приймає масив `words` як аргумент. Вона має повертати масив індексів слів, які не є паліндромами. Якщо вхідні дані порожні, має повертатися порожній масив.
 
-3. You should define a function named `findRepeatedPhrases` that takes a `words` array and a `phraseLength` number as arguments. It should return an array of all start indices where a sequence of `phraseLength` consecutive words appears more than once in the array — including the index of the first occurrence. It should return an empty array if `phraseLength` is greater than or equal to the length of `words`. Overlapping sequences should also be counted.
+3. Ви повинні визначити функцію з ім’ям `findRepeatedPhrases`, яка приймає масив `words` і число `phraseLength` як аргументи. Вона має повертати масив усіх початкових індексів, де послідовність із `phraseLength` підряд ідущих слів зустрічається в масиві більше одного разу — включно з індексом першої появи. Якщо `phraseLength` більше або дорівнює довжині `words`, має повертатися порожній масив. Перекривні послідовності також мають враховуватися.
 
-4. You should define a function named `analyzeTexts` that takes a `texts` array and a `phraseLength` number as arguments. It should process each element of `texts` (each an array of words) and return an array of objects, each with `repeatedPhrases` and `palindromeBreaks` properties. It should return an empty array if `texts` is empty.
+4. Ви повинні визначити функцію з ім’ям `analyzeTexts`, яка приймає масив `texts` і число `phraseLength` як аргументи. Вона має обробити кожен елемент `texts` (кожен — масив слів) і повернути масив об’єктів, кожен з яких має властивості `repeatedPhrases` і `palindromeBreaks`. Якщо `texts` порожній, має повертатися порожній масив.
 
 # --hints--
 
-`isPalindrome` should be a function.
+`isPalindrome` має бути функцією.
 
 ```js
 assert.isFunction(isPalindrome);
 ```
 
-`isPalindrome` should return `true` for a palindrome.
+`isPalindrome` має повертати `true` для паліндрома.
 
 ```js
 assert.isTrue(isPalindrome("racecar"));
 assert.isTrue(isPalindrome("a"));
 ```
 
-`isPalindrome` should return `true` regardless of case.
+`isPalindrome` має повертати `true` незалежно від регістру.
 
 ```js
 assert.isTrue(isPalindrome("Level"));
 ```
 
-`isPalindrome` should return `false` for a non-palindrome.
+`isPalindrome` має повертати `false` для не паліндрома.
 
 ```js
 assert.isFalse(isPalindrome("hello"));
 ```
 
-`findPalindromeBreaks` should be a function.
+`findPalindromeBreaks` має бути функцією.
 
 ```js
 assert.isFunction(findPalindromeBreaks);
 ```
 
-`findPalindromeBreaks` should return an empty array for empty input.
+`findPalindromeBreaks` має повертати порожній масив для порожніх вхідних даних.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks([]), []);
 ```
 
-`findPalindromeBreaks` should return the indices of non-palindromes.
+`findPalindromeBreaks` має повертати індекси не паліндромів.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "hello", "level"]), [1]);
 ```
 
-`findPalindromeBreaks` should return an empty array when all words are palindromes.
+`findPalindromeBreaks` має повертати порожній масив, коли всі слова є паліндромами.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "level", "aba"]), []);
 ```
 
-`findRepeatedPhrases` should be a function.
+`findRepeatedPhrases` має бути функцією.
 
 ```js
 assert.isFunction(findRepeatedPhrases);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than or equal to the length of `words`.
+`findRepeatedPhrases` має повертати порожній масив, коли `phraseLength` більше або дорівнює довжині `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat"], 2), []);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than the length of `words`.
+`findRepeatedPhrases` має повертати порожній масив, коли `phraseLength` більше довжини `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the"], 2), []);
 ```
 
-`findRepeatedPhrases` should return all start indices where the phrase repeats, including the first occurrence.
+`findRepeatedPhrases` має повертати всі початкові індекси, де фраза повторюється, включно з першою появою.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat", "sat", "the", "cat"], 2), [0, 3]);
 ```
 
-`findRepeatedPhrases` should return all start indices for overlapping repeated phrases.
+`findRepeatedPhrases` має повертати всі початкові індекси для перекривних повторюваних фраз.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["ba", "ba", "ba"], 2), [0, 1]);
 ```
 
-`analyzeTexts` should be a function.
+`analyzeTexts` має бути функцією.
 
 ```js
 assert.isFunction(analyzeTexts);
 ```
 
-`analyzeTexts` should return an empty array for empty input.
+`analyzeTexts` має повертати порожній масив для порожніх вхідних даних.
 
 ```js
 assert.sameDeepOrderedMembers(analyzeTexts([], 2), []);
 ```
 
-`analyzeTexts` result objects should have `repeatedPhrases` and `palindromeBreaks` properties.
+`analyzeTexts` об’єкти результатів мають мати властивості `repeatedPhrases` і `palindromeBreaks`.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"]], 2);
@@ -126,7 +126,7 @@ assert.property(result[0], "repeatedPhrases");
 assert.property(result[0], "palindromeBreaks");
 ```
 
-`analyzeTexts` should correctly aggregate results for each text.
+`analyzeTexts` має правильно агрегувати результати для кожного тексту.
 
 ```js
 const result = analyzeTexts([["racecar", "hello", "level", "hello"]], 1);
@@ -134,7 +134,7 @@ assert.sameDeepOrderedMembers(result[0].repeatedPhrases, [1, 3]);
 assert.sameDeepOrderedMembers(result[0].palindromeBreaks, [1, 3]);
 ```
 
-`analyzeTexts` should process multiple texts and return a result for each.
+`analyzeTexts` має обробляти кілька текстів і повертати результат для кожного.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"], ["level", "world", "level"]], 1);

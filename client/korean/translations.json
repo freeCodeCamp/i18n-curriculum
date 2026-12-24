@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "페이지를 찾을 수 없습니다",
-    "not-found": "404 찾을 수 없음:",
-    "heres-a-quote": "찾으시는 내용을 찾지 못했지만, 다음은 인용문입니다:"
-  },
   "buttons": {
     "logged-in-cta-btn": "시작하기 (무료입니다)",
     "get-started": "시작하기",
@@ -20,6 +15,7 @@
     "view-cert-title": "{{certTitle}} 보기",
     "show-cert": "인증서 보기",
     "claim-cert": "인증서 받기",
+    "claiming-unavailable": "인증 불가",
     "save-progress": "진행 상황 저장",
     "save-portfolio": "이 포트폴리오 항목 저장",
     "remove-portfolio": "이 포트폴리오 항목 제거",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "전문 스페인어 학습:",
     "learn-chinese-heading": "전문 중국어 학습:",
     "professional-certs-heading": "전문 자격증:",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "더 많은 학습 방법:",
     "legacy-curriculum-heading": "보관된 강의 자료:",
     "next-heading": "베타 커리큘럼 체험:",
     "upcoming-heading": "예정된 커리큘럼:",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "freeCodeCamp가 정말 무료인가요?",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "네. freeCodeCamp의 모든 부분은 100% 무료입니다. 강의, 프로젝트, 시험, 심지어 인증서까지 모두 무료입니다."
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "무료 검증된 인증은 어떻게 획득하나요?",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "인증서를 받으려면 인증 시험에 합격하세요."
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "계정에 보유한 데이터를 보려면 아래 \"데이터 다운로드\" 버튼을 클릭하세요.",
     "disabled": "인증을 비공개로 설정하면 인증이 비활성화됩니다.",
     "private-name": "이름을 비공개로 설정하면 인증서에 이름이 표시되지 않습니다.",
+    "cert-claiming-unavailable": "새 시험 준비 중이라 대부분 인증서를 지금은 받을 수 없습니다. 이미 획득한 인증서는 계속 유지됩니다.",
     "claim-legacy": "다음 freeCodeCamp 인증을 획득하면 {{cert}}를 신청할 수 있습니다:",
     "for": "{{username}} 설정",
     "profile-note": "<0>프로필</0>에서 개인 정보를 업데이트할 수 있습니다.",
@@ -368,6 +365,7 @@
       "reset-item-1": "각 단계/도전 과제의 진행 상황 (완료한 도전 과제 모두 사라짐)",
       "reset-item-2": "부분 완료한 도전 과제와 인증 프로젝트 코드를 포함한 저장된 모든 코드",
       "reset-item-3": "완료하고 받은 모든 인증서",
+      "reset-item-xp": "XP와 레벨",
       "reset-p2": "가입한 첫날로 되돌아갑니다.",
       "reset-p3": "나중에 마음이 바뀌어도 복구할 수 없습니다.",
       "nevermind-2": "괜찮아요, 모든 진행 상황을 삭제하지 않겠습니다",
@@ -522,9 +520,15 @@
     "skip-to-content": "본문으로 건너뛰기",
     "welcome-1": "다시 만나 반갑습니다, {{name}}.",
     "welcome-2": "freeCodeCamp.org에 오신 것을 환영합니다",
+    "xp-total": "{{xp}} XP",
+    "level": "레벨 {{level}}",
+    "next-level": "다음 레벨: {{xp}} XP",
+    "xp-earned": "+{{xp}} XP",
+    "level-up": "레벨 {{level}} 달성!",
     "start-at-beginning": "코딩이 처음이라면 <0>처음부터 시작하는 것</0>을 추천합니다.",
     "happy-coding": "즐거운 코딩 되세요!",
     "upcoming-lessons": "예정된 수업",
+    "register-for-exams": "인증 시험 등록: <0>https://exams.freecodecamp.org/</0>",
     "learn": "학습",
     "add-subtitles": "자막 개선 또는 추가에 도움 주세요",
     "wrong-answer": "죄송합니다, 정답이 아닙니다. 다시 시도해 보세요.",
@@ -591,6 +595,7 @@
     "reset-warn-2": "이 작업은 되돌릴 수 없습니다.",
     "reset-progress-heading": "{{label}} 진행 상황 재설정",
     "reset-progress-description": "‘{{label}}’ 섹션을 영구 삭제하고 재설정합니다. 각 단계/도전 과제의 진행 상황과 저장된 코드를 모두 잃게 됩니다.",
+    "reset-progress-xp": "획득한 XP도 함께 사라집니다.",
     "reset-progress-warning": "나중에 마음이 바뀌어도 복구할 수 없습니다.",
     "reset-progress-nevermind": "괜찮아요, 진행 상황을 재설정하지 않겠습니다",
     "reset-progress-confirm": "진행 상황을 재설정합니다. 이 작업은 되돌릴 수 없음을 이해합니다",
@@ -798,7 +803,7 @@
       "practice": "연습",
       "video": "비디오"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "선택적 시험 준비 프로젝트: {{title}}",
     "archive": {
       "title": "보관된 강의 자료",
       "content-not-updated": "이 섹션의 내용은 더 이상 업데이트되지 않지만, 학습을 계속할 수 있도록 제공됩니다. <0>현재 커리큘럼</0>을 시도해 보세요."
@@ -980,6 +985,11 @@
     "what": "무엇을 신고하시겠습니까?",
     "submit": "신고 제출"
   },
+  "404": {
+    "page-not-found": "페이지를 찾을 수 없습니다",
+    "not-found": "404 찾을 수 없음:",
+    "heres-a-quote": "찾으시는 내용을 찾지 못했지만, 다음은 인용문입니다:"
+  },
   "search": {
     "label": "검색",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "새로운 freeCodeCamp 계정에 오신 것을 환영합니다. 시작해 보세요.",
     "duplicate-account-warning": "기존 계정으로 로그인하려던 경우, <0>여기를 클릭해 이 계정을 삭제</0>하고 다른 이메일 주소로 시도하세요.",
     "quincy": "- freeCodeCamp.org를 설립한 강사 퀸시 라슨",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "매주 금요일 프로그래밍과 컴퓨터 과학에 관한 유용한 튜토리얼, 기사, 자료를 이메일로 보냅니다. 약 600만 명에게 발송합니다. 당신도 받아보시겠어요?",
     "update-email-1": "이메일 주소 업데이트",
     "update-email-2": "여기에서 이메일 주소를 업데이트하세요:",
     "email": "이메일",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "선택한 제공자에서 이메일을 가져올 수 없습니다. 다른 제공자를 시도하거나 '이메일로 계속하기' 옵션을 사용하세요.",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "로그인 제공자가 이메일을 확인하지 않았습니다. 제공자에서 이메일을 확인하거나 '이메일로 계속하기' 옵션을 사용하세요.",
     "really-weird": "정말 이상한 일이 발생했습니다. 다시 발생하면 https://github.com/freeCodeCamp/freeCodeCamp/issues/new 에 문제를 제기하세요",
     "generic-error": "문제가 발생했습니다. 잠시 후 다시 시도하거나 오류가 계속되면 support@freecodecamp.org로 문의하세요.",
     "went-wrong": "문제가 발생했습니다. 확인 후 다시 시도하세요",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "필요한 단계를 완료하지 않은 것 같습니다. {{name}} 인증서를 받으려면 필수 프로젝트를 완료하세요.",
     "already-claimed": "이미 {{name}} 인증서를 받으신 것 같습니다.",
     "cert-claim-success": "@{{username}}님, {{name}} 인증서를 성공적으로 받으셨습니다! freeCodeCamp.org 팀을 대표해 축하드립니다!",
+    "cert-claiming-unavailable": "현재 인증서 발급이 불가능합니다.",
     "wrong-name": "{{name}} 확인 중 문제가 발생했습니다. 다시 시도하세요. 계속 오류가 발생하면 support@freeCodeCamp.org로 문의해 도움을 받으세요.",
     "error-claiming": "{{certName}} 인증서 신청 중 오류가 발생했습니다.",
     "username-not-found": "\"{{username}}\" 사용자 이름을 가진 사용자를 찾을 수 없습니다.",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "RAG와 MCP 기초 배우기",
       "introduction-to-precalculus": "미적분학 입문",
       "learn-oop-with-python": "Python으로 객체지향 프로그래밍 배우기",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "개발자를 위한 A2 영어",
+      "a2-english-for-developers-cert": "개발자를 위한 A2 영어 인증서",
+      "b1-english-for-developers": "개발자를 위한 B1 영어",
+      "b1-english-for-developers-cert": "개발자를 위한 B1 영어 인증서",
       "responsive-web-design-v9": "반응형 웹 디자인",
       "responsive-web-design-v9-cert": "반응형 웹 디자인 인증",
       "javascript-v9": "JavaScript",

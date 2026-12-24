@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: Hatua 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+Konsoli inaonyesha kila nodi ya mchoro wa grafu, lakini ni zile tu zilizo na thamani ya `1` ndizo jirani wa `current`.
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Badilisha wito wa `print` ndani ya mzunguko wako wa `for` kwa usemi wa `if` unaokagua kama `is_connected` ni kweli. Ndani yake, chapisha mfuatano wa herufi `Neighbor:` ukifuatiwa na nafasi na thamani ya `neighbor`.
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+Haupaswi kuwa na `print(neighbor, is_connected)` katika msimbo wako.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+Unapaswa kuwa na usemi wa `if` ndani ya mzunguko wako wa `for` unaokagua kama `is_connected` ni kweli.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Ndani ya usemi wako wa `if`, unapaswa kuchapisha mfuatano wa herufi `Neighbor:` ukifuatiwa na nafasi na thamani ya `neighbor`.
 
 ```js
 ({

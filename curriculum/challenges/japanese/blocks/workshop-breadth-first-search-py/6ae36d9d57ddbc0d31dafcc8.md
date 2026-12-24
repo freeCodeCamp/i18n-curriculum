@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: ステップ 10
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+`current` の各隣接ノードは、`current` よりも `root` から1つ多くのエッジ離れています。
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+`if` 文の中で、`print` を呼び出した後に、`neighbor` の距離を `current` の距離に `1` を足した値に設定してください。
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+コンソールには、ノード `1` と `2` がノード `0` から距離 `1` にあることが表示されています。
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+`if` 文の中で、`neighbor` の距離を `current` の距離に `1` を足した値に設定してください。
 
 ```js
 ({

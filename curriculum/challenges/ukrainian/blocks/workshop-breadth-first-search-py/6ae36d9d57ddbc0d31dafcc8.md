@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: Крок 10
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+Кожен сусід `current` знаходиться на один ребро далі від `root`, ніж `current`.
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+Всередині вашої `if` інструкції, після виклику `print`, встановіть відстань `neighbor` як відстань `current` плюс `1`.
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+У консолі тепер показано, що вузли `1` і `2` знаходяться на відстані `1` від вузла `0`.
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+Всередині вашої `if` інструкції ви повинні встановити відстань `neighbor` як відстань `current` плюс `1`.
 
 ```js
 ({

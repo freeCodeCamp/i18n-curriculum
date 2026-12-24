@@ -1,13 +1,13 @@
 ---
 id: 6b1bcefbe87dce612528a8cb
-title: What Are List Comprehensions and What Are Some Useful Functions to Work with Lists?
+title: Що таке спискові включення і які корисні функції існують для роботи зі списками?
 challengeType: 19
 dashedName: what-are-list-comprehensions-and-what-are-some-useful-functions-to-work-with-lists
 ---
 
 # --description--
 
-For the past few lessons, you have been getting comfortable working with loops like this:
+Протягом останніх кількох уроків ви звикали працювати з циклами ось так:
 
 ```py
 even_numbers = []
@@ -19,41 +19,41 @@ for num in range(21):
 print(even_numbers)
 ```
 
-This example creates a new empty list called `even_numbers` and loops through a sequence of numbers between `0` and `20`. Inside the loop, there's a condition that checks if the current number has a remainder of `0` when divided by `2`. This is used to determine if the number is even. If the condition is `True`, then the current `num` is appended at the end of the `even_numbers` list. Finally, we print the `even_numbers` list to the console.
+Цей приклад створює новий порожній список з назвою `even_numbers` і проходить циклом по послідовності чисел між `0` та `20`. Всередині циклу є умова, яка перевіряє, чи має поточне число остачу `0` при діленні на `2`. Це використовується, щоб визначити, чи є число парним. Якщо умова `True`, тоді поточне `num` додається в кінець списку `even_numbers`. Нарешті, ми виводимо список `even_numbers` у консоль.
 
-## What Is List Comprehension?
+## Що таке list comprehension?
 
-While this code works, there is a more concise way to write this that uses list comprehension instead. List comprehension allows you to create a new list in a single line by writing a loop directly within square brackets. This makes the code shorter and often easier to read.
+Хоч цей код і працює, існує більш лаконічний спосіб записати те саме, використовуючи list comprehension. List comprehension дозволяє створити новий список в одному рядку, написавши цикл безпосередньо в квадратних дужках. Це робить код коротшим і часто легшим для читання.
 
-The basic syntax of a list comprehension looks like this:
+Базовий синтаксис list comprehension виглядає так:
 
 ```py
 [expression for item in iterable]
 ```
 
-For each item in the iterable, the expression before `for` is evaluated, and the result is added to the new list. Here is an example that creates a list with each number from `0` to `4` multiplied by `2`:
+Для кожного елемента в ітерованому об’єкті обчислюється вираз перед `for`, і результат додається до нового списку. Ось приклад, який створює список, де кожне число від `0` до `4` помножене на `2`:
 
 ```py
 doubled = [num * 2 for num in range(5)]
 print(doubled) # [0, 2, 4, 6, 8]
 ```
 
-## Filtering with a Trailing `if`
+## Фільтрація з кінцевим `if`
 
-Optionally, you can add an `if` condition at the end of a list comprehension. Only the items for which the condition is truthy are added to the new list, while the other items are skipped.
+За бажанням, ви можете додати умову `if` в кінці list comprehension. До нового списку додаються лише ті елементи, для яких умова істинна, інші пропускаються.
 
-Here is the even numbers example from earlier refactored using list comprehension:
+Ось приклад з парними числами, перероблений із використанням list comprehension:
 
 ```py
 even_numbers = [num for num in range(21) if num % 2 == 0]
 print(even_numbers)
 ```
 
-In this refactored example, the `even_numbers` list is created using a single line of code. The list comprehension loops through numbers from `0` to `20`, and includes only those that are divisible by `2`. This approach is more compact and eliminates the need for a separate loop and conditional block.
+У цьому переробленому прикладі список `even_numbers` створюється за допомогою одного рядка коду. List comprehension проходить по числах від `0` до `20` і включає лише ті, що діляться на `2` без остачі. Такий підхід компактніший і усуває потребу в окремому циклі та блоці умови.
 
-## Creating Separate Inner Lists
+## Створення окремих внутрішніх списків
 
-Earlier, you learned that `[[]] * 3` repeats references to one inner list. A comprehension can create a separate inner list on each iteration instead:
+Раніше ви дізналися, що `[[]] * 3` повторює посилання на один внутрішній список. Натомість comprehension може створювати окремий внутрішній список на кожній ітерації:
 
 ```py
 rows = [[] for _ in range(3)]
@@ -63,19 +63,19 @@ rows[0].append('hello')
 print(rows) # [['hello'], [], []]
 ```
 
-The expression `[]` is evaluated on each iteration, so each position refers to a different list. The loop variable is not used in the expression; the range only controls how many lists are created.
+Вираз `[]` обчислюється на кожній ітерації, тому кожна позиція посилається на різний список. Змінна циклу не використовується у виразі; діапазон лише контролює, скільки списків створити.
 
-When a loop variable is not needed, Python developers conventionally name it `_` to signal that its value is intentionally ignored. `_` is still an ordinary variable name.
+Коли змінна циклу не потрібна, розробники Python зазвичай називають її `_`, щоб показати, що її значення навмисно ігнорується. `_` все одно є звичайною назвою змінної.
 
-## Using Conditional Expressions in List Comprehensions
+## Використання умовних виразів у list comprehension
 
-So far, you have used `if` and `else` to write conditional statements. Python also has a conditional expression, which is written in a single line and produces a value. Here is its syntax:
+До цього ви використовували `if` та `else` для написання умовних інструкцій. Python також має умовний вираз, який записується в одному рядку і повертає значення. Ось його синтаксис:
 
 ```py
 value_if_true if condition else value_if_false
 ```
 
-If the condition is truthy, the whole expression evaluates to the value before `if`. Otherwise, it evaluates to the value after `else`. Here is an example:
+Якщо умова істинна, весь вираз обчислюється у значення перед `if`. Інакше він обчислюється у значення після `else`. Ось приклад:
 
 ```py
 num = 7
@@ -83,11 +83,11 @@ label = 'Even' if num % 2 == 0 else 'Odd'
 print(label) # Odd
 ```
 
-Since `7` is not evenly divisible by `2`, the condition is `False`, and `'Odd'` is assigned to `label`.
+Оскільки `7` не ділиться на `2` без остачі, умова є `False`, і до `label` призначається `'Odd'`.
 
-You can use a conditional expression as the expression before `for` in a list comprehension. In that case, it chooses a value for every item in the iterable, so the new list has the same number of items as the original. This is different from a trailing `if`, which can exclude items from the new list.
+Ви можете використовувати умовний вираз як вираз перед `for` у list comprehension. У такому випадку він вибирає значення для кожного елемента ітерованого об’єкта, тому новий список має таку ж кількість елементів, як і оригінал. Це відрізняється від кінцевого `if`, який може виключати елементи з нового списку.
 
-Let's take a look at an example:
+Давайте розглянемо приклад:
 
 ```py
 numbers = [1, 2, 3, 4, 5]
@@ -95,17 +95,17 @@ result = [(num, 'Even') if num % 2 == 0 else (num, 'Odd') for num in numbers]
 print(result)
 ```
 
-In this example, we have a list of numbers and want to create a new list of tuples indicating which numbers are even or odd. In the first part of the list comprehension, we use an `if`/`else` conditional expression to check if the number is evenly divisible by `2`. If so, then the result is a tuple of that number followed by the word `Even`. Otherwise, the result is a tuple with the number followed by the word `Odd`.
+У цьому прикладі у нас є список чисел, і ми хочемо створити новий список кортежів, які вказують, які числа парні, а які непарні. У першій частині спискового включення ми використовуємо умовний вираз `if`/`else`, щоб перевірити, чи число ділиться на `2` без остачі. Якщо так, результатом є кортеж із цього числа, за яким слідує слово `Even`. Інакше результатом є кортеж із числа, за яким слідує слово `Odd`.
 
-Here is what the result looks like printed in the console:
+Ось як виглядає результат, виведений у консоль:
 
 ```py
 [(1, 'Odd'), (2, 'Even'), (3, 'Odd'), (4, 'Even'), (5, 'Odd')]
 ```
 
-## Filtering Lists with `filter()`
+## Фільтрація списків за допомогою `filter()`
 
-Another way to create a list starting from an existing iterable is the `filter()` function. Here is an example of creating a new list of just words longer than four characters:
+Ще один спосіб створити список на основі існуючого ітерованого об’єкта — це функція `filter()`. Ось приклад створення нового списку лише зі словами довжиною більше чотирьох символів:
 
 ```py
 words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
@@ -117,11 +117,11 @@ long_words = list(filter(is_long_word, words))
 print(long_words) # ['mountain', 'river', 'cloud']
 ```
 
-The `filter()` function is used to select elements from an iterable that meet a specific condition. The `filter()` function accepts a function and an iterable for its arguments. In this example, we are passing in an `is_long_word` function into the `filter()` function to check if the number of characters in the current word is greater than `4`. `is_long_word` is written without parentheses because you are passing the function itself, not calling it. The `filter()` function calls `is_long_word` on each word for you. Like `zip()`, the `filter()` function returns an iterator, which gives only the words that meet the condition. The `list()` function collects those words into a new list, which is assigned to the `long_words` variable.
+Функція `filter()` використовується для вибору елементів з ітерованого об’єкта, які відповідають певній умові. Функція `filter()` приймає функцію та ітерований об’єкт як аргументи. У цьому прикладі ми передаємо функцію `is_long_word` у `filter()`, щоб перевірити, чи кількість символів у поточному слові більша за `4`. `is_long_word` записана без круглих дужок, бо ви передаєте саму функцію, а не викликаєте її. Функція `filter()` викликає `is_long_word` для кожного слова. Як і `zip()`, `filter()` повертає ітератор, який дає лише слова, що відповідають умові. Функція `list()` збирає ці слова в новий список, який призначається змінній `long_words`.
 
-## Transforming Lists with `map()`
+## Трансформація списків за допомогою `map()`
 
-Aside from the `filter()` function, there are a few more functions that are helpful when working with lists. Another function to be aware of is the `map()` function, which takes an iterable and applies a function to each of its elements. Here is an example of using the `map()` function to convert a list of temperatures from Celsius to Fahrenheit:
+Окрім функції `filter()`, є ще кілька функцій, які корисні при роботі зі списками. Ще одна функція, про яку варто знати, — це функція `map()`, яка приймає ітерований об’єкт і застосовує функцію до кожного його елемента. Ось приклад використання функції `map()` для перетворення списку температур із Цельсія у Фаренгейти:
 
 ```py
 celsius = [0, 10, 20, 30, 40]
@@ -133,11 +133,11 @@ fahrenheit = list(map(to_fahrenheit, celsius))
 print(fahrenheit) # [32.0, 50.0, 68.0, 86.0, 104.0]
 ```
 
-Just like the `filter()` function, `map()` accepts a function and an iterable for its arguments. The `to_fahrenheit` function takes a temperature and converts it from Celsius to Fahrenheit. Again, `to_fahrenheit` is passed without parentheses, and `map()` calls it on each temperature in the `celsius` list. The `map()` function also returns an iterator, this time of the converted values, so `list()` is used again to collect them into a list.
+Так само, як і `filter()`, `map()` приймає функцію та ітерований об’єкт як аргументи. Функція `to_fahrenheit` приймає температуру і конвертує її з Цельсія у Фаренгейт. Знову ж таки, `to_fahrenheit` передається без круглих дужок, і `map()` викликає її для кожної температури у списку `celsius`. Функція `map()` також повертає ітератор, цього разу з конвертованими значеннями, тому `list()` знову використовується для збору їх у список.
 
-## Adding Up Values with `sum()`
+## Підсумовування значень за допомогою `sum()`
 
-The last function we will look at is the `sum()` function. This function is used to get the sum from an iterable like a list or tuple. Here is an example of using the `sum()` function:
+Остання функція, яку ми розглянемо, — це функція `sum()`. Ця функція використовується для отримання суми з ітерованого об’єкта, наприклад списку або кортежу. Ось приклад використання функції `sum()`:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -145,7 +145,7 @@ total = sum(numbers)
 print(total) # Result: 50
 ```
 
-You can also pass in an optional `start` argument which sets the initial value for the summation. Here is an updated example using the `start` argument as a positional argument:
+Ви також можете передати необов’язковий аргумент `start`, який встановлює ініціальне значення для сумування. Ось оновлений приклад із використанням аргументу `start` як позиційного аргументу:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -153,7 +153,7 @@ total = sum(numbers, 10) # positional argument
 print(total) # 60
 ```
 
-You can also choose to use the `start` argument as a keyword argument like this instead:
+Ви також можете вибрати використання аргументу `start` як ключового слова ось так:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -161,15 +161,15 @@ total = sum(numbers, start=10) # keyword argument
 print(total) # 60
 ```
 
-Both versions will produce the same result, but the keyword argument is a little more explicit.
+Обидві версії дадуть однаковий результат, але ключовий аргумент є трохи більш явним.
 
-List comprehension as well as other functions like `map()`, `filter()`, and `sum()` might seem a little confusing at first. But with enough practice and time, you will start to feel more comfortable using them in your Python programs.
+List comprehension, а також інші функції, як `map()`, `filter()` і `sum()`, можуть спочатку здатися трохи заплутаними. Але з достатньою практикою і часом ви почнете почуватися впевненіше, використовуючи їх у своїх програмах на Python.
 
 # --questions--
 
 ## --text--
 
-Which of the following is the correct way to use list comprehension?
+Який із наведених варіантів є правильним способом використання list comprehension?
 
 ## --answers--
 
@@ -179,7 +179,7 @@ Which of the following is the correct way to use list comprehension?
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Перегляньте початок уроку для відповіді.
 
 ---
 
@@ -195,7 +195,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Перегляньте початок уроку для відповіді.
 
 ---
 
@@ -205,7 +205,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Перегляньте початок уроку для відповіді.
 
 ## --video-solution--
 
@@ -213,7 +213,7 @@ Review the beginning of the lesson for the answer.
 
 ## --text--
 
-Which of the following functions takes an iterable and applies a function to each of its elements?
+Яка з наведених функцій приймає ітерований об’єкт і застосовує функцію до кожного його елемента?
 
 ## --answers--
 
@@ -221,7 +221,7 @@ Which of the following functions takes an iterable and applies a function to eac
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Подумайте про функцію, яка «спроєктовує» перетворення на кожен елемент списку по черзі.
 
 ---
 
@@ -233,7 +233,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Подумайте про функцію, яка «спроєктовує» перетворення на кожен елемент списку по черзі.
 
 ---
 
@@ -241,7 +241,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Подумайте про функцію, яка «спроєктовує» перетворення на кожен елемент списку по черзі.
 
 ## --video-solution--
 
@@ -249,7 +249,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ## --text--
 
-What will be printed to the console?
+Що буде виведено в консоль?
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -267,7 +267,7 @@ print(total) # ?
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Повторіть кінець уроку, щоб знайти відповідь.
 
 ---
 
@@ -275,7 +275,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Повторіть кінець уроку, щоб знайти відповідь.
 
 ---
 
@@ -283,7 +283,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Повторіть кінець уроку, щоб знайти відповідь.
 
 ## --video-solution--
 

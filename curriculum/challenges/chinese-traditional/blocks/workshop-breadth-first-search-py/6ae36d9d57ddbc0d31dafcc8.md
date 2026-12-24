@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: 第 10 步
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+`current` 的每個鄰居距離 `root` 比 `current` 多一條邊。
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+在你的 `if` 述語中，於 `print` 呼叫之後，將 `neighbor` 的距離設為 `current` 的距離加上 `1`。
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+主控台現在顯示節點 `1` 和 `2` 與節點 `0` 的距離是 `1`。
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+在你的 `if` 述語內，應該將 `neighbor` 的距離設為 `current` 的距離加上 `1`。
 
 ```js
 ({

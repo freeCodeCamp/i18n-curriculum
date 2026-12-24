@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "页面未找到",
-    "not-found": "404 未找到：",
-    "heres-a-quote": "我们找不到你要找的内容，但这里有一句名言："
-  },
   "buttons": {
     "logged-in-cta-btn": "开始学习（免费）",
     "get-started": "开始学习",
@@ -20,6 +15,7 @@
     "view-cert-title": "查看 {{certTitle}}",
     "show-cert": "显示证书",
     "claim-cert": "领取证书",
+    "claiming-unavailable": "无法领取",
     "save-progress": "保存进度",
     "save-portfolio": "保存此作品集项",
     "remove-portfolio": "移除此作品集项",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "专业西班牙语学习：",
     "learn-chinese-heading": "专业中文学习：",
     "professional-certs-heading": "专业认证：",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "更多学习方式：",
     "legacy-curriculum-heading": "我们的存档课程：",
     "next-heading": "试用我们的测试版课程：",
     "upcoming-heading": "即将推出的课程：",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "freeCodeCamp 真的是免费的吗？",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "是的。freeCodeCamp 的每个方面都是 100% 免费的。课程、项目、考试，甚至证书。"
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "如何获得免费可验证认证？",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "通过认证考试后即可领取你的证书。"
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "要查看我们持有的你的账户数据，请点击下面的“下载你的数据”按钮",
     "disabled": "如果设置为私密，你的认证将被禁用。",
     "private-name": "如果设置为私密，你的名字将不会出现在认证上。",
+    "cert-claiming-unavailable": "我们正在准备新的考试，目前大多数证书无法领取。你已获得的证书仍然属于你。",
     "claim-legacy": "一旦你获得以下 freeCodeCamp 认证，你就可以申请 {{cert}}：",
     "for": "{{username}} 的设置",
     "profile-note": "你可以前往<0>你的个人资料</0>更新个人信息。",
@@ -368,6 +365,7 @@
       "reset-item-1": "你完成的每个步骤/挑战的进度（所有已完成的挑战将丢失）",
       "reset-item-2": "任何保存的代码，包括部分完成的挑战和认证项目代码",
       "reset-item-3": "所有已完成并领取的认证",
+      "reset-item-xp": "你的经验值和等级",
       "reset-p2": "你将被重置到注册的第一天。",
       "reset-p3": "即使你改变主意，我们也无法为你恢复任何数据。",
       "nevermind-2": "算了，我不想删除所有进度",
@@ -522,9 +520,15 @@
     "skip-to-content": "跳转到内容",
     "welcome-1": "欢迎回来，{{name}}。",
     "welcome-2": "欢迎来到 freeCodeCamp.org",
+    "xp-total": "{{xp}} 经验值",
+    "level": "等级 {{level}}",
+    "next-level": "下一级：{{xp}} 经验值",
+    "xp-earned": "+{{xp}} 经验值",
+    "level-up": "达到等级 {{level}}！",
     "start-at-beginning": "如果你是编程新手，我们建议你<0>从头开始</0>。",
     "happy-coding": "祝你编程愉快！",
     "upcoming-lessons": "即将到来的课程",
+    "register-for-exams": "在此注册认证考试：<0>https://exams.freecodecamp.org/</0>",
     "learn": "学习",
     "add-subtitles": "帮助改进或添加字幕",
     "wrong-answer": "抱歉，答案不正确。再试一次？",
@@ -591,6 +595,7 @@
     "reset-warn-2": "此操作不可撤销。",
     "reset-progress-heading": "重置 {{label}} 的进度",
     "reset-progress-description": "这将永久删除并重置“{{label}}”部分。你在每个步骤/挑战中的进度，包括任何储存的代码，将永久丢失。",
+    "reset-progress-xp": "你也将失去从中获得的经验值。",
     "reset-progress-warning": "即使你改变主意，我们也无法为你恢复任何内容。",
     "reset-progress-nevermind": "算了，我不想重置进度",
     "reset-progress-confirm": "重置我的进度。我明白此操作不可撤销",
@@ -798,7 +803,7 @@
       "practice": "练习",
       "video": "视频"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "可选考试准备项目：{{title}}",
     "archive": {
       "title": "归档课程",
       "content-not-updated": "本部分内容不再更新，但仍可供你进一步学习。我们建议你尝试<0>我们当前的课程</0>。"
@@ -980,6 +985,11 @@
     "what": "你想举报什么？",
     "submit": "提交举报"
   },
+  "404": {
+    "page-not-found": "页面未找到",
+    "not-found": "404 未找到：",
+    "heres-a-quote": "我们找不到你要找的内容，但这里有一句名言："
+  },
   "search": {
     "label": "查找",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "欢迎使用你的全新 freeCodeCamp 账户。让我们开始吧。",
     "duplicate-account-warning": "如果你是想登录已有账户而不是创建此账户，<0>点击这里删除此账户</0>并尝试另一个电子邮件地址。",
     "quincy": "—— Quincy Larson，freeCodeCamp.org 创始教师",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "每周五我会发送一封包含有用教程、文章和关于编程与计算机科学资源的邮件。我会发送给大约 600 万人。你也想收到吗？",
     "update-email-1": "更新你的电子邮件地址",
     "update-email-2": "在这里更新你的电子邮件地址：",
     "email": "电子邮件",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "无法从你选择的提供者获取电子邮件。请尝试其他提供者或使用“用电子邮件继续”选项。",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "你的登录提供商尚未验证你的邮箱。请通过提供商验证，或使用“用邮箱继续”选项。",
     "really-weird": "发生了非常奇怪的情况，如果再次发生，请考虑在 https://github.com/freeCodeCamp/freeCodeCamp/issues/new 提交问题",
     "generic-error": "出现问题。请稍后重试，或如果错误持续，请联系 support@freecodecamp.org。",
     "went-wrong": "出现问题，请检查后重试",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "看起来你还没有完成必要的步骤。请完成所需的项目以领取 {{name}} 证书。",
     "already-claimed": "看起来你已经领取了 {{name}} 证书。",
     "cert-claim-success": "@{{username}}，你已成功领取 {{name}} 证书！freeCodeCamp.org 团队祝贺你！",
+    "cert-claiming-unavailable": "证书领取当前不可用。",
     "wrong-name": "验证 {{name}} 时出现问题，请重试。如果错误持续，请发送消息至 support@freeCodeCamp.org 寻求帮助。",
     "error-claiming": "领取 {{certName}} 时出错。",
     "username-not-found": "未找到用户名为 \"{{username}}\" 的用户。",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "RAG 和 MCP 基础学习",
       "introduction-to-precalculus": "预备微积分入门",
       "learn-oop-with-python": "Python 面向对象编程学习",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "开发者 A2 英语",
+      "a2-english-for-developers-cert": "开发者 A2 英语认证",
+      "b1-english-for-developers": "开发者 B1 英语",
+      "b1-english-for-developers-cert": "开发者 B1 英语认证",
       "responsive-web-design-v9": "响应式网页设计",
       "responsive-web-design-v9-cert": "响应式网页设计认证",
       "javascript-v9": "JavaScript",
