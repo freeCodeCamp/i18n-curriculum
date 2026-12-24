@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: Passo 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+O console mostra todos os nós do grafo, mas apenas aqueles com valor `1` são vizinhos de `current`.
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Substitua a chamada `print` dentro do seu `for` loop por uma declaração `if` que verifica se `is_connected` é truthy. Dentro dela, imprima a string `Neighbor:` seguida de um espaço e do valor de `neighbor`.
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+Você não deve ter `print(neighbor, is_connected)` no seu código.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+Você deve ter uma declaração `if` dentro do seu `for` loop que verifica se `is_connected` é truthy.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Dentro da sua declaração `if`, você deve imprimir a string `Neighbor:` seguida de um espaço e do valor de `neighbor`.
 
 ```js
 ({

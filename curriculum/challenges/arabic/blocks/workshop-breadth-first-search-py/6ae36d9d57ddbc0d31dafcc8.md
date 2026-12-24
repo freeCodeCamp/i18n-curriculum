@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: الخطوة 10
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+كل جار من `current` يبعد بمقدار حافة واحدة أكثر من `root` مقارنة بـ `current`.
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+داخل جملة `if`، بعد استدعاء `print`، عرّف المسافة لـ `neighbor` لتساوي مسافة `current` زائد `1`.
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+تعرض وحدة التحكم الآن أن العقدتين `1` و `2` تبعدان مسافة `1` عن العقدة `0`.
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+داخل جملة `if`، يجب أن تعرّف المسافة لـ `neighbor` لتساوي مسافة `current` زائد `1`.
 
 ```js
 ({

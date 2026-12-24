@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9f25f24e4ccfebf88c
-title: Step 12
+title: Крок 12
 challengeType: 20
 dashedName: step-12
 ---
 
 # --description--
 
-Now the neighbors of `current` need to be visited too. Inside your `if` statement, after setting the distance of `neighbor`, add `neighbor` to the end of `queue`.
+Тепер потрібно відвідати також сусідів `current`. Усередині вашої `if` інструкції, після встановлення відстані для `neighbor`, додайте `neighbor` у кінець `queue`.
 
-The console shows the whole search: the nodes are visited level by level, and node `3` is reached from node `1`, so it is skipped when node `2` is visited. Node `5` is never visited, so its distance stays `inf`.
+Консоль показує весь пошук: вузли відвідуються рівень за рівнем, і вузол `3` досягається з вузла `1`, тому його пропускають, коли відвідують вузол `2`. Вузол `5` ніколи не відвідується, тому його відстань залишається `inf`.
 
 # --hints--
 
-Inside your `if` statement, you should append `neighbor` to `queue`.
+Усередині вашої `if` інструкції слід додати `neighbor` до `queue`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ Inside your `if` statement, you should append `neighbor` to `queue`.
 })
 ```
 
-`bfs(graph, 0)` should return `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
+`bfs(graph, 0)` має повернути `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
 
 ```js
 ({

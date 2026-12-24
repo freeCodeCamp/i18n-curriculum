@@ -1,124 +1,124 @@
 ---
 id: 69dd63d1dcdeccb7b39ba4c3
-title: Build a Proofreading Tool
+title: Construir uma ferramenta de revisar texto
 challengeType: 26
 dashedName: build-a-proofreading-tool
 ---
 
 # --description--
 
-In this lab, you will build a proofreading tool that analyzes arrays of words for palindromes and repeated phrases.
+Neste laboratório, você vai construir uma ferramenta de revisar texto que analisa arrays de palavras para palíndromos e frases repetidas.
 
-A palindrome is a word that reads the same forwards and backwards. For example, `"racecar"` and `"level"` are palindromes, but `"hello"` is not.
+Um palíndromo é uma palavra que se lê igual da frente para trás e de trás para frente. Por exemplo, `"racecar"` e `"level"` são palíndromos, mas `"hello"` não é.
 
-A phrase is a sequence of consecutive words. For example, in `["the", "cat", "sat", "the", "cat"]`, the phrase `"the cat"` (a sequence of 2 words) appears at positions 0 and 3.
+Uma frase é uma sequência de palavras consecutivas. Por exemplo, em `["the", "cat", "sat", "the", "cat"]`, a frase `"the cat"` (uma sequência de 2 palavras) aparece nas posições 0 e 3.
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**Objetivo:** Cumprir as user stories abaixo e fazer todos os testes passarem para completar o laboratório.
 
-**User Stories:**
+**Histórias de Usuário:**
 
-1. You should define a function named `isPalindrome` that takes a `word` string as its argument. It should return `true` if the word reads the same forwards and backwards (case-insensitive), and `false` otherwise.
+1. Você deve definir uma função chamada `isPalindrome` que recebe uma string `word` como argumento. Ela deve retornar `true` se a palavra for um palíndromo (ignorando maiúsculas e minúsculas) e `false` caso contrário.
 
-2. You should define a function named `findPalindromeBreaks` that takes a `words` array as its argument. It should return an array of indices of words that are not palindromes. It should return an empty array if the input is empty.
+2. Você deve definir uma função chamada `findPalindromeBreaks` que recebe um array `words` como argumento. Ela deve retornar um array com os índices das palavras que não são palíndromos. Deve retornar um array vazio se a entrada estiver vazia.
 
-3. You should define a function named `findRepeatedPhrases` that takes a `words` array and a `phraseLength` number as arguments. It should return an array of all start indices where a sequence of `phraseLength` consecutive words appears more than once in the array — including the index of the first occurrence. It should return an empty array if `phraseLength` is greater than or equal to the length of `words`. Overlapping sequences should also be counted.
+3. Você deve definir uma função chamada `findRepeatedPhrases` que recebe um array `words` e um número `phraseLength` como argumentos. Ela deve retornar um array com todos os índices iniciais onde uma sequência de `phraseLength` palavras consecutivas aparece mais de uma vez no array — incluindo o índice da primeira ocorrência. Deve retornar um array vazio se `phraseLength` for maior ou igual ao comprimento de `words`. Sequências sobrepostas também devem ser contadas.
 
-4. You should define a function named `analyzeTexts` that takes a `texts` array and a `phraseLength` number as arguments. It should process each element of `texts` (each an array of words) and return an array of objects, each with `repeatedPhrases` and `palindromeBreaks` properties. It should return an empty array if `texts` is empty.
+4. Você deve definir uma função chamada `analyzeTexts` que recebe um array `texts` e um número `phraseLength` como argumentos. Ela deve processar cada elemento de `texts` (cada um um array de palavras) e retornar um array de objetos, cada um com as propriedades `repeatedPhrases` e `palindromeBreaks`. Deve retornar um array vazio se `texts` estiver vazio.
 
 # --hints--
 
-`isPalindrome` should be a function.
+`isPalindrome` deve ser uma função.
 
 ```js
 assert.isFunction(isPalindrome);
 ```
 
-`isPalindrome` should return `true` for a palindrome.
+`isPalindrome` deve retornar `true` para um palíndromo.
 
 ```js
 assert.isTrue(isPalindrome("racecar"));
 assert.isTrue(isPalindrome("a"));
 ```
 
-`isPalindrome` should return `true` regardless of case.
+`isPalindrome` deve retornar `true` independentemente de maiúsculas ou minúsculas.
 
 ```js
 assert.isTrue(isPalindrome("Level"));
 ```
 
-`isPalindrome` should return `false` for a non-palindrome.
+`isPalindrome` deve retornar `false` para uma palavra que não é palíndromo.
 
 ```js
 assert.isFalse(isPalindrome("hello"));
 ```
 
-`findPalindromeBreaks` should be a function.
+`findPalindromeBreaks` deve ser uma função.
 
 ```js
 assert.isFunction(findPalindromeBreaks);
 ```
 
-`findPalindromeBreaks` should return an empty array for empty input.
+`findPalindromeBreaks` deve retornar um array vazio para entrada vazia.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks([]), []);
 ```
 
-`findPalindromeBreaks` should return the indices of non-palindromes.
+`findPalindromeBreaks` deve retornar os índices das palavras que não são palíndromos.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "hello", "level"]), [1]);
 ```
 
-`findPalindromeBreaks` should return an empty array when all words are palindromes.
+`findPalindromeBreaks` deve retornar um array vazio quando todas as palavras forem palíndromos.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "level", "aba"]), []);
 ```
 
-`findRepeatedPhrases` should be a function.
+`findRepeatedPhrases` deve ser uma função.
 
 ```js
 assert.isFunction(findRepeatedPhrases);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than or equal to the length of `words`.
+`findRepeatedPhrases` deve retornar um array vazio quando `phraseLength` for maior ou igual ao comprimento de `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat"], 2), []);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than the length of `words`.
+`findRepeatedPhrases` deve retornar um array vazio quando `phraseLength` for maior que o comprimento de `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the"], 2), []);
 ```
 
-`findRepeatedPhrases` should return all start indices where the phrase repeats, including the first occurrence.
+`findRepeatedPhrases` deve retornar todos os índices iniciais onde a frase se repete, incluindo a primeira ocorrência.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat", "sat", "the", "cat"], 2), [0, 3]);
 ```
 
-`findRepeatedPhrases` should return all start indices for overlapping repeated phrases.
+`findRepeatedPhrases` deve retornar todos os índices iniciais para frases repetidas sobrepostas.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["ba", "ba", "ba"], 2), [0, 1]);
 ```
 
-`analyzeTexts` should be a function.
+`analyzeTexts` deve ser uma função.
 
 ```js
 assert.isFunction(analyzeTexts);
 ```
 
-`analyzeTexts` should return an empty array for empty input.
+`analyzeTexts` deve retornar um array vazio para entrada vazia.
 
 ```js
 assert.sameDeepOrderedMembers(analyzeTexts([], 2), []);
 ```
 
-`analyzeTexts` result objects should have `repeatedPhrases` and `palindromeBreaks` properties.
+`analyzeTexts` objetos de resultado devem ter as propriedades `repeatedPhrases` e `palindromeBreaks`.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"]], 2);
@@ -126,7 +126,7 @@ assert.property(result[0], "repeatedPhrases");
 assert.property(result[0], "palindromeBreaks");
 ```
 
-`analyzeTexts` should correctly aggregate results for each text.
+`analyzeTexts` deve agregar corretamente os resultados para cada texto.
 
 ```js
 const result = analyzeTexts([["racecar", "hello", "level", "hello"]], 1);
@@ -134,7 +134,7 @@ assert.sameDeepOrderedMembers(result[0].repeatedPhrases, [1, 3]);
 assert.sameDeepOrderedMembers(result[0].palindromeBreaks, [1, 3]);
 ```
 
-`analyzeTexts` should process multiple texts and return a result for each.
+`analyzeTexts` deve processar múltiplos textos e retornar um resultado para cada um.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"], ["level", "world", "level"]], 1);

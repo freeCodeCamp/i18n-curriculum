@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "Сторінку не знайдено",
-    "not-found": "404 Не знайдено:",
-    "heres-a-quote": "Ми не змогли знайти те, що ви шукали, але ось цитата:"
-  },
   "buttons": {
     "logged-in-cta-btn": "Почати (безкоштовно)",
     "get-started": "Почати",
@@ -20,6 +15,7 @@
     "view-cert-title": "Переглянути {{certTitle}}",
     "show-cert": "Показати сертифікацію",
     "claim-cert": "Отримати сертифікацію",
+    "claiming-unavailable": "Отримання недоступне",
     "save-progress": "Зберегти прогрес",
     "save-portfolio": "Зберегти цей елемент портфоліо",
     "remove-portfolio": "Видалити цей елемент портфоліо",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "Вивчайте професійну іспанську:",
     "learn-chinese-heading": "Вивчайте професійну китайську:",
     "professional-certs-heading": "Професійні сертифікації:",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "Інші способи навчання:",
     "legacy-curriculum-heading": "Наші архівні курси:",
     "next-heading": "Спробуйте нашу бета-навчальну програму:",
     "upcoming-heading": "Майбутні навчальні програми:",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "Чи справді freeCodeCamp безкоштовний?",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "Так. Кожен аспект freeCodeCamp на 100% безкоштовний. Курси, проєкти, екзамени та навіть сертифікації."
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "Як отримати безкоштовні верифіковані сертифікати?",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "Складіть екзамен для сертифікації, щоб отримати свою сертифікацію."
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "Щоб побачити, які дані ми зберігаємо про ваш акаунт, натисніть кнопку «Скачати ваші дані» нижче",
     "disabled": "Ваші сертифікати будуть вимкнені, якщо встановити їх приватними.",
     "private-name": "Ваше ім’я не відображатиметься на сертифікатах, якщо встановити це приватним.",
+    "cert-claiming-unavailable": "Наразі більшість сертифікацій не можна отримати, поки ми готуємо нові екзамени. Всі сертифікації, які ви вже отримали, залишаються вашими.",
     "claim-legacy": "Після отримання наступних сертифікацій freeCodeCamp ви зможете отримати {{cert}}:",
     "for": "Налаштування для {{username}}",
     "profile-note": "Ви можете перейти до <0>свого профілю</0>, щоб оновити особисту інформацію.",
@@ -368,6 +365,7 @@
       "reset-item-1": "Ваш прогрес у кожному кроці/завданні (усі виконані завдання буде втрачено)",
       "reset-item-2": "Увесь збережений код, включно з частково виконаними завданнями та кодом сертифікаційних проєктів",
       "reset-item-3": "Усі завершені та отримані сертифікації",
+      "reset-item-xp": "Ваші XP і рівень",
       "reset-p2": "Ви фактично повернетесь до першого дня реєстрації.",
       "reset-p3": "Ми не зможемо відновити їх для вас пізніше, навіть якщо ви передумаєте.",
       "nevermind-2": "Ні, я не хочу видаляти весь свій прогрес",
@@ -522,9 +520,15 @@
     "skip-to-content": "Перейти до вмісту",
     "welcome-1": "Ласкаво просимо назад, {{name}}.",
     "welcome-2": "Ласкаво просимо на freeCodeCamp.org",
+    "xp-total": "{{xp}} XP",
+    "level": "Рівень {{level}}",
+    "next-level": "Наступний рівень: {{xp}} XP",
+    "xp-earned": "+{{xp}} XP",
+    "level-up": "Досягнуто рівень {{level}}!",
     "start-at-beginning": "Якщо ви новачок у програмуванні, радимо <0>почати з початку</0>.",
     "happy-coding": "Щасливого кодування!",
     "upcoming-lessons": "Наступні уроки",
+    "register-for-exams": "Зареєструйтеся на екзамени для сертифікації за адресою: <0>https://exams.freecodecamp.org/</0>",
     "learn": "Вивчати",
     "add-subtitles": "Допоможіть покращити або додати субтитри",
     "wrong-answer": "Вибачте, це неправильна відповідь. Спробуйте ще раз?",
@@ -591,6 +595,7 @@
     "reset-warn-2": "Це не можна скасувати.",
     "reset-progress-heading": "Скинути прогрес для {{label}}",
     "reset-progress-description": "Це назавжди видалить і скине розділ «{{label}}». Ваш прогрес у кожному кроці/завданні, включно з будь-яким збереженим кодом, буде втрачено назавжди.",
+    "reset-progress-xp": "Ви також втратите XP, отримані за це.",
     "reset-progress-warning": "Ми не зможемо відновити це пізніше, навіть якщо ви передумаєте.",
     "reset-progress-nevermind": "Нічого, я не хочу скидати свій прогрес",
     "reset-progress-confirm": "Скинути мій прогрес. Я розумію, що це не можна скасувати",
@@ -798,7 +803,7 @@
       "practice": "Практика",
       "video": "Відео"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "Опційний проєкт для підготовки до екзамену: {{title}}",
     "archive": {
       "title": "Архівні навчальні матеріали",
       "content-not-updated": "Вміст цього розділу не оновлюється, але все ще доступний для вашого подальшого навчання. Рекомендуємо спробувати <0>нашу поточну навчальну програму</0>."
@@ -980,6 +985,11 @@
     "what": "Що ви хочете повідомити?",
     "submit": "Відправити звіт"
   },
+  "404": {
+    "page-not-found": "Сторінку не знайдено",
+    "not-found": "404 Не знайдено:",
+    "heres-a-quote": "Ми не змогли знайти те, що ви шукали, але ось цитата:"
+  },
   "search": {
     "label": "Пошук",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "Ласкаво просимо у ваш новий акаунт freeCodeCamp. Почнемо.",
     "duplicate-account-warning": "Якщо ви хотіли увійти в існуючий акаунт замість створення цього, <0>натисніть тут, щоб видалити цей акаунт</0> і спробуйте іншу адресу е-пошти.",
     "quincy": "- Квінсі Ларсон, викладач і засновник freeCodeCamp.org",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "Щоп’ятниці я надсилаю е-поштою корисні підручники, статті та ресурси з програмування та інформатики. Ці листи отримують близько 6 мільйонів людей. Хочете, щоб я надсилав їх і вам?",
     "update-email-1": "Оновіть свою адресу е-пошти",
     "update-email-2": "Оновіть свою адресу е-пошти тут:",
     "email": "Е-пошта",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "Не вдалося отримати е-пошту від обраного провайдера. Спробуйте іншого провайдера або скористайтеся опцією «Продовжити з е-поштою».",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "Ваш постачальник входу не підтвердив вашу е-пошту. Будь ласка, підтвердіть її у свого постачальника або скористайтеся опцією «Продовжити з е-поштою».",
     "really-weird": "Сталася дуже дивна помилка. Якщо вона повториться, будь ласка, створіть проблему на https://github.com/freeCodeCamp/freeCodeCamp/issues/new",
     "generic-error": "Сталася помилка. Спробуйте ще раз за кілька хвилин або зверніться на support@freecodecamp.org, якщо помилка повторюється.",
     "went-wrong": "Сталася помилка, будь ласка, перевірте і спробуйте ще раз.",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "Схоже, ви не завершили необхідні кроки. Будь ласка, завершіть потрібні проєкти, щоб отримати сертифікацію {{name}}.",
     "already-claimed": "Схоже, ви вже отримали сертифікацію {{name}}.",
     "cert-claim-success": "@{{username}}, ви успішно отримали сертифікацію {{name}}! Вітаємо від імені команди freeCodeCamp.org!",
+    "cert-claiming-unavailable": "Отримання сертифікації наразі недоступне.",
     "wrong-name": "Сталася помилка під час перевірки {{name}}, будь ласка, спробуйте ще раз. Якщо помилка повторюється, напишіть на support@freeCodeCamp.org для допомоги.",
     "error-claiming": "Помилка під час отримання {{certName}}.",
     "username-not-found": "Ми не змогли знайти користувача з ім’ям \"{{username}}\".",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "Вивчення основ RAG і MCP",
       "introduction-to-precalculus": "Вступ до передкалькуляції",
       "learn-oop-with-python": "Вивчення ООП з Python",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "А2 англійська для розробників",
+      "a2-english-for-developers-cert": "Сертифікація А2 англійської для розробників",
+      "b1-english-for-developers": "В1 англійська для розробників",
+      "b1-english-for-developers-cert": "Сертифікація В1 англійської для розробників",
       "responsive-web-design-v9": "Адаптивний вебдизайн",
       "responsive-web-design-v9-cert": "Сертифікація з адаптивного вебдизайну",
       "javascript-v9": "JavaScript",

@@ -1,21 +1,21 @@
 ---
 id: 6b1bcb90d6bca34cdf6bc7b9
-title: Linear Data Structures Review
+title: Повторення лінійних структур даних
 challengeType: 31
 dashedName: review-linear-data-structures
 ---
 
 # --description--
 
-## Arrays
+## Масиви
 
-- **Static Arrays**: Have a fixed size determined at initialization. Elements are stored in adjacent memory locations, which makes access very efficient. Their size cannot be changed while the program is running.
+- **Статичні масиви**: мають фіксований розмір, визначений під час ініціалізації. Елементи зберігаються у суміжних ділянках пам’яті, що робить доступ дуже ефективним. Їхній розмір не можна змінити під час виконання програми.
 
-- **Dynamic Arrays**: Can grow or shrink automatically while the program is running. When the array is full, its elements are copied into a new, larger array. The new size is chosen so that these expensive copies happen less frequently.
+- **Динамічні масиви**: можуть автоматично збільшуватися або зменшуватися під час виконання програми. Коли масив заповнений, його елементи копіюють у новий, більший масив. Новий розмір обирають так, щоб ці дорогі копіювання траплялися рідше.
 
-- **Static Arrays in Python**: Python does not include traditional static arrays as built-in data structures. Other languages, like Java, do support them.
+- **Статичні масиви в Python**: Python не включає традиційні статичні масиви як вбудовані структури даних. Інші мови, як-от Java, підтримують їх.
 
-### Python Lists (Dynamic Arrays)
+### Списки Python (динамічні масиви)
 
 ```python
 numbers = [3, 4, 5, 6]
@@ -35,24 +35,24 @@ numbers.pop(2)  # Remove at specific index
 numbers.pop()   # Remove last element
 ```
 
-### Time Complexities for Dynamic Arrays
+### Часові складності для динамічних масивів
 
-- **Access**: O(1)
-- **Insert at end**: O(1) if there is space available, O(n) when resizing is needed
-- **Insert in middle**: O(n) because the elements after it need to be relocated
+- **Доступ**: O(1)
+- **Вставка в кінець**: O(1), якщо є вільне місце, O(n), коли потрібне змінення розміру
+- **Вставка посередині**: O(n), бо елементи після неї потрібно перемістити
 
-### Choosing Between Static and Dynamic Arrays
+### Вибір між статичними та динамічними масивами
 
-- **Static Arrays**: When you know the number of elements in advance and need to access them frequently.
-- **Dynamic Arrays**: When the number of elements is unknown or changes over time, or when you will be frequently inserting and deleting elements.
+- **Статичні масиви**: коли ви знаєте кількість елементів наперед і часто до них звертаєтеся.
+- **Динамічні масиви**: коли кількість елементів невідома або змінюється з часом, або коли ви часто вставляєте та видаляєте елементи.
 
-## Stacks
+## Стек
 
-- **Stacks**: Last-In, First-Out (LIFO) data structure. Stacks have two ends, top and bottom. Elements are added and removed from the top only.
+- **Стек**: структура даних типу останній прийшов — перший вийшов (LIFO). Стек має два кінці: верх і низ. Елементи додають і видаляють лише з верху.
 
-- **Push Operation**: Adding an element to the top of the stack. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **Операція push**: додавання елемента на вершину стеку. При використанні списку Python це займає O(1), якщо є вільне місце, або O(n), коли потрібне змінення розміру.
 
-- **Pop Operation**: Removing an element from the top of the stack. Time complexity: O(1). Space complexity: O(1).
+- **Операція pop**: видалення елемента з вершини стеку. Часова складність: O(1). Просторова складність: O(1).
 
 ```python
 # Using a Python list as a stack, where the end of the list is the top
@@ -67,13 +67,13 @@ stack.append(3)
 top_element = stack.pop()  # Returns 3
 ```
 
-## Queues
+## Черги
 
-- **Queues**: First-In, First-Out (FIFO) data structure. Queues have two ends, front and back. Elements are added to the back and removed from the front.
+- **Черги**: структура даних типу перший прийшов — перший вийшов (FIFO). Черги мають два кінці: перед і зад. Елементи додають у задню частину і видаляють із передньої.
 
-- **Enqueue Operation**: Adding an element to the back of the queue. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **Операція enqueue**: додавання елемента в кінець черги. При використанні списку Python це займає O(1), якщо є вільне місце, або O(n), коли потрібне змінення розміру.
 
-- **Dequeue Operation**: Removing an element from the front of the queue. The next element in line becomes the new front. Time complexity: O(1). Space complexity: O(1).
+- **Операція dequeue**: видалення елемента з початку черги. Наступний елемент стає новим передом. Часова складність: O(1). Просторова складність: O(1).
 
 ```python
 # Using a Python list as a queue, where the start of the list is the front
@@ -91,52 +91,52 @@ front_element = queue[0]  # 1
 front_element = queue.pop(0)  # Returns 1
 ```
 
-- **Note**: Removing the first element of a Python list with `.pop(0)` relocates all the remaining elements, so it takes O(n) time.
+- **Примітка**: видалення першого елемента списку Python за допомогою `.pop(0)` переміщує всі решту елементів, тому це займає O(n) часу.
 
-## Linked Lists
+## Зв’язані списки
 
-- **Linked Lists**: Linear data structure where each node stores data and a reference to the next node. Nodes are connected like a chain. Linked lists don't have a fixed size and can grow or shrink by updating the connections between the nodes.
+- **Зв’язані списки**: лінійна структура даних, де кожен вузол зберігає дані та референс на наступний вузол. Вузли з’єднані як ланцюг. Зв’язані списки не мають фіксованого розміру і можуть збільшуватися або зменшуватися шляхом оновлення зв’язків між вузлами.
 
-- **Common Uses**: Implementing other data structures, such as stacks, queues, and deques, and graph algorithms like depth-first search and breadth-first search.
+- **Загальне використання**: реалізація інших структур даних, таких як стеки, черги та дека, а також алгоритми на графах, як-от пошук у глибину та пошук у ширину.
 
-### Singly Linked Lists
+### Однозв’язні списки
 
-- **Structure**: Each node stores data and one reference to the next node.
-- **Traversal**: Can only move forward, from head to tail.
-- **Head Node**: First node in the list, usually the only directly accessible node. Traversal starts here.
-- **Tail Node**: Last node in the list. Its reference to the next node is `None`, which marks the end of the list.
+- **Структура**: кожен вузол зберігає дані та один референс на наступний вузол.
+- **Перебір**: можна рухатися лише вперед, від голови до хвоста.
+- **Головний вузол**: перший вузол у списку, зазвичай єдиний, до якого є прямий доступ. Перебір починається звідси.
+- **Хвостовий вузол**: останній вузол у списку. Його референс на наступний вузол — `None`, що позначає кінець списку.
 
-#### Inserting Nodes
+#### Вставка вузлів
 
-- **Insert at beginning**: O(1) - connect the new node to the old head and make it the new head
-- **Insert at end**: O(n) - must traverse to the end, then connect the tail to the new node
-- **Insert in middle**: O(n) - must traverse to the position, then connect the previous node to the new node and the new node to the next node
-- **Space complexity**: O(1) - only the new node is created
+- **Вставка на початок**: O(1) — під’єднати новий вузол до старої голови і зробити його новою головою
+- **Вставка в кінець**: O(n) — потрібно пройти до кінця, потім під’єднати хвіст до нового вузла
+- **Вставка посередині**: O(n) — потрібно пройти до позиції, потім під’єднати попередній вузол до нового, а новий — до наступного
+- **Просторова складність**: O(1) — створюється лише новий вузол
 
-#### Removing Nodes
+#### Видалення вузлів
 
-- **Remove from beginning**: O(1) - make the next node the new head
-- **Remove from middle**: O(n) - must traverse to the node, then connect the previous node to the next node, forming a "bridge" over the removed node
-- **Remove from end**: O(n) - must traverse to the end, then remove the connection of the previous node, making it the new tail
-- **Space complexity**: O(1) - no additional memory is required
+- **Видалення з початку**: O(1) — зробити наступний вузол новою головою
+- **Видалення посередині**: O(n) — потрібно пройти до вузла, потім під’єднати попередній вузол до наступного, утворюючи «міст» над видаленим вузлом
+- **Видалення з кінця**: O(n) — потрібно пройти до кінця, потім видалити зв’язок попереднього вузла, зробивши його новим хвостом
+- **Просторова складність**: O(1) — додаткова пам’ять не потрібна
 
-### Doubly Linked Lists
+### Двозв’язні списки
 
-- **Structure**: Each node stores data and two references: one to the next node and one to the previous node.
-- **Traversal**: Can move in both directions.
-- **Tail Reference**: It's common to keep a reference to the tail node in the list itself. This allows adding nodes at the end in O(1) time, without traversing the list, and starting a traversal from the end.
-- **Insertion and Deletion**: Work the same way as in singly linked lists, but two references per node need to be updated.
-- **Memory**: Requires more memory than singly linked lists because each node stores two references instead of one.
+- **Структура**: кожен вузол зберігає дані та два референси: один на наступний вузол і один на попередній.
+- **Перебір**: можна рухатися в обох напрямках.
+- **Референс на хвіст**: зазвичай у списку зберігають референс на хвостовий вузол. Це дозволяє додавати вузли в кінець за O(1), не проходячи весь список, і починати перебір з кінця.
+- **Вставка та видалення**: працюють так само, як у зв’язаних списках з одним референсом, але потрібно оновлювати два референси на вузол.
+- **Пам’ять**: потребує більше пам’яті, ніж зв’язані списки з одним референсом, бо кожен вузол зберігає два референси замість одного.
 
-## When to Use Each Data Structure
+## Коли використовувати кожну структуру даних
 
-- **Static Arrays**: When the number of elements is known in advance and fast, frequent access is needed
-- **Dynamic Arrays (Lists)**: When you need ordered, indexed access and don't know the size in advance
-- **Stacks**: When the last element added should be the first one removed (LIFO)
-- **Queues**: When elements should be processed in the order they were added (FIFO)
-- **Singly Linked Lists**: When the size changes often and you mostly insert and remove at the beginning
-- **Doubly Linked Lists**: When you need to traverse in both directions or add elements at the end efficiently, and the extra memory per node is acceptable
+- **Статичні масиви**: коли кількість елементів відома наперед і потрібен швидкий, частий доступ
+- **Динамічні масиви (списки)**: коли потрібен впорядкований, індексований доступ і розмір невідомий наперед
+- **Стек**: коли останній доданий елемент має бути першим, що видаляють (LIFO)
+- **Черга**: коли елементи мають оброблятися в порядку додавання (FIFO)
+- **Однозв’язні списки**: коли розмір часто змінюється і ви переважно вставляєте та видаляєте на початку
+- **Двозв’язні списки**: коли потрібно рухатися в обох напрямках або ефективно додавати елементи в кінець, і додаткова пам’ять на вузол прийнятна
 
 # --assignment--
 
-Review the Linear Data Structures Review topics and concepts.
+Повторіть теми та концепції повторення лінійних структур даних.

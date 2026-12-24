@@ -1,124 +1,124 @@
 ---
 id: 69dd63d1dcdeccb7b39ba4c3
-title: Build a Proofreading Tool
+title: Jenga chombo cha ukaguzi wa makosa ya maandishi
 challengeType: 26
 dashedName: build-a-proofreading-tool
 ---
 
 # --description--
 
-In this lab, you will build a proofreading tool that analyzes arrays of words for palindromes and repeated phrases.
+Katika maabara hii, utajenga chombo cha ukaguzi wa makosa ya maandishi kinachochambua safu za maneno kwa ajili ya palindromu na misemo inayojirudia.
 
-A palindrome is a word that reads the same forwards and backwards. For example, `"racecar"` and `"level"` are palindromes, but `"hello"` is not.
+Palindrome ni neno linalosomwa sawa mbele na nyuma. Kwa mfano, `"racecar"` na `"level"` ni palindromu, lakini `"hello"` siyo.
 
-A phrase is a sequence of consecutive words. For example, in `["the", "cat", "sat", "the", "cat"]`, the phrase `"the cat"` (a sequence of 2 words) appears at positions 0 and 3.
+Usemi ni mfululizo wa maneno yanayofuata mfululizo. Kwa mfano, katika `["the", "cat", "sat", "the", "cat"]`, usemi `"the cat"` (mfululizo wa maneno 2) unaonekana katika nafasi za 0 na 3.
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**Lengo:** Timiza hadithi za watumizi zilizo hapa chini na upite vipimo vyote ili kumaliza maabara.
 
-**User Stories:**
+**Hadithi za watumizi:**
 
-1. You should define a function named `isPalindrome` that takes a `word` string as its argument. It should return `true` if the word reads the same forwards and backwards (case-insensitive), and `false` otherwise.
+1. Unapaswa kufafanua kitendakazi kinachoitwa `isPalindrome` kinachopokea mfuatano wa herufi wa `word` kama hoja yake. Kitendakazi hicho kinapaswa kurudisha `true` ikiwa neno linasomwa sawa mbele na nyuma (bila kujali herufi kubwa au ndogo), na `false` vinginevyo.
 
-2. You should define a function named `findPalindromeBreaks` that takes a `words` array as its argument. It should return an array of indices of words that are not palindromes. It should return an empty array if the input is empty.
+2. Unapaswa kufafanua kitendakazi kinachoitwa `findPalindromeBreaks` kinachopokea safu ya data ya `words` kama hoja yake. Kitendakazi hicho kinapaswa kurudisha safu ya vielezo vya maneno ambayo si palindromu. Kitapaswa kurudisha safu tupu ikiwa ingizo ni tupu.
 
-3. You should define a function named `findRepeatedPhrases` that takes a `words` array and a `phraseLength` number as arguments. It should return an array of all start indices where a sequence of `phraseLength` consecutive words appears more than once in the array — including the index of the first occurrence. It should return an empty array if `phraseLength` is greater than or equal to the length of `words`. Overlapping sequences should also be counted.
+3. Unapaswa kufafanua kitendakazi kinachoitwa `findRepeatedPhrases` kinachopokea safu ya data ya `words` na nambari ya `phraseLength` kama hoja zake. Kitendakazi hicho kinapaswa kurudisha safu ya vielezo vyote vya kuanzia ambapo mfululizo wa maneno `phraseLength` unaofuata mfululizo huonekana zaidi ya mara moja katika safu — ikiwa ni pamoja na kielezo cha tukio la kwanza. Kitapaswa kurudisha safu tupu ikiwa `phraseLength` ni kubwa au sawa na urefu wa `words`. Mfululizo unaojirudia unaozunguka pia unapaswa kuhesabiwa.
 
-4. You should define a function named `analyzeTexts` that takes a `texts` array and a `phraseLength` number as arguments. It should process each element of `texts` (each an array of words) and return an array of objects, each with `repeatedPhrases` and `palindromeBreaks` properties. It should return an empty array if `texts` is empty.
+4. Unapaswa kufafanua kitendakazi kinachoitwa `analyzeTexts` kinachopokea safu ya data ya `texts` na nambari ya `phraseLength` kama hoja zake. Kitendakazi hicho kinapaswa kushughulikia kila kipengele cha `texts` (kila kikiwa safu ya maneno) na kurudisha safu ya vitu, kila kikiwa na vigezo vya `repeatedPhrases` na `palindromeBreaks`. Kitapaswa kurudisha safu tupu ikiwa `texts` ni tupu.
 
 # --hints--
 
-`isPalindrome` should be a function.
+`isPalindrome` inapaswa kuwa kitendakazi.
 
 ```js
 assert.isFunction(isPalindrome);
 ```
 
-`isPalindrome` should return `true` for a palindrome.
+`isPalindrome` inapaswa kurudisha `true` kwa palindromu.
 
 ```js
 assert.isTrue(isPalindrome("racecar"));
 assert.isTrue(isPalindrome("a"));
 ```
 
-`isPalindrome` should return `true` regardless of case.
+`isPalindrome` inapaswa kurudisha `true` bila kujali herufi kubwa au ndogo.
 
 ```js
 assert.isTrue(isPalindrome("Level"));
 ```
 
-`isPalindrome` should return `false` for a non-palindrome.
+`isPalindrome` inapaswa kurudisha `false` kwa si palindromu.
 
 ```js
 assert.isFalse(isPalindrome("hello"));
 ```
 
-`findPalindromeBreaks` should be a function.
+`findPalindromeBreaks` inapaswa kuwa kitendakazi.
 
 ```js
 assert.isFunction(findPalindromeBreaks);
 ```
 
-`findPalindromeBreaks` should return an empty array for empty input.
+`findPalindromeBreaks` inapaswa kurudisha safu tupu kwa ingizo tupu.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks([]), []);
 ```
 
-`findPalindromeBreaks` should return the indices of non-palindromes.
+`findPalindromeBreaks` inapaswa kurudisha vielezo vya si palindromu.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "hello", "level"]), [1]);
 ```
 
-`findPalindromeBreaks` should return an empty array when all words are palindromes.
+`findPalindromeBreaks` inapaswa kurudisha safu tupu wakati maneno yote ni palindromu.
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "level", "aba"]), []);
 ```
 
-`findRepeatedPhrases` should be a function.
+`findRepeatedPhrases` inapaswa kuwa kitendakazi.
 
 ```js
 assert.isFunction(findRepeatedPhrases);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than or equal to the length of `words`.
+`findRepeatedPhrases` inapaswa kurudisha safu tupu wakati `phraseLength` ni kubwa au sawa na urefu wa `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat"], 2), []);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than the length of `words`.
+`findRepeatedPhrases` inapaswa kurudisha safu tupu wakati `phraseLength` ni kubwa kuliko urefu wa `words`.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the"], 2), []);
 ```
 
-`findRepeatedPhrases` should return all start indices where the phrase repeats, including the first occurrence.
+`findRepeatedPhrases` inapaswa kurudisha vielezo vyote vya kuanzia ambapo usemi unajirudia, ikiwa ni pamoja na tukio la kwanza.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat", "sat", "the", "cat"], 2), [0, 3]);
 ```
 
-`findRepeatedPhrases` should return all start indices for overlapping repeated phrases.
+`findRepeatedPhrases` inapaswa kurudisha vielezo vyote vya kuanzia kwa misemo inayojirudia inayozunguka.
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["ba", "ba", "ba"], 2), [0, 1]);
 ```
 
-`analyzeTexts` should be a function.
+`analyzeTexts` inapaswa kuwa kitendakazi.
 
 ```js
 assert.isFunction(analyzeTexts);
 ```
 
-`analyzeTexts` should return an empty array for empty input.
+`analyzeTexts` inapaswa kurudisha safu tupu kwa ingizo tupu.
 
 ```js
 assert.sameDeepOrderedMembers(analyzeTexts([], 2), []);
 ```
 
-`analyzeTexts` result objects should have `repeatedPhrases` and `palindromeBreaks` properties.
+`analyzeTexts` vitu vya matokeo vinapaswa kuwa na vigezo vya `repeatedPhrases` na `palindromeBreaks`.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"]], 2);
@@ -126,7 +126,7 @@ assert.property(result[0], "repeatedPhrases");
 assert.property(result[0], "palindromeBreaks");
 ```
 
-`analyzeTexts` should correctly aggregate results for each text.
+`analyzeTexts` inapaswa kujumlisha matokeo kwa usahihi kwa kila maandishi.
 
 ```js
 const result = analyzeTexts([["racecar", "hello", "level", "hello"]], 1);
@@ -134,7 +134,7 @@ assert.sameDeepOrderedMembers(result[0].repeatedPhrases, [1, 3]);
 assert.sameDeepOrderedMembers(result[0].palindromeBreaks, [1, 3]);
 ```
 
-`analyzeTexts` should process multiple texts and return a result for each.
+`analyzeTexts` inapaswa kushughulikia maandishi mengi na kurudisha matokeo kwa kila moja.
 
 ```js
 const result = analyzeTexts([["racecar", "hello"], ["level", "world", "level"]], 1);

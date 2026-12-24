@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: الخطوة 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+تعرض وحدة التحكم كل عقدة من الرسم البياني، لكن فقط تلك التي قيمتها `1` هي جيران لـ `current`.
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+استبدل استدعاء `print` داخل حلقة `for` الخاصة بك بعبارة `if` تتحقق مما إذا كانت `is_connected` صحيحة. داخلها، اطبع السلسلة النصية `Neighbor:` متبوعة بمسافة وقيمة `neighbor`.
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+يجب ألا يحتوي كودك على `print(neighbor, is_connected)`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+يجب أن تحتوي حلقة `for` الخاصة بك على عبارة `if` تتحقق مما إذا كانت `is_connected` صحيحة.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+داخل عبارة `if` الخاصة بك، يجب أن تطبع السلسلة النصية `Neighbor:` متبوعة بمسافة وقيمة `neighbor`.
 
 ```js
 ({

@@ -1,6 +1,6 @@
 ---
 id: 6b0dad0ec000a5bde3a561ca
-title: Python Programming Fundamentals Certification Exam
+title: Zertifizierungsprüfung zu den Grundlagen der Python-Programmierung
 challengeType: 30
 isExam: true
 dashedName: exam-python-programming-fundamentals-certification
@@ -8,26 +8,26 @@ dashedName: exam-python-programming-fundamentals-certification
 
 # --description--
 
-Start your exam in the exam environment app.
+Starten Sie Ihre Prüfung in der Prüfungsumgebung-App.
 
 # --instructions-- 
 
-This exam is quite challenging. So, while not required, we still recommend you complete the [Python Programming Fundamentals Curriculum](https://www.freecodecamp.org/learn/python-programming-fundamentals/). 
+Diese Prüfung ist ziemlich anspruchsvoll. Obwohl sie nicht verpflichtend ist, empfehlen wir Ihnen dennoch, den [Python Programming Fundamentals Curriculum](https://www.freecodecamp.org/learn/python-programming-fundamentals/) abzuschließen.
 
-You can also practice your skills to really reinforce them by building the following bonus projects:
+Sie können Ihre Fähigkeiten auch durch den Bau der folgenden Bonusprojekte weiter festigen:
 
-- [Build an RPG Character](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-rpg-character/build-an-rpg-character)
-- [Build a User Configuration Manager](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-user-configuration-manager/build-a-user-configuration-manager)
-- [Build an Order Processor](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-order-processor/build-an-order-processor)
-- [Build a Budget App](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-budget-app-v2/build-a-budget-app)
-- [Build a Polygon Area Calculator](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-polygon-area-calculator-v2/build-a-polygon-area-calculator)
+- [Erstellen Sie einen RPG-Charakter](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-rpg-character/build-an-rpg-character)
+- [Erstellen Sie einen Benutzerkonfigurationsmanager](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-user-configuration-manager/build-a-user-configuration-manager)
+- [Erstellen Sie einen Auftragsprozessor](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-order-processor/build-an-order-processor)
+- [Erstellen Sie eine Budget-App](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-budget-app-v2/build-a-budget-app)
+- [Erstellen Sie einen Polygon-Berechnungsrechner](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-polygon-area-calculator-v2/build-a-polygon-area-calculator)
 
-And here are some additional free extracurricular resources you can use to further your mastery before taking the exam:
+Und hier sind einige zusätzliche kostenlose außerschulische Ressourcen, die Sie nutzen können, um Ihre Kenntnisse vor der Prüfung weiter zu vertiefen:
 
-- [File Handling in Python – How to Create, Read, and Write to a File](https://www.freecodecamp.org/news/file-handling-in-python/)
-- [Python Write to File – Open, Read, Append, and Other File Handling Functions Explained](https://www.freecodecamp.org/news/python-write-to-file-open-read-append-and-other-file-handling-functions-explained)
-- [Entering into the World of Concurrency with Python](https://www.freecodecamp.org/news/concurrency-in-python)
-- [Python Requests – How to Interact with Web Services using Python](https://www.freecodecamp.org/news/how-to-interact-with-web-services-using-python/)
+- [Dateiverwaltung in Python – Wie man eine Datei erstellt, liest und schreibt](https://www.freecodecamp.org/news/file-handling-in-python/)
+- [Python Schreiben in eine Datei – Öffnen, Lesen, Anhängen und andere Dateiverwaltungsfunktionen erklärt](https://www.freecodecamp.org/news/python-write-to-file-open-read-append-and-other-file-handling-functions-explained)
+- [Einstieg in die Welt der Nebenläufigkeit mit Python](https://www.freecodecamp.org/news/concurrency-in-python)
+- [Python Requests – Wie man mit Webdiensten mit Python interagiert](https://www.freecodecamp.org/news/how-to-interact-with-web-services-using-python/)
 
 # --hints--
 

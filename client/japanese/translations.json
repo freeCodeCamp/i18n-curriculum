@@ -1,9 +1,4 @@
 {
-  "404": {
-    "page-not-found": "ページが見つかりません",
-    "not-found": "404 見つかりません：",
-    "heres-a-quote": "お探しのものは見つかりませんでしたが、こちらに引用があります："
-  },
   "buttons": {
     "logged-in-cta-btn": "始める（無料です）",
     "get-started": "始める",
@@ -20,6 +15,7 @@
     "view-cert-title": "{{certTitle}}を見る",
     "show-cert": "認定を表示",
     "claim-cert": "認定を取得",
+    "claiming-unavailable": "請求不可",
     "save-progress": "進捗を保存",
     "save-portfolio": "このポートフォリオ項目を保存",
     "remove-portfolio": "このポートフォリオ項目を削除",
@@ -222,7 +218,7 @@
     "learn-spanish-heading": "プロフェッショナルスペイン語学習：",
     "learn-chinese-heading": "プロフェッショナル中国語学習：",
     "professional-certs-heading": "プロフェッショナル認定証明書：",
-    "interview-prep-heading": "More ways to learn:",
+    "interview-prep-heading": "さらに学べる方法：",
     "legacy-curriculum-heading": "アーカイブされた講座：",
     "next-heading": "ベータ版カリキュラムを試す：",
     "upcoming-heading": "今後のカリキュラム：",
@@ -244,9 +240,9 @@
         ]
       },
       {
-        "question": "Is freeCodeCamp really free?",
+        "question": "本当にfreeCodeCampは無料ですか？",
         "answer": [
-          "Yes. Every aspect of freeCodeCamp is 100% free. The courses, the projects, the exams, and even the certifications."
+          "はい。freeCodeCampのすべての要素は100％無料です。コース、プロジェクト、試験、さらには認定証もすべて無料です。"
         ]
       },
       {
@@ -274,9 +270,9 @@
         ]
       },
       {
-        "question": "How do I earn the free verified certifications?",
+        "question": "無料の認定証明書はどうやって取得しますか？",
         "answer": [
-          "Pass the certification exam to be able to claim your certification."
+          "認定証を請求するには、認定試験に合格してください。"
         ]
       },
       {
@@ -293,6 +289,7 @@
     "data": "アカウントに保存されているデータを確認するには、下の「データをダウンロード」ボタンをクリックしてください。",
     "disabled": "認定証明書は非公開に設定すると無効になります。",
     "private-name": "非公開に設定すると、認定証明書に名前は表示されません。",
+    "cert-claiming-unavailable": "新しい試験の準備中のため、ほとんどの認定証は現在請求できません。すでに取得した認定証は引き続き有効です。",
     "claim-legacy": "以下のfreeCodeCamp認定証明書を取得すると、{{cert}}を申請できるようになります：",
     "for": "{{username}}の設定",
     "profile-note": "<0>プロフィール</0>に移動して個人情報を更新できます。",
@@ -368,6 +365,7 @@
       "reset-item-1": "各ステップ／チャレンジの進捗（完了したチャレンジはすべて失われます）",
       "reset-item-2": "保存されたコード（途中のチャレンジや認定プロジェクトのコードを含む）",
       "reset-item-3": "すべての完了および取得済みの認定証明書",
+      "reset-item-xp": "あなたのXPとレベル",
       "reset-p2": "実質的に登録した初日に戻ります。",
       "reset-p3": "後で気が変わっても、データを回復することはできません。",
       "nevermind-2": "やっぱりすべての進捗を削除したくありません",
@@ -522,9 +520,15 @@
     "skip-to-content": "コンテンツへスキップ",
     "welcome-1": "おかえりなさい、{{name}}さん。",
     "welcome-2": "freeCodeCamp.orgへようこそ",
+    "xp-total": "{{xp}} XP",
+    "level": "レベル {{level}}",
+    "next-level": "次のレベル：{{xp}} XP",
+    "xp-earned": "+{{xp}} XP",
+    "level-up": "レベル {{level}} に到達しました！",
     "start-at-beginning": "コーディングが初めてなら、<0>最初から始める</0>ことをお勧めします。",
     "happy-coding": "楽しいコーディングを！",
     "upcoming-lessons": "今後のレッスン",
+    "register-for-exams": "認定試験の登録はこちら：<0>https://exams.freecodecamp.org/</0>",
     "learn": "学習",
     "add-subtitles": "字幕の改善や追加に協力する",
     "wrong-answer": "申し訳ありません、それは正しい答えではありません。もう一度試してください。",
@@ -591,6 +595,7 @@
     "reset-warn-2": "この操作は元に戻せません。",
     "reset-progress-heading": "{{label}}の進捗をリセット",
     "reset-progress-description": "これにより「{{label}}」セクションが完全に削除およびリセットされます。各ステップやチャレンジの進捗、保存したコードもすべて失われます。",
+    "reset-progress-xp": "それにより獲得したXPも失われます。",
     "reset-progress-warning": "後で気が変わっても復元できません。",
     "reset-progress-nevermind": "やっぱり進捗をリセットしたくありません",
     "reset-progress-confirm": "進捗をリセットします。この操作は元に戻せないことを理解しています",
@@ -798,7 +803,7 @@
       "practice": "練習",
       "video": "ビデオ"
     },
-    "optional-project-prefix": "Optional Exam Prep Project: {{title}}",
+    "optional-project-prefix": "任意の試験準備プロジェクト：{{title}}",
     "archive": {
       "title": "アーカイブされたコースワーク",
       "content-not-updated": "このセクションの内容は更新されていませんが、学習を続けるためにご利用いただけます。<0>現在のカリキュラム</0>を試すことをお勧めします。"
@@ -980,6 +985,11 @@
     "what": "何を報告しますか？",
     "submit": "報告を提出する"
   },
+  "404": {
+    "page-not-found": "ページが見つかりません",
+    "not-found": "404 見つかりません：",
+    "heres-a-quote": "お探しのものは見つかりませんでしたが、こちらに引用があります："
+  },
   "search": {
     "label": "検索",
     "placeholder": {
@@ -1004,7 +1014,7 @@
     "brand-new-account": "新しいfreeCodeCampアカウントへようこそ。さあ始めましょう。",
     "duplicate-account-warning": "既存のアカウントにサインインするつもりでこのアカウントを作成した場合は、<0>ここをクリックしてこのアカウントを削除する</0>か、別のメールアドレスを試してください。",
     "quincy": "- freeCodeCamp.orgを創設した教師、Quincy Larson",
-    "email-blast": "Each Friday I send an email with useful tutorials, articles, and resources about programming and computer science. I send these to about 6 million people. Would you like me to send this to you, too?",
+    "email-blast": "毎週金曜日に、プログラミングとコンピューターサイエンスに関する役立つチュートリアル、記事、リソースをメールで送っています。約600万人に送信しています。あなたにも送ってよろしいですか？",
     "update-email-1": "メールアドレスを更新する",
     "update-email-2": "ここでメールアドレスを更新してください：",
     "email": "メール",
@@ -1114,7 +1124,7 @@
   },
   "flash": {
     "no-email-in-userinfo": "選択したプロバイダーからメールアドレスを取得できませんでした。別のプロバイダーを試すか、「メールで続行」オプションを使用してください。",
-    "email-not-verified": "Your sign-in provider has not verified your email. Please verify it with your provider, or use the 'Continue with Email' option.",
+    "email-not-verified": "サインインプロバイダーがあなたのメールを確認していません。プロバイダーで確認するか、「メールで続行」オプションを使用してください。",
     "really-weird": "非常に奇妙なことが起きました。再度発生した場合は、https://github.com/freeCodeCamp/freeCodeCamp/issues/new で問題を報告してください。",
     "generic-error": "問題が発生しました。しばらくしてから再度お試しいただくか、問題が続く場合は support@freecodecamp.org までご連絡ください。",
     "went-wrong": "問題が発生しました。内容を確認して再度お試しください。",
@@ -1154,6 +1164,7 @@
     "incomplete-steps": "必要なステップが完了していないようです。{{name}} 認定証を取得するには、必要なプロジェクトを完了してください。",
     "already-claimed": "すでに {{name}} 認定証を取得しているようです。",
     "cert-claim-success": "@{{username}}、{{name}} 認定証の取得に成功しました！freeCodeCamp.orgチームを代表してお祝いします！",
+    "cert-claiming-unavailable": "現在、認定証の請求は利用できません。",
     "wrong-name": "{{name}} の確認で問題が発生しました。もう一度お試しください。エラーが続く場合は support@freeCodeCamp.org までご連絡ください。",
     "error-claiming": "{{certName}} の取得中にエラーが発生しました。",
     "username-not-found": "ユーザー名 \"{{username}}\" のユーザーが見つかりませんでした。",
@@ -1387,10 +1398,10 @@
       "learn-rag-mcp-fundamentals": "RAGとMCPの基礎を学ぶ",
       "introduction-to-precalculus": "前期微積分入門",
       "learn-oop-with-python": "Pythonで学ぶOOP",
-      "a2-english-for-developers": "A2 English for Developers",
-      "a2-english-for-developers-cert": "A2 English for Developers Certification",
-      "b1-english-for-developers": "B1 English for Developers",
-      "b1-english-for-developers-cert": "B1 English for Developers Certification",
+      "a2-english-for-developers": "開発者向けA2英語",
+      "a2-english-for-developers-cert": "開発者向けA2英語認定証",
+      "b1-english-for-developers": "開発者向けB1英語",
+      "b1-english-for-developers-cert": "開発者向けB1英語認定証",
       "responsive-web-design-v9": "レスポンシブウェブデザイン",
       "responsive-web-design-v9-cert": "レスポンシブウェブデザイン認定証",
       "javascript-v9": "JavaScript",

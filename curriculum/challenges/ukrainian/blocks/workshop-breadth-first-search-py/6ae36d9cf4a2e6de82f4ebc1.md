@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: Крок 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+Консоль показує кожен вузол графа, але сусідами `current` є лише ті, у яких значення `1`.
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Замініть виклик `print` у вашому циклі `for` на інструкцію `if`, яка перевіряє, чи є `is_connected` істинним. Усередині неї виведіть рядок `Neighbor:`, за яким іде пробіл і значення `neighbor`.
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+У вашому коді не повинно бути `print(neighbor, is_connected)`.
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+У вашому циклі `for` має бути інструкція `if`, яка перевіряє, чи є `is_connected` істинним.
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+Усередині вашої інструкції `if` ви маєте вивести рядок `Neighbor:`, за яким іде пробіл і значення `neighbor`.
 
 ```js
 ({

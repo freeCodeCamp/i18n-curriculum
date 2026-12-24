@@ -1,6 +1,6 @@
 ---
 id: bd7158d8c242eddfaeb5bd13
-title: Build a Personal Portfolio
+title: بناء معرض أعمال شخصي
 challengeType: 25
 dashedName: build-a-personal-portfolio
 demoType: onClick
@@ -8,34 +8,34 @@ demoType: onClick
 
 # --description--
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**الهدف:** إكمال قصص المستخدم أدناه واجتياز جميع الاختبارات لإتمام المختبر.
 
-**User Stories:**
+**قصص المستخدم:**
 
-1. Your portfolio should have a welcome section with an `id` of `welcome-section`.
-2. The welcome section should have an `h1` element that contains text.
-3. Your portfolio should have a projects section with an `id` of `project-section`.
-4. The projects section should contain at least one element with a `class` of `project-tile` to hold a project.
-5. The projects section should contain at least one link to a project.
-6. Your portfolio should have a navbar with an id of `navbar`.
-7. The navbar should contain at least one link that you can click on to navigate to different sections of the page.
-8. Your portfolio should have a link with an id of `profile-link`, which opens your GitHub or freeCodeCamp profile in a new tab.
-9. Your portfolio should have at least one media query.
-10. The height of the welcome section should be equal to the height of the viewport.
-11. The navbar should always be at the top of the viewport.
+1. يجب أن يحتوي معرض الأعمال على قسم ترحيب يحمل `id` بقيمة `welcome-section`.
+2. يجب أن يحتوي قسم الترحيب على عنصر `h1` يتضمّن نصًّا.
+3. يجب أن يحتوي معرض الأعمال على قسم مشاريع يحمل `id` بقيمة `project-section`.
+4. يجب أن يحتوي قسم المشاريع على عنصر واحد على الأقل يحمل `class` بقيمة `project-tile` لاستيعاب مشروع.
+5. يجب أن يحتوي قسم المشاريع على رابط واحد على الأقل يؤدي إلى مشروع.
+6. يجب أن يحتوي معرض الأعمال على شريط تنقل يحمل id بقيمة `navbar`.
+7. يجب أن يحتوي شريط التنقل على رابط واحد على الأقل يمكنك النقر عليه للانتقال إلى أقسام مختلفة من الصفحة.
+8. يجب أن يحتوي معرض الأعمال على رابط يحمل id بقيمة `profile-link`، يفتح ملفك الشخصي على GitHub أو freeCodeCamp في علامة تبويب جديدة.
+9. يجب أن يحتوي معرض الأعمال على استعلام وسائط واحد على الأقل.
+10. يجب أن يساوي ارتفاع قسم الترحيب ارتفاع إطار العرض.
+11. يجب أن يبقى شريط التنقل دائمًا في أعلى إطار العرض.
 
-**Note:** Be sure to link your stylesheet in your HTML and apply your CSS.
+**ملاحظة:** تأكد من ربط ورقة الأنماط في ملف HTML وتطبيق CSS الخاص بك.
 
 # --hints--
 
-Your portfolio should have a "Welcome" section with an `id` of `welcome-section`.
+يجب أن يحتوي معرض أعمالك على قسم "ترحيب" بـ `id` يساوي `welcome-section`.
 
 ```js
 const el = document.getElementById('welcome-section');
 assert.isNotNull(el);
 ```
 
-Your `#welcome-section` element should contain an `h1` element.
+يجب أن يحتوي عنصر `#welcome-section` على عنصر `h1`.
 
 ```js
 assert.isAbove(
@@ -45,7 +45,7 @@ assert.isAbove(
 );
 ```
 
-You should not have any empty `h1` elements within `#welcome-section` element.
+يجب ألا يحتوي عنصر `#welcome-section` على أي عناصر `h1` فارغة.
 
 ```js
 assert.isAbove(
@@ -55,14 +55,14 @@ assert.isAbove(
 );
 ```
 
-You should have a "Projects" section with an `id` of `project-section`.
+يجب أن يحتوي معرض أعمالك على قسم "مشاريع" بـ `id` يساوي `project-section`.
 
 ```js
 const el = document.getElementById('project-section');
 assert.isNotNull(el);
 ```
 
-Your portfolio should contain at least one element with a class of `project-tile`.
+يجب أن يحتوي معرض أعمالك على عنصر واحد على الأقل بصنف `project-tile`.
 
 ```js
 assert.isAbove(
@@ -71,20 +71,20 @@ assert.isAbove(
 );
 ```
 
-Your `#project-section` element should contain at least one `a` element.
+يجب أن يحتوي عنصر `#project-section` على عنصر `a` واحد على الأقل.
 
 ```js
 assert.isAbove(document.querySelectorAll('#project-section a').length, 0);
 ```
 
-Your portfolio should have a navbar with an `id` of `navbar`.
+يجب أن يحتوي معرض أعمالك على شريط تنقل بـ `id` يساوي `navbar`.
 
 ```js
 const el = document.getElementById('navbar');
 assert.isNotNull(el);
 ```
 
-Your `#navbar` element should contain at least one `a` element whose `href` attribute starts with `#`.
+يجب أن يحتوي عنصر `#navbar` على عنصر `a` واحد على الأقل خاصية `href` تبدأ بـ `#`.
 
 ```js
 const links = [...document.querySelectorAll('#navbar a')].filter(
@@ -94,7 +94,7 @@ const links = [...document.querySelectorAll('#navbar a')].filter(
 assert.isAbove(links.length, 0, 'Navbar should contain an anchor link ');
 ```
 
-Your portfolio should have an `a` element with an `id` of `profile-link`.
+يجب أن يحتوي معرض أعمالك على عنصر `a` بـ `id` يساوي `profile-link`.
 
 ```js
 const el = document.getElementById('profile-link');
@@ -102,7 +102,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.tagName, 'A');
 ```
 
-Your `#profile-link` element should have a `target` attribute of `_blank`.
+يجب أن يحتوي عنصر `#profile-link` على خاصية `target` بقيمة `_blank`.
 
 ```js
 const el = document.getElementById('profile-link');
@@ -110,7 +110,7 @@ assert.isNotNull(el);
 assert.strictEqual(el.target, '_blank');
 ```
 
-Your portfolio should use at least one media query.
+يجب أن يستخدم معرض أعمالك استعلام وسائط واحد على الأقل.
 
 ```js
 const htmlSourceAttr = Array.from(document.querySelectorAll('source')).map(el => el.getAttribute('media'))
@@ -118,7 +118,7 @@ const cssCheck = new __helpers.CSSHelp(document).getCSSRules('media')
 assert.isTrue(cssCheck.length > 0 || htmlSourceAttr.length > 0);
 ```
 
-Your `#navbar` element should always be at the top of the viewport.
+يجب أن يكون عنصر `#navbar` دائمًا في أعلى إطار العرض.
 
 ```js
   const timeout = milliseconds =>

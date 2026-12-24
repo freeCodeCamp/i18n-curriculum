@@ -1,13 +1,13 @@
 ---
 id: 6b1bcefbe87dce612528a8cb
-title: What Are List Comprehensions and What Are Some Useful Functions to Work with Lists?
+title: ما هي تراكيب القوائم وما هي بعض الدوال المفيدة للعمل مع القوائم؟
 challengeType: 19
 dashedName: what-are-list-comprehensions-and-what-are-some-useful-functions-to-work-with-lists
 ---
 
 # --description--
 
-For the past few lessons, you have been getting comfortable working with loops like this:
+في الدروس القليلة الماضية، أصبحت معتادًا على العمل مع الحلقات مثل هذه:
 
 ```py
 even_numbers = []
@@ -19,41 +19,41 @@ for num in range(21):
 print(even_numbers)
 ```
 
-This example creates a new empty list called `even_numbers` and loops through a sequence of numbers between `0` and `20`. Inside the loop, there's a condition that checks if the current number has a remainder of `0` when divided by `2`. This is used to determine if the number is even. If the condition is `True`, then the current `num` is appended at the end of the `even_numbers` list. Finally, we print the `even_numbers` list to the console.
+ينشئ هذا المثال قائمة جديدة فارغة تُسمى `even_numbers` ويدور عبر متتالية أرقام بين `0` و `20`. داخل الحلقة، هناك شرط يتحقق مما إذا كان العدد الحالي له باقي `0` عند قسمته على `2`. يُستخدم هذا لتحديد ما إذا كان العدد زوجيًا. إذا كان الشرط `True`، تُضاف القيمة الحالية `num` إلى نهاية قائمة `even_numbers`. أخيرًا، نطبع قائمة `even_numbers` في وحدة التحكم.
 
-## What Is List Comprehension?
+## ما هو التعميم القائم على القوائم؟
 
-While this code works, there is a more concise way to write this that uses list comprehension instead. List comprehension allows you to create a new list in a single line by writing a loop directly within square brackets. This makes the code shorter and often easier to read.
+بينما يعمل هذا الكود، هناك طريقة أكثر اختصارًا لكتابته باستخدام التوليف القائم على القوائم. يسمح لك التوليف القائم على القوائم بإنشاء قائمة جديدة في سطر واحد بكتابة حلقة مباشرة داخل أقواس مربعة. هذا يجعل الكود أقصر وغالبًا أسهل في القراءة.
 
-The basic syntax of a list comprehension looks like this:
+الصيغة النحوية الأساسية للتوليف القائم على القوائم تبدو هكذا:
 
 ```py
 [expression for item in iterable]
 ```
 
-For each item in the iterable, the expression before `for` is evaluated, and the result is added to the new list. Here is an example that creates a list with each number from `0` to `4` multiplied by `2`:
+لكل عنصر في القابل للتكرار، يُقيَّم التعبير قبل `for`، وتُضاف النتيجة إلى القائمة الجديدة. إليك مثالًا ينشئ قائمة بكل رقم من `0` إلى `4` مضروبًا في `2`:
 
 ```py
 doubled = [num * 2 for num in range(5)]
 print(doubled) # [0, 2, 4, 6, 8]
 ```
 
-## Filtering with a Trailing `if`
+## التصفية باستخدام `if` في النهاية
 
-Optionally, you can add an `if` condition at the end of a list comprehension. Only the items for which the condition is truthy are added to the new list, while the other items are skipped.
+اختياريًا، يمكنك إضافة شرط `if` في نهاية التوليف القائم على القوائم. تُضاف فقط العناصر التي يكون الشرط فيها صحيحًا إلى القائمة الجديدة، بينما تُتخطى العناصر الأخرى.
 
-Here is the even numbers example from earlier refactored using list comprehension:
+إليك مثال الأعداد الزوجية من قبل معاد صياغته باستخدام التوليف القائم على القوائم:
 
 ```py
 even_numbers = [num for num in range(21) if num % 2 == 0]
 print(even_numbers)
 ```
 
-In this refactored example, the `even_numbers` list is created using a single line of code. The list comprehension loops through numbers from `0` to `20`, and includes only those that are divisible by `2`. This approach is more compact and eliminates the need for a separate loop and conditional block.
+في هذا المثال المعاد صياغته، تُنشأ قائمة `even_numbers` باستخدام سطر واحد من الكود. يقوم التوليد القائم على القوائم بالتكرار عبر الأرقام من `0` إلى `20`، ويشمل فقط الأرقام القابلة للقسمة على `2`. هذا الأسلوب أكثر اختصارًا ويُلغي الحاجة إلى حلقة وكتلة شرطية منفصلة.
 
-## Creating Separate Inner Lists
+## إنشاء قوائم داخلية منفصلة
 
-Earlier, you learned that `[[]] * 3` repeats references to one inner list. A comprehension can create a separate inner list on each iteration instead:
+تعلمت سابقًا أن `[[]] * 3` يكرر المراجع إلى قائمة داخلية واحدة. يمكن للتوليف أن ينشئ قائمة داخلية منفصلة في كل تكرار بدلاً من ذلك:
 
 ```py
 rows = [[] for _ in range(3)]
@@ -63,19 +63,19 @@ rows[0].append('hello')
 print(rows) # [['hello'], [], []]
 ```
 
-The expression `[]` is evaluated on each iteration, so each position refers to a different list. The loop variable is not used in the expression; the range only controls how many lists are created.
+يُقيَّم التعبير `[]` في كل تكرار، لذا تشير كل موضع إلى قائمة مختلفة. متغير الحلقة لا يُستخدم في التعبير؛ النطاق يتحكم فقط في عدد القوائم التي تُنشأ.
 
-When a loop variable is not needed, Python developers conventionally name it `_` to signal that its value is intentionally ignored. `_` is still an ordinary variable name.
+عندما لا يكون متغير الحلقة مطلوبًا، يطلق مطورو Python عليه اسم `_` كاصطلاح للإشارة إلى أن قيمته متجاهلة عمدًا. `_` لا يزال اسم متغير عادي.
 
-## Using Conditional Expressions in List Comprehensions
+## استخدام التعبيرات الشرطية في التعميم القائم على القوائم
 
-So far, you have used `if` and `else` to write conditional statements. Python also has a conditional expression, which is written in a single line and produces a value. Here is its syntax:
+حتى الآن، استخدمت `if` و `else` لكتابة عبارات شرطية. لدى Python أيضًا تعبير شرطي يُكتب في سطر واحد وينتج قيمة. هذه هي صياغته:
 
 ```py
 value_if_true if condition else value_if_false
 ```
 
-If the condition is truthy, the whole expression evaluates to the value before `if`. Otherwise, it evaluates to the value after `else`. Here is an example:
+إذا كان الشرط صحيحًا، يُقيَّم التعبير كله إلى القيمة قبل `if`. وإلا، يُقيَّم إلى القيمة بعد `else`. إليك مثالًا:
 
 ```py
 num = 7
@@ -83,11 +83,11 @@ label = 'Even' if num % 2 == 0 else 'Odd'
 print(label) # Odd
 ```
 
-Since `7` is not evenly divisible by `2`, the condition is `False`, and `'Odd'` is assigned to `label`.
+بما أن `7` لا يقبل القسمة بالتساوي على `2`، فالشرط `False`، ويُعيَّن `'Odd'` إلى `label`.
 
-You can use a conditional expression as the expression before `for` in a list comprehension. In that case, it chooses a value for every item in the iterable, so the new list has the same number of items as the original. This is different from a trailing `if`, which can exclude items from the new list.
+يمكنك استخدام تعبير شرطي كتعبير قبل `for` في التوليف القائم على القوائم. في هذه الحالة، يختار قيمة لكل عنصر في القابل للتكرار، لذا تحتوي القائمة الجديدة على نفس عدد العناصر كالأصلية. هذا يختلف عن `if` في النهاية، الذي يمكن أن يستبعد عناصر من القائمة الجديدة.
 
-Let's take a look at an example:
+لنلقِ نظرة على مثال:
 
 ```py
 numbers = [1, 2, 3, 4, 5]
@@ -95,17 +95,17 @@ result = [(num, 'Even') if num % 2 == 0 else (num, 'Odd') for num in numbers]
 print(result)
 ```
 
-In this example, we have a list of numbers and want to create a new list of tuples indicating which numbers are even or odd. In the first part of the list comprehension, we use an `if`/`else` conditional expression to check if the number is evenly divisible by `2`. If so, then the result is a tuple of that number followed by the word `Even`. Otherwise, the result is a tuple with the number followed by the word `Odd`.
+في هذا المثال، لدينا قائمة أرقام ونريد إنشاء قائمة جديدة من الصفوف المرتبة تشير إلى الأرقام الزوجية والفردية. في الجزء الأول من تركيب القائمة، نستخدم تعبيرًا شرطيًا `if`/`else` للتحقق مما إذا كان الرقم يقبل القسمة على `2` بدون باقي. إذا كان الأمر كذلك، تكون النتيجة صف مرتب يحتوي الرقم متبوعًا بالكلمة `Even`. وإلا، تكون النتيجة صف مرتب يحتوي الرقم متبوعًا بالكلمة `Odd`.
 
-Here is what the result looks like printed in the console:
+إليك كيف تبدو النتيجة عند طباعتها في وحدة التحكم:
 
 ```py
 [(1, 'Odd'), (2, 'Even'), (3, 'Odd'), (4, 'Even'), (5, 'Odd')]
 ```
 
-## Filtering Lists with `filter()`
+## تصفية القوائم باستخدام `filter()`
 
-Another way to create a list starting from an existing iterable is the `filter()` function. Here is an example of creating a new list of just words longer than four characters:
+طريقة أخرى لإنشاء قائمة بدءًا من قابل للتكرار موجود هي الدالة `filter()`. إليك مثالًا لإنشاء قائمة جديدة تحتوي فقط على الكلمات التي يزيد طولها عن أربعة أحرف:
 
 ```py
 words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
@@ -117,11 +117,11 @@ long_words = list(filter(is_long_word, words))
 print(long_words) # ['mountain', 'river', 'cloud']
 ```
 
-The `filter()` function is used to select elements from an iterable that meet a specific condition. The `filter()` function accepts a function and an iterable for its arguments. In this example, we are passing in an `is_long_word` function into the `filter()` function to check if the number of characters in the current word is greater than `4`. `is_long_word` is written without parentheses because you are passing the function itself, not calling it. The `filter()` function calls `is_long_word` on each word for you. Like `zip()`, the `filter()` function returns an iterator, which gives only the words that meet the condition. The `list()` function collects those words into a new list, which is assigned to the `long_words` variable.
+تُستخدم الدالة `filter()` لاختيار عناصر من قابل للتكرار تحقق شرطًا معينًا. تقبل الدالة `filter()` دالة وقابل للتكرار كمعلمات. في هذا المثال، نمرر دالة `is_long_word` إلى `filter()` للتحقق مما إذا كان عدد الأحرف في الكلمة الحالية أكبر من `4`. تُكتب `is_long_word` بدون أقواس لأنك تمرر الدالة نفسها، وليس تستدعيها. تستدعي `filter()` دالة `is_long_word` على كل كلمة نيابة عنك. مثل `zip()`، تُرجع `filter()` مكررًا، يعطي فقط الكلمات التي تحقق الشرط. تجمع الدالة `list()` تلك الكلمات في قائمة جديدة تُعيَّن إلى المتغير `long_words`.
 
-## Transforming Lists with `map()`
+## تحويل القوائم باستخدام `map()`
 
-Aside from the `filter()` function, there are a few more functions that are helpful when working with lists. Another function to be aware of is the `map()` function, which takes an iterable and applies a function to each of its elements. Here is an example of using the `map()` function to convert a list of temperatures from Celsius to Fahrenheit:
+بعيدًا عن الدالة `filter()`، هناك بعض الدوال الأخرى المفيدة عند العمل مع القوائم. دالة أخرى يجب معرفتها هي `map()`، التي تأخذ قابل للتكرار وتطبق دالة على كل عنصر منه. إليك مثالًا لاستخدام دالة `map()` لتحويل قائمة درجات الحرارة من سلسيوس إلى فهرنهايت:
 
 ```py
 celsius = [0, 10, 20, 30, 40]
@@ -133,11 +133,11 @@ fahrenheit = list(map(to_fahrenheit, celsius))
 print(fahrenheit) # [32.0, 50.0, 68.0, 86.0, 104.0]
 ```
 
-Just like the `filter()` function, `map()` accepts a function and an iterable for its arguments. The `to_fahrenheit` function takes a temperature and converts it from Celsius to Fahrenheit. Again, `to_fahrenheit` is passed without parentheses, and `map()` calls it on each temperature in the `celsius` list. The `map()` function also returns an iterator, this time of the converted values, so `list()` is used again to collect them into a list.
+تمامًا مثل الدالة `filter()`، تقبل `map()` دالة وقابل للتكرار كمعلمات. تأخذ دالة `to_fahrenheit` درجة حرارة وتحولها من سلسيوس إلى فهرنهايت. مرة أخرى، تُمرر `to_fahrenheit` بدون أقواس، وتستدعي `map()` الدالة على كل درجة حرارة في قائمة `celsius`. تُرجع `map()` أيضًا مكررًا، هذه المرة للقيم المحولة، لذا تُستخدم `list()` مرة أخرى لجمعها في قائمة.
 
-## Adding Up Values with `sum()`
+## جمع القيم باستخدام `sum()`
 
-The last function we will look at is the `sum()` function. This function is used to get the sum from an iterable like a list or tuple. Here is an example of using the `sum()` function:
+الدالة الأخيرة التي سننظر إليها هي `sum()`. تُستخدم هذه الدالة للحصول على مجموع عناصر قابل للتكرار مثل قائمة أو صف مرتب. إليك مثالًا لاستخدام دالة `sum()`:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -145,7 +145,7 @@ total = sum(numbers)
 print(total) # Result: 50
 ```
 
-You can also pass in an optional `start` argument which sets the initial value for the summation. Here is an updated example using the `start` argument as a positional argument:
+يمكنك أيضًا تمرير معلمة اختيارية `start` التي تحدد القيمة الابتدائية للجمع. إليك مثالًا محدثًا يستخدم المعلمة `start` كمعلمة موضعية:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -153,7 +153,7 @@ total = sum(numbers, 10) # positional argument
 print(total) # 60
 ```
 
-You can also choose to use the `start` argument as a keyword argument like this instead:
+يمكنك أيضًا اختيار استخدام المعلمة `start` كمعلمة مسماة هكذا بدلاً من ذلك:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -161,15 +161,15 @@ total = sum(numbers, start=10) # keyword argument
 print(total) # 60
 ```
 
-Both versions will produce the same result, but the keyword argument is a little more explicit.
+كلا النسختين ستنتجان نفس النتيجة، لكن المعلمة المسماة أكثر وضوحًا قليلاً.
 
-List comprehension as well as other functions like `map()`, `filter()`, and `sum()` might seem a little confusing at first. But with enough practice and time, you will start to feel more comfortable using them in your Python programs.
+قد تبدو تراكيب القوائم بالإضافة إلى دوال مثل `map()` و `filter()` و `sum()` مربكة قليلًا في البداية. لكن مع الممارسة والوقت الكافيين، ستشعر براحة أكبر عند استخدامها في برامج Python الخاصة بك.
 
 # --questions--
 
 ## --text--
 
-Which of the following is the correct way to use list comprehension?
+أي من الطرق التالية هي الطريقة الصحيحة لاستخدام تراكيب القوائم؟
 
 ## --answers--
 
@@ -179,7 +179,7 @@ Which of the following is the correct way to use list comprehension?
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+راجع بداية الدرس للحصول على الإجابة.
 
 ---
 
@@ -195,7 +195,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+راجع بداية الدرس للحصول على الإجابة.
 
 ---
 
@@ -205,7 +205,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+راجع بداية الدرس للحصول على الإجابة.
 
 ## --video-solution--
 
@@ -213,7 +213,7 @@ Review the beginning of the lesson for the answer.
 
 ## --text--
 
-Which of the following functions takes an iterable and applies a function to each of its elements?
+أي من الدوال التالية تأخذ قابل للتكرار وتطبق دالة على كل عنصر منه؟
 
 ## --answers--
 
@@ -221,7 +221,7 @@ Which of the following functions takes an iterable and applies a function to eac
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+فكر في الدالة التي "ترسم" تحويلًا على كل عنصر في القائمة، واحدًا تلو الآخر.
 
 ---
 
@@ -233,7 +233,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+فكر في الدالة التي "ترسم" تحويلًا على كل عنصر في القائمة، واحدًا تلو الآخر.
 
 ---
 
@@ -241,7 +241,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+فكر في الدالة التي "ترسم" تحويلًا على كل عنصر في القائمة، واحدًا تلو الآخر.
 
 ## --video-solution--
 
@@ -249,7 +249,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ## --text--
 
-What will be printed to the console?
+ماذا سيُطبع في وحدة التحكم؟
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -267,7 +267,7 @@ print(total) # ?
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+راجع نهاية الدرس للحصول على الإجابة.
 
 ---
 
@@ -275,7 +275,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+راجع نهاية الدرس للحصول على الإجابة.
 
 ---
 
@@ -283,7 +283,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+راجع نهاية الدرس للحصول على الإجابة.
 
 ## --video-solution--
 

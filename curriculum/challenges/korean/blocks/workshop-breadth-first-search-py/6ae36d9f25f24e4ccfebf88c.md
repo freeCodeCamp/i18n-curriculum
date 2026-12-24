@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9f25f24e4ccfebf88c
-title: Step 12
+title: 12단계
 challengeType: 20
 dashedName: step-12
 ---
 
 # --description--
 
-Now the neighbors of `current` need to be visited too. Inside your `if` statement, after setting the distance of `neighbor`, add `neighbor` to the end of `queue`.
+이제 `current`의 이웃들도 방문해야 합니다. `if` 문 안에서 `neighbor`의 거리를 설정한 후에 `neighbor`를 `queue`의 끝에 추가하세요.
 
-The console shows the whole search: the nodes are visited level by level, and node `3` is reached from node `1`, so it is skipped when node `2` is visited. Node `5` is never visited, so its distance stays `inf`.
+콘솔은 전체 탐색 과정을 보여줍니다: 노드들은 레벨별로 방문되고, 노드 `3`은 노드 `1`에서 도달되었기 때문에 노드 `2`가 방문될 때는 건너뜁니다. 노드 `5`는 절대 방문되지 않으므로 거리는 `inf`로 유지됩니다.
 
 # --hints--
 
-Inside your `if` statement, you should append `neighbor` to `queue`.
+`if` 문 안에서 `neighbor`를 `queue`에 추가해야 합니다.
 
 ```js
 ({
@@ -24,7 +24,7 @@ Inside your `if` statement, you should append `neighbor` to `queue`.
 })
 ```
 
-`bfs(graph, 0)` should return `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`.
+`bfs(graph, 0)`는 `{0: 0, 1: 1, 2: 1, 3: 2, 4: 3, 5: float('inf')}`를 반환해야 합니다.
 
 ```js
 ({

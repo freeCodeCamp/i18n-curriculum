@@ -1,21 +1,21 @@
 ---
 id: 6b1bcb90d6bca34cdf6bc7b9
-title: Linear Data Structures Review
+title: 線形データ構造のレビュー
 challengeType: 31
 dashedName: review-linear-data-structures
 ---
 
 # --description--
 
-## Arrays
+## 配列
 
-- **Static Arrays**: Have a fixed size determined at initialization. Elements are stored in adjacent memory locations, which makes access very efficient. Their size cannot be changed while the program is running.
+- **静的配列**: 初期化時に決まったサイズを持ちます。要素は隣接するメモリ領域に格納されるため、アクセスが非常に効率的です。プログラム実行中にサイズを変更することはできません。
 
-- **Dynamic Arrays**: Can grow or shrink automatically while the program is running. When the array is full, its elements are copied into a new, larger array. The new size is chosen so that these expensive copies happen less frequently.
+- **動的配列**: プログラム実行中に自動的にサイズが増減します。配列が満杯になると、その要素は新しいより大きな配列にコピーされます。新しいサイズは、この高コストなコピーが頻繁に起こらないように選ばれます。
 
-- **Static Arrays in Python**: Python does not include traditional static arrays as built-in data structures. Other languages, like Java, do support them.
+- **Pythonの静的配列**: Pythonには伝統的な静的配列は組み込みのデータ構造として含まれていません。Javaのような他の言語ではサポートされています。
 
-### Python Lists (Dynamic Arrays)
+### Pythonのリスト（動的配列）
 
 ```python
 numbers = [3, 4, 5, 6]
@@ -35,24 +35,24 @@ numbers.pop(2)  # Remove at specific index
 numbers.pop()   # Remove last element
 ```
 
-### Time Complexities for Dynamic Arrays
+### 動的配列の時間計算量
 
-- **Access**: O(1)
-- **Insert at end**: O(1) if there is space available, O(n) when resizing is needed
-- **Insert in middle**: O(n) because the elements after it need to be relocated
+- **アクセス**: O(1)
+- **末尾への挿入**: 空きがあればO(1)、サイズ変更が必要な場合はO(n)
+- **途中への挿入**: 挿入後の要素を移動させる必要があるためO(n)
 
-### Choosing Between Static and Dynamic Arrays
+### 静的配列と動的配列の選び方
 
-- **Static Arrays**: When you know the number of elements in advance and need to access them frequently.
-- **Dynamic Arrays**: When the number of elements is unknown or changes over time, or when you will be frequently inserting and deleting elements.
+- **静的配列**: 要素数が事前に分かっていて頻繁にアクセスする場合。
+- **動的配列**: 要素数が不明または変動し、頻繁に挿入や削除を行う場合。
 
-## Stacks
+## スタック
 
-- **Stacks**: Last-In, First-Out (LIFO) data structure. Stacks have two ends, top and bottom. Elements are added and removed from the top only.
+- **スタック**: 後入れ先出し（LIFO）のデータ構造です。スタックには上端と下端があり、要素は上端からのみ追加・削除されます。
 
-- **Push Operation**: Adding an element to the top of the stack. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **プッシュ操作**: スタックの上端に要素を追加します。Pythonのリストを使う場合、空きがあればO(1)、サイズ変更が必要な場合はO(n)かかります。
 
-- **Pop Operation**: Removing an element from the top of the stack. Time complexity: O(1). Space complexity: O(1).
+- **ポップ操作**: スタックの上端から要素を削除します。時間計算量はO(1)、空間計算量もO(1)です。
 
 ```python
 # Using a Python list as a stack, where the end of the list is the top
@@ -67,13 +67,13 @@ stack.append(3)
 top_element = stack.pop()  # Returns 3
 ```
 
-## Queues
+## キュー
 
-- **Queues**: First-In, First-Out (FIFO) data structure. Queues have two ends, front and back. Elements are added to the back and removed from the front.
+- **キュー**: 先入れ先出し（FIFO）のデータ構造です。キューには前端と後端があり、要素は後端に追加され、前端から削除されます。
 
-- **Enqueue Operation**: Adding an element to the back of the queue. When using a Python list, this takes O(1) time if there is space available, or O(n) when resizing is needed.
+- **エンキュー操作**: キューの後端に要素を追加します。Pythonのリストを使う場合、空きがあればO(1)、サイズ変更が必要な場合はO(n)かかります。
 
-- **Dequeue Operation**: Removing an element from the front of the queue. The next element in line becomes the new front. Time complexity: O(1). Space complexity: O(1).
+- **デキュー操作**: キューの前端から要素を削除します。次の要素が新しい前端になります。時間計算量はO(1)、空間計算量もO(1)です。
 
 ```python
 # Using a Python list as a queue, where the start of the list is the front
@@ -91,52 +91,52 @@ front_element = queue[0]  # 1
 front_element = queue.pop(0)  # Returns 1
 ```
 
-- **Note**: Removing the first element of a Python list with `.pop(0)` relocates all the remaining elements, so it takes O(n) time.
+- **注意**: Pythonのリストで`.pop(0)`を使って最初の要素を削除すると、残りの要素すべてが移動されるためO(n)かかります。
 
-## Linked Lists
+## 連結リスト
 
-- **Linked Lists**: Linear data structure where each node stores data and a reference to the next node. Nodes are connected like a chain. Linked lists don't have a fixed size and can grow or shrink by updating the connections between the nodes.
+- **連結リスト**: 各ノードがデータと次のノードへの参照を持つ線形データ構造です。ノードは鎖のように繋がっています。連結リストは固定サイズがなく、ノード間の接続を更新することで増減できます。
 
-- **Common Uses**: Implementing other data structures, such as stacks, queues, and deques, and graph algorithms like depth-first search and breadth-first search.
+- **主な用途**: スタック、キュー、デックなど他のデータ構造の実装や、深さ優先探索や幅優先探索のようなグラフアルゴリズムに使われます。
 
-### Singly Linked Lists
+### 単方向連結リスト
 
-- **Structure**: Each node stores data and one reference to the next node.
-- **Traversal**: Can only move forward, from head to tail.
-- **Head Node**: First node in the list, usually the only directly accessible node. Traversal starts here.
-- **Tail Node**: Last node in the list. Its reference to the next node is `None`, which marks the end of the list.
+- **構造**: 各ノードはデータと次のノードへの1つの参照を持ちます。
+- **走査**: 頭から尾へ一方向にしか進めません。
+- **頭ノード**: リストの最初のノードで、通常は唯一直接アクセスできるノードです。走査はここから始まります。
+- **尾ノード**: リストの最後のノードです。次のノードへの参照が`None`で、リストの終わりを示します。
 
-#### Inserting Nodes
+#### ノードの挿入
 
-- **Insert at beginning**: O(1) - connect the new node to the old head and make it the new head
-- **Insert at end**: O(n) - must traverse to the end, then connect the tail to the new node
-- **Insert in middle**: O(n) - must traverse to the position, then connect the previous node to the new node and the new node to the next node
-- **Space complexity**: O(1) - only the new node is created
+- **先頭への挿入**: O(1) - 新しいノードを古い頭に繋ぎ、新しい頭にします
+- **末尾への挿入**: O(n) - 末尾まで走査し、尾を新しいノードに繋ぎます
+- **途中への挿入**: O(n) - 挿入位置まで走査し、前のノードを新しいノードに、新しいノードを次のノードに繋ぎます
+- **空間計算量**: O(1) - 新しいノードだけが作成されます
 
-#### Removing Nodes
+#### ノードの削除
 
-- **Remove from beginning**: O(1) - make the next node the new head
-- **Remove from middle**: O(n) - must traverse to the node, then connect the previous node to the next node, forming a "bridge" over the removed node
-- **Remove from end**: O(n) - must traverse to the end, then remove the connection of the previous node, making it the new tail
-- **Space complexity**: O(1) - no additional memory is required
+- **先頭からの削除**: O(1) - 次のノードを新しい頭にします
+- **途中からの削除**: O(n) - 削除するノードまで走査し、前のノードを次のノードに繋ぎ、削除ノードを飛び越えます
+- **末尾からの削除**: O(n) - 末尾まで走査し、前のノードの接続を外して新しい尾にします
+- **空間計算量**: O(1) - 追加のメモリは不要です
 
-### Doubly Linked Lists
+### 双方向連結リスト
 
-- **Structure**: Each node stores data and two references: one to the next node and one to the previous node.
-- **Traversal**: Can move in both directions.
-- **Tail Reference**: It's common to keep a reference to the tail node in the list itself. This allows adding nodes at the end in O(1) time, without traversing the list, and starting a traversal from the end.
-- **Insertion and Deletion**: Work the same way as in singly linked lists, but two references per node need to be updated.
-- **Memory**: Requires more memory than singly linked lists because each node stores two references instead of one.
+- **構造**: 各ノードはデータと2つの参照を持ちます：次のノードと前のノードへの参照です。
+- **走査**: 双方向に移動できます。
+- **尾の参照**: リスト自体に尾ノードへの参照を保持することが一般的です。これにより、リストを走査せずに末尾にO(1)でノードを追加でき、末尾からの走査も可能です。
+- **挿入と削除**: 単方向連結リストと同様ですが、各ノードの2つの参照を更新する必要があります。
+- **メモリ**: 各ノードが2つの参照を持つため、単方向連結リストより多くのメモリを必要とします。
 
-## When to Use Each Data Structure
+## それぞれのデータ構造の使いどころ
 
-- **Static Arrays**: When the number of elements is known in advance and fast, frequent access is needed
-- **Dynamic Arrays (Lists)**: When you need ordered, indexed access and don't know the size in advance
-- **Stacks**: When the last element added should be the first one removed (LIFO)
-- **Queues**: When elements should be processed in the order they were added (FIFO)
-- **Singly Linked Lists**: When the size changes often and you mostly insert and remove at the beginning
-- **Doubly Linked Lists**: When you need to traverse in both directions or add elements at the end efficiently, and the extra memory per node is acceptable
+- **静的配列**: 要素数が事前に分かっていて、高速で頻繁なアクセスが必要な場合
+- **動的配列（リスト）**: 順序付きでインデックスアクセスが必要で、サイズが事前に分からない場合
+- **スタック**: 最後に追加した要素を最初に取り出したい場合（LIFO）
+- **キュー**: 追加された順に要素を処理したい場合（FIFO）
+- **単方向連結リスト**: サイズが頻繁に変わり、主に先頭での挿入と削除を行う場合
+- **双方向連結リスト**: 双方向に走査したり、末尾に効率的に要素を追加したい場合で、ノードごとの追加メモリが許容できる場合
 
 # --assignment--
 
-Review the Linear Data Structures Review topics and concepts.
+線形データ構造のレビューのトピックと概念をレビューしてください。

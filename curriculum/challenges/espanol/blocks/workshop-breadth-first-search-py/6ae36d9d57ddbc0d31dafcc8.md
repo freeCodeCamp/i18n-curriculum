@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: Paso 10
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+Cada vecino de `current` está a un borde más lejos de `root` que `current`.
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+Dentro de tu sentencia `if`, después de la llamada a `print`, asigna la distancia de `neighbor` a la distancia de `current` más `1`.
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+La consola ahora muestra que los nodos `1` y `2` están a una distancia de `1` del nodo `0`.
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+Dentro de tu sentencia `if`, debes asignar la distancia de `neighbor` a la distancia de `current` más `1`.
 
 ```js
 ({

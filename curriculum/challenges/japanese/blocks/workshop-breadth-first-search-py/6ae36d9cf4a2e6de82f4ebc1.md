@@ -1,19 +1,19 @@
 ---
 id: 6ae36d9cf4a2e6de82f4ebc1
-title: Step 9
+title: ステップ 9
 challengeType: 20
 dashedName: step-9
 ---
 
 # --description--
 
-The console shows every node of the graph, but only those with a value of `1` are neighbors of `current`.
+コンソールにはグラフのすべてのノードが表示されますが、値が`1`のものだけが`current`の隣接ノードです。
 
-Replace the `print` call inside your `for` loop with an `if` statement that checks if `is_connected` is truthy. Inside it, print the string `Neighbor:` followed by a space and the value of `neighbor`.
+`for`ループ内の`print`呼び出しを、`is_connected`が真であるかをチェックする`if`文に置き換えてください。その中で、文字列`Neighbor:`と空白、続けて`neighbor`の値を出力してください。
 
 # --hints--
 
-You should not have `print(neighbor, is_connected)` in your code.
+コード内に`print(neighbor, is_connected)`があってはいけません。
 
 ```js
 ({
@@ -24,7 +24,7 @@ You should not have `print(neighbor, is_connected)` in your code.
 })
 ```
 
-You should have an `if` statement inside your `for` loop that checks if `is_connected` is truthy.
+`for`ループ内に`is_connected`が真であるかをチェックする`if`文が必要です。
 
 ```js
 ({
@@ -35,7 +35,7 @@ You should have an `if` statement inside your `for` loop that checks if `is_conn
 })
 ```
 
-Inside your `if` statement, you should print the string `Neighbor:` followed by a space and the value of `neighbor`.
+`if`文の中で、文字列`Neighbor:`と空白、続けて`neighbor`の値を出力してください。
 
 ```js
 ({

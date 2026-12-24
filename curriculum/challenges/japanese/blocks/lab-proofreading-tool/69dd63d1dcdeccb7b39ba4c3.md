@@ -1,124 +1,124 @@
 ---
 id: 69dd63d1dcdeccb7b39ba4c3
-title: Build a Proofreading Tool
+title: 校正ツールを作成する
 challengeType: 26
 dashedName: build-a-proofreading-tool
 ---
 
 # --description--
 
-In this lab, you will build a proofreading tool that analyzes arrays of words for palindromes and repeated phrases.
+このラボでは、単語の配列を解析して回文や繰り返しのフレーズを検出する校正ツールを作成します。
 
-A palindrome is a word that reads the same forwards and backwards. For example, `"racecar"` and `"level"` are palindromes, but `"hello"` is not.
+回文とは、前から読んでも後ろから読んでも同じ単語のことです。例えば、`"racecar"` と `"level"` は回文ですが、`"hello"` は回文ではありません。
 
-A phrase is a sequence of consecutive words. For example, in `["the", "cat", "sat", "the", "cat"]`, the phrase `"the cat"` (a sequence of 2 words) appears at positions 0 and 3.
+フレーズとは、連続した単語のシーケンスです。例えば、`["the", "cat", "sat", "the", "cat"]` の中で、`"the cat"`（2語のシーケンス）が位置0と3に現れています。
 
-**Objective:** Fulfill the user stories below and get all the tests to pass to complete the lab.
+**目的：** 以下のユーザーストーリーを満たし、すべてのテストに合格してラボを完了してください。
 
-**User Stories:**
+**ユーザーストーリー：**
 
-1. You should define a function named `isPalindrome` that takes a `word` string as its argument. It should return `true` if the word reads the same forwards and backwards (case-insensitive), and `false` otherwise.
+1. `isPalindrome` という名前の関数を定義してください。この関数は `word` 文字列を引数に取り、単語が前から読んでも後ろから読んでも同じ（大文字・小文字を区別しない）場合は `true` を返し、そうでなければ `false` を返す必要があります。
 
-2. You should define a function named `findPalindromeBreaks` that takes a `words` array as its argument. It should return an array of indices of words that are not palindromes. It should return an empty array if the input is empty.
+2. `findPalindromeBreaks` という名前の関数を定義してください。この関数は `words` 配列を引数に取り、回文でない単語のインデックスの配列を返す必要があります。入力が空の場合は空の配列を返してください。
 
-3. You should define a function named `findRepeatedPhrases` that takes a `words` array and a `phraseLength` number as arguments. It should return an array of all start indices where a sequence of `phraseLength` consecutive words appears more than once in the array — including the index of the first occurrence. It should return an empty array if `phraseLength` is greater than or equal to the length of `words`. Overlapping sequences should also be counted.
+3. `findRepeatedPhrases` という名前の関数を定義してください。この関数は `words` 配列と `phraseLength` 数値を引数に取り、`phraseLength` 個の連続した単語のシーケンスが配列内で複数回現れるすべての開始インデックスの配列を返す必要があります。最初の出現のインデックスも含みます。`phraseLength` が `words` の長さ以上の場合は空の配列を返してください。重複するシーケンスもカウントされます。
 
-4. You should define a function named `analyzeTexts` that takes a `texts` array and a `phraseLength` number as arguments. It should process each element of `texts` (each an array of words) and return an array of objects, each with `repeatedPhrases` and `palindromeBreaks` properties. It should return an empty array if `texts` is empty.
+4. `analyzeTexts` という名前の関数を定義してください。この関数は `texts` 配列と `phraseLength` 数値を引数に取り、`texts` の各要素（それぞれ単語の配列）を処理し、`repeatedPhrases` と `palindromeBreaks` プロパティを持つオブジェクトの配列を返す必要があります。`texts` が空の場合は空の配列を返してください。
 
 # --hints--
 
-`isPalindrome` should be a function.
+`isPalindrome` は関数である必要があります。
 
 ```js
 assert.isFunction(isPalindrome);
 ```
 
-`isPalindrome` should return `true` for a palindrome.
+`isPalindrome` は回文の場合 `true` を返す必要があります。
 
 ```js
 assert.isTrue(isPalindrome("racecar"));
 assert.isTrue(isPalindrome("a"));
 ```
 
-`isPalindrome` should return `true` regardless of case.
+`isPalindrome` は大文字・小文字を区別せずに `true` を返す必要があります。
 
 ```js
 assert.isTrue(isPalindrome("Level"));
 ```
 
-`isPalindrome` should return `false` for a non-palindrome.
+`isPalindrome` は回文でない場合 `false` を返す必要があります。
 
 ```js
 assert.isFalse(isPalindrome("hello"));
 ```
 
-`findPalindromeBreaks` should be a function.
+`findPalindromeBreaks` は関数である必要があります。
 
 ```js
 assert.isFunction(findPalindromeBreaks);
 ```
 
-`findPalindromeBreaks` should return an empty array for empty input.
+`findPalindromeBreaks` は空の入力に対して空の配列を返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks([]), []);
 ```
 
-`findPalindromeBreaks` should return the indices of non-palindromes.
+`findPalindromeBreaks` は回文でない単語のインデックスを返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "hello", "level"]), [1]);
 ```
 
-`findPalindromeBreaks` should return an empty array when all words are palindromes.
+`findPalindromeBreaks` はすべての単語が回文の場合に空の配列を返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findPalindromeBreaks(["racecar", "level", "aba"]), []);
 ```
 
-`findRepeatedPhrases` should be a function.
+`findRepeatedPhrases` は関数である必要があります。
 
 ```js
 assert.isFunction(findRepeatedPhrases);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than or equal to the length of `words`.
+`findRepeatedPhrases` は `phraseLength` が `words` の長さ以上の場合に空の配列を返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat"], 2), []);
 ```
 
-`findRepeatedPhrases` should return an empty array when `phraseLength` is greater than the length of `words`.
+`findRepeatedPhrases` は `phraseLength` が `words` の長さより大きい場合に空の配列を返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the"], 2), []);
 ```
 
-`findRepeatedPhrases` should return all start indices where the phrase repeats, including the first occurrence.
+`findRepeatedPhrases` はフレーズが繰り返されるすべての開始インデックスを、最初の出現も含めて返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["the", "cat", "sat", "the", "cat"], 2), [0, 3]);
 ```
 
-`findRepeatedPhrases` should return all start indices for overlapping repeated phrases.
+`findRepeatedPhrases` は重複する繰り返しフレーズのすべての開始インデックスを返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(findRepeatedPhrases(["ba", "ba", "ba"], 2), [0, 1]);
 ```
 
-`analyzeTexts` should be a function.
+`analyzeTexts` は関数である必要があります。
 
 ```js
 assert.isFunction(analyzeTexts);
 ```
 
-`analyzeTexts` should return an empty array for empty input.
+`analyzeTexts` は空の入力に対して空の配列を返す必要があります。
 
 ```js
 assert.sameDeepOrderedMembers(analyzeTexts([], 2), []);
 ```
 
-`analyzeTexts` result objects should have `repeatedPhrases` and `palindromeBreaks` properties.
+`analyzeTexts` の結果オブジェクトは `repeatedPhrases` と `palindromeBreaks` プロパティを持つ必要があります。
 
 ```js
 const result = analyzeTexts([["racecar", "hello"]], 2);
@@ -126,7 +126,7 @@ assert.property(result[0], "repeatedPhrases");
 assert.property(result[0], "palindromeBreaks");
 ```
 
-`analyzeTexts` should correctly aggregate results for each text.
+`analyzeTexts` は各テキストの結果を正しく集約する必要があります。
 
 ```js
 const result = analyzeTexts([["racecar", "hello", "level", "hello"]], 1);
@@ -134,7 +134,7 @@ assert.sameDeepOrderedMembers(result[0].repeatedPhrases, [1, 3]);
 assert.sameDeepOrderedMembers(result[0].palindromeBreaks, [1, 3]);
 ```
 
-`analyzeTexts` should process multiple texts and return a result for each.
+`analyzeTexts` は複数のテキストを処理し、それぞれの結果を返す必要があります。
 
 ```js
 const result = analyzeTexts([["racecar", "hello"], ["level", "world", "level"]], 1);

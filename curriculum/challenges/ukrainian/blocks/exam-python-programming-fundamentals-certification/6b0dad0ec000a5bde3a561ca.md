@@ -1,6 +1,6 @@
 ---
 id: 6b0dad0ec000a5bde3a561ca
-title: Python Programming Fundamentals Certification Exam
+title: Сертифікаційний екзамен з основ програмування на Python
 challengeType: 30
 isExam: true
 dashedName: exam-python-programming-fundamentals-certification
@@ -8,26 +8,26 @@ dashedName: exam-python-programming-fundamentals-certification
 
 # --description--
 
-Start your exam in the exam environment app.
+Почніть свій екзамен у застосунку для екзаменаційного середовища.
 
 # --instructions-- 
 
-This exam is quite challenging. So, while not required, we still recommend you complete the [Python Programming Fundamentals Curriculum](https://www.freecodecamp.org/learn/python-programming-fundamentals/). 
+Цей екзамен досить складний. Тож, хоча це і не обов’язково, ми все ж рекомендуємо вам пройти [навчальну програму з основ програмування на Python](https://www.freecodecamp.org/learn/python-programming-fundamentals/).
 
-You can also practice your skills to really reinforce them by building the following bonus projects:
+Ви також можете практикувати свої навички, щоб дійсно їх закріпити, створюючи такі бонусні проєкти:
 
-- [Build an RPG Character](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-rpg-character/build-an-rpg-character)
-- [Build a User Configuration Manager](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-user-configuration-manager/build-a-user-configuration-manager)
-- [Build an Order Processor](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-order-processor/build-an-order-processor)
-- [Build a Budget App](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-budget-app-v2/build-a-budget-app)
-- [Build a Polygon Area Calculator](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-polygon-area-calculator-v2/build-a-polygon-area-calculator)
+- [Створіть персонажа RPG](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-rpg-character/build-an-rpg-character)
+- [Створіть менеджер конфігурації користувача](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-user-configuration-manager/build-a-user-configuration-manager)
+- [Створіть процесор замовлень](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-order-processor/build-an-order-processor)
+- [Створіть застосунок для бюджету](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-budget-app-v2/build-a-budget-app)
+- [Створіть калькулятор площі багатокутника](https://www.freecodecamp.org/learn/python-programming-fundamentals/lab-polygon-area-calculator-v2/build-a-polygon-area-calculator)
 
-And here are some additional free extracurricular resources you can use to further your mastery before taking the exam:
+А ось кілька додаткових безкоштовних позакласних ресурсів, які ви можете використати, щоб поглибити свої знання перед екзаменом:
 
-- [File Handling in Python – How to Create, Read, and Write to a File](https://www.freecodecamp.org/news/file-handling-in-python/)
-- [Python Write to File – Open, Read, Append, and Other File Handling Functions Explained](https://www.freecodecamp.org/news/python-write-to-file-open-read-append-and-other-file-handling-functions-explained)
-- [Entering into the World of Concurrency with Python](https://www.freecodecamp.org/news/concurrency-in-python)
-- [Python Requests – How to Interact with Web Services using Python](https://www.freecodecamp.org/news/how-to-interact-with-web-services-using-python/)
+- [Обробка файлів у Python – як створювати, читати та записувати у файл](https://www.freecodecamp.org/news/file-handling-in-python/)
+- [Запис у файл у Python – відкриття, читання, додавання та інші функції роботи з файлами пояснені](https://www.freecodecamp.org/news/python-write-to-file-open-read-append-and-other-file-handling-functions-explained)
+- [Вступ у світ паралельності з Python](https://www.freecodecamp.org/news/concurrency-in-python)
+- [Python Requests – як взаємодіяти з веб-сервісами за допомогою Python](https://www.freecodecamp.org/news/how-to-interact-with-web-services-using-python/)
 
 # --hints--
 

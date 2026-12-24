@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: 10단계
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+`current`의 각 이웃은 `current`보다 `root`에서 한 개의 간선이 더 멉니다.
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+`if` 문 안에서 `print` 호출 후에 `neighbor`의 거리를 `current`의 거리에서 `1`을 더한 값으로 설정하세요.
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+콘솔에 이제 노드 `1`과 `2`가 노드 `0`에서 거리가 `1`임이 표시됩니다.
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+`if` 문 안에서 `neighbor`의 거리를 `current`의 거리에서 `1`을 더한 값으로 설정하세요.
 
 ```js
 ({

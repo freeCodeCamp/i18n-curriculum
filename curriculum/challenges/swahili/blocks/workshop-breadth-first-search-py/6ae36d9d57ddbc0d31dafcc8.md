@@ -1,21 +1,21 @@
 ---
 id: 6ae36d9d57ddbc0d31dafcc8
-title: Step 10
+title: Hatua 10
 challengeType: 20
 dashedName: step-10
 ---
 
 # --description--
 
-Each neighbor of `current` is one edge further from `root` than `current` is.
+Kila jirani wa `current` iko umbali wa kivuko kimoja zaidi kutoka kwa `root` kuliko `current` alivyo.
 
-Inside your `if` statement, after the `print` call, set the distance of `neighbor` to the distance of `current` plus `1`.
+Ndani ya tamko lako la `if`, baada ya wito wa `print`, weka umbali wa `neighbor` kuwa umbali wa `current` kuongeza `1`.
 
-The console now shows that nodes `1` and `2` are at a distance of `1` from node `0`.
+Konsoli sasa inaonyesha kuwa nodi `1` na `2` ziko umbali wa `1` kutoka nodi `0`.
 
 # --hints--
 
-Inside your `if` statement, you should set the distance of `neighbor` to the distance of `current` plus `1`.
+Ndani ya tamko lako la `if`, unapaswa kuweka umbali wa `neighbor` kuwa umbali wa `current` kuongeza `1`.
 
 ```js
 ({

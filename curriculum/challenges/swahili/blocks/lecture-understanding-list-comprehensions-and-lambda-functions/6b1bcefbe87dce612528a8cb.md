@@ -1,13 +1,13 @@
 ---
 id: 6b1bcefbe87dce612528a8cb
-title: What Are List Comprehensions and What Are Some Useful Functions to Work with Lists?
+title: "Je, Maelezo ya Orodha ni Nini na Ni Kitendakazi Gani Kinachosaidia Kufanya Kazi na Orodha?"
 challengeType: 19
 dashedName: what-are-list-comprehensions-and-what-are-some-useful-functions-to-work-with-lists
 ---
 
 # --description--
 
-For the past few lessons, you have been getting comfortable working with loops like this:
+Kwa funzo zilizopita, umezoea kufanya kazi na mizunguko kama hii:
 
 ```py
 even_numbers = []
@@ -19,41 +19,41 @@ for num in range(21):
 print(even_numbers)
 ```
 
-This example creates a new empty list called `even_numbers` and loops through a sequence of numbers between `0` and `20`. Inside the loop, there's a condition that checks if the current number has a remainder of `0` when divided by `2`. This is used to determine if the number is even. If the condition is `True`, then the current `num` is appended at the end of the `even_numbers` list. Finally, we print the `even_numbers` list to the console.
+Mfano huu unaunda orodha mpya tupu iitwayo `even_numbers` na kurudia kupitia mfululizo wa nambari kati ya `0` na `20`. Ndani ya mzunguko, kuna sharti linalokagua kama nambari ya sasa ina mabaki ya `0` wakati inagawanywa na `2`. Hii hutumika kubaini kama nambari ni nambari chanya. Ikiwa sharti ni `True`, basi `num` ya sasa inaongezwa mwishoni mwa orodha ya `even_numbers`. Mwishowe, tunachapisha orodha ya `even_numbers` kwenye konsoli.
 
-## What Is List Comprehension?
+## List comprehension ni nini?
 
-While this code works, there is a more concise way to write this that uses list comprehension instead. List comprehension allows you to create a new list in a single line by writing a loop directly within square brackets. This makes the code shorter and often easier to read.
+Ingawa msimbo huu unafanya kazi, kuna njia fupi zaidi ya kuandika hii kwa kutumia list comprehension badala yake. List comprehension inakuwezesha kuunda orodha mpya kwa mstari mmoja kwa kuandika mzunguko moja kwa moja ndani ya mabano ya mraba. Hii hufanya msimbo kuwa mfupi na mara nyingi rahisi kusoma.
 
-The basic syntax of a list comprehension looks like this:
+Sintaksia ya msingi ya list comprehension inaonekana hivi:
 
 ```py
 [expression for item in iterable]
 ```
 
-For each item in the iterable, the expression before `for` is evaluated, and the result is added to the new list. Here is an example that creates a list with each number from `0` to `4` multiplied by `2`:
+Kwa kila kipengee katika iterable, usemi wa kihesabu kabla ya `for` unahesabiwa, na matokeo huongezwa kwenye orodha mpya. Hapa kuna mfano unaounda orodha yenye kila nambari kutoka `0` hadi `4` ikizidishwa na `2`:
 
 ```py
 doubled = [num * 2 for num in range(5)]
 print(doubled) # [0, 2, 4, 6, 8]
 ```
 
-## Filtering with a Trailing `if`
+## Kuchuja kwa kutumia `if` mwishoni
 
-Optionally, you can add an `if` condition at the end of a list comprehension. Only the items for which the condition is truthy are added to the new list, while the other items are skipped.
+Hiari, unaweza kuongeza sharti la `if` mwishoni mwa list comprehension. Ni vitu tu ambavyo sharti linathibitishwa ndio huongezwa kwenye orodha mpya, wakati vitu vingine hupitishwa.
 
-Here is the even numbers example from earlier refactored using list comprehension:
+Hapa ni mfano wa nambari za hata kutoka awali ulioandaliwa upya kwa kutumia list comprehension:
 
 ```py
 even_numbers = [num for num in range(21) if num % 2 == 0]
 print(even_numbers)
 ```
 
-In this refactored example, the `even_numbers` list is created using a single line of code. The list comprehension loops through numbers from `0` to `20`, and includes only those that are divisible by `2`. This approach is more compact and eliminates the need for a separate loop and conditional block.
+Katika mfano huu uliobadilishwa, orodha ya `even_numbers` imetengenezwa kwa mstari mmoja wa msimbo. List comprehension inarudia kupitia nambari kutoka `0` hadi `20`, na kujumuisha tu zile zinazogawika kwa `2`. Njia hii ni fupi zaidi na inaondoa haja ya mzunguko tofauti na sehemu ya masharti.
 
-## Creating Separate Inner Lists
+## Kuunda orodha za ndani tofauti
 
-Earlier, you learned that `[[]] * 3` repeats references to one inner list. A comprehension can create a separate inner list on each iteration instead:
+Awali, ulijifunza kwamba `[[]] * 3` hurudia rejea za orodha moja ya ndani. List comprehension inaweza kuunda orodha tofauti ya ndani kila mara mzunguko unapojirudia:
 
 ```py
 rows = [[] for _ in range(3)]
@@ -63,19 +63,19 @@ rows[0].append('hello')
 print(rows) # [['hello'], [], []]
 ```
 
-The expression `[]` is evaluated on each iteration, so each position refers to a different list. The loop variable is not used in the expression; the range only controls how many lists are created.
+Usemi wa `[]` unahesabiwa kila mara mzunguko unapojirudia, hivyo kila nafasi inahusiana na orodha tofauti. Kigezo cha mzunguko hakitumiki katika usemi wa kihesabu; anuwai hutawala ni orodha ngapi zinazoundwa.
 
-When a loop variable is not needed, Python developers conventionally name it `_` to signal that its value is intentionally ignored. `_` is still an ordinary variable name.
+Wakati kigezo cha mzunguko hakihitajiki, wasanidi programu wa Python kwa kawaida huipa jina `_` kuashiria kuwa thamani yake imesahaulika kwa makusudi. `_` bado ni jina la kawaida la kigezo.
 
-## Using Conditional Expressions in List Comprehensions
+## Kutumia usemi wa masharti katika list comprehension
 
-So far, you have used `if` and `else` to write conditional statements. Python also has a conditional expression, which is written in a single line and produces a value. Here is its syntax:
+Hadi sasa, umekuwa ukitumia `if` na `else` kuandika taarifa za masharti. Python pia ina usemi wa masharti, unaoandikwa kwa mstari mmoja na kutoa thamani. Hii ni sintaksia yake:
 
 ```py
 value_if_true if condition else value_if_false
 ```
 
-If the condition is truthy, the whole expression evaluates to the value before `if`. Otherwise, it evaluates to the value after `else`. Here is an example:
+Kama sharti ni kweli, usemi mzima unahesabiwa kuwa thamani kabla ya `if`. Vinginevyo, unahesabiwa kuwa thamani baada ya `else`. Hapa kuna mfano:
 
 ```py
 num = 7
@@ -83,11 +83,11 @@ label = 'Even' if num % 2 == 0 else 'Odd'
 print(label) # Odd
 ```
 
-Since `7` is not evenly divisible by `2`, the condition is `False`, and `'Odd'` is assigned to `label`.
+Kwa kuwa `7` haigawanyiki sawasawa kwa `2`, sharti ni `False`, na `'Odd'` imepewa thamani kwa `label`.
 
-You can use a conditional expression as the expression before `for` in a list comprehension. In that case, it chooses a value for every item in the iterable, so the new list has the same number of items as the original. This is different from a trailing `if`, which can exclude items from the new list.
+Unaweza kutumia usemi wa masharti kama usemi wa kihesabu kabla ya `for` katika list comprehension. Katika hali hiyo, huchagua thamani kwa kila kipengee katika iterable, hivyo orodha mpya ina idadi sawa ya vitu na ile ya awali. Hii ni tofauti na `if` mwishoni, ambayo inaweza kuondoa vitu kutoka kwenye orodha mpya.
 
-Let's take a look at an example:
+Tuchunguze mfano:
 
 ```py
 numbers = [1, 2, 3, 4, 5]
@@ -95,17 +95,17 @@ result = [(num, 'Even') if num % 2 == 0 else (num, 'Odd') for num in numbers]
 print(result)
 ```
 
-In this example, we have a list of numbers and want to create a new list of tuples indicating which numbers are even or odd. In the first part of the list comprehension, we use an `if`/`else` conditional expression to check if the number is evenly divisible by `2`. If so, then the result is a tuple of that number followed by the word `Even`. Otherwise, the result is a tuple with the number followed by the word `Odd`.
+Katika mfano huu, tuna orodha ya nambari na tunataka kuunda orodha mpya ya tuple zinazoonyesha ni nambari gani ni za hata au za kuto. Sehemu ya kwanza ya maelezo ya orodha, tunatumia usemi wa kihesabu wa `if`/`else` kuangalia kama nambari inagawika sawasawa na `2`. Ikiwa ndiyo, basi matokeo ni tuple ya nambari hiyo ikifuatiwa na neno `Even`. Vinginevyo, matokeo ni tuple yenye nambari ikifuatiwa na neno `Odd`.
 
-Here is what the result looks like printed in the console:
+Hivi ndivyo matokeo yanavyoonekana yakiwa yamechapishwa kwenye konsoli:
 
 ```py
 [(1, 'Odd'), (2, 'Even'), (3, 'Odd'), (4, 'Even'), (5, 'Odd')]
 ```
 
-## Filtering Lists with `filter()`
+## Kuchuja orodha kwa kutumia `filter()`
 
-Another way to create a list starting from an existing iterable is the `filter()` function. Here is an example of creating a new list of just words longer than four characters:
+Njia nyingine ya kuunda orodha kuanzia kwenye iterable iliyopo ni kitendakazi cha `filter()`. Hapa kuna mfano wa kuunda orodha mpya ya maneno marefu zaidi ya herufi nne:
 
 ```py
 words = ['tree', 'sky', 'mountain', 'river', 'cloud', 'sun']
@@ -117,11 +117,11 @@ long_words = list(filter(is_long_word, words))
 print(long_words) # ['mountain', 'river', 'cloud']
 ```
 
-The `filter()` function is used to select elements from an iterable that meet a specific condition. The `filter()` function accepts a function and an iterable for its arguments. In this example, we are passing in an `is_long_word` function into the `filter()` function to check if the number of characters in the current word is greater than `4`. `is_long_word` is written without parentheses because you are passing the function itself, not calling it. The `filter()` function calls `is_long_word` on each word for you. Like `zip()`, the `filter()` function returns an iterator, which gives only the words that meet the condition. The `list()` function collects those words into a new list, which is assigned to the `long_words` variable.
+Kitendakazi cha `filter()` hutumiwa kuchagua vipengee kutoka iterable vinavyokidhi sharti fulani. Kitendakazi cha `filter()` kinapokea kitendakazi na iterable kama hoja zake. Katika mfano huu, tunapita kitendakazi cha `is_long_word` ndani ya `filter()` ili kuangalia kama idadi ya herufi katika neno la sasa ni kubwa kuliko `4`. `is_long_word` imeandikwa bila mabano ya kawaida kwa sababu unapitisha kitendakazi hicho, si kuitisha. `filter()` huita `is_long_word` kwa kila neno kwa niaba yako. Kama `zip()`, `filter()` hurudisha iterator, ambayo hutoa maneno tu yanayokidhi sharti. Kitendakazi cha `list()` hukusanya maneno hayo kuwa orodha mpya, ambayo imepewa jina `long_words`.
 
-## Transforming Lists with `map()`
+## Kubadilisha orodha kwa kutumia `map()`
 
-Aside from the `filter()` function, there are a few more functions that are helpful when working with lists. Another function to be aware of is the `map()` function, which takes an iterable and applies a function to each of its elements. Here is an example of using the `map()` function to convert a list of temperatures from Celsius to Fahrenheit:
+Mbali na kitendakazi cha `filter()`, kuna vitendakazi vingine vinavyosaidia wakati wa kufanya kazi na orodha. Kitendakazi kingine cha kuzingatia ni kitendakazi cha `map()` ambacho huchukua iterable na kutekeleza kitendakazi kwa kila kipengele chake. Hapa kuna mfano wa kutumia kitendakazi cha `map()` kubadilisha orodha ya joto kutoka Celsius hadi Fahrenheit:
 
 ```py
 celsius = [0, 10, 20, 30, 40]
@@ -133,11 +133,11 @@ fahrenheit = list(map(to_fahrenheit, celsius))
 print(fahrenheit) # [32.0, 50.0, 68.0, 86.0, 104.0]
 ```
 
-Just like the `filter()` function, `map()` accepts a function and an iterable for its arguments. The `to_fahrenheit` function takes a temperature and converts it from Celsius to Fahrenheit. Again, `to_fahrenheit` is passed without parentheses, and `map()` calls it on each temperature in the `celsius` list. The `map()` function also returns an iterator, this time of the converted values, so `list()` is used again to collect them into a list.
+Kama vile kitendakazi cha `filter()`, `map()` hupokea kitendakazi na iterable kama hoja zake. Kitendakazi cha `to_fahrenheit` kinachukua joto na kukibadilisha kutoka Celsius hadi Fahrenheit. Tena, `to_fahrenheit` hupitishwa bila mabano ya kawaida, na `map()` huita kwa kila joto katika orodha ya `celsius`. Kitendakazi cha `map()` pia hurudisha iterator, mara hii ya thamani zilizobadilishwa, hivyo `list()` hutumika tena kukusanya thamani hizo kuwa orodha.
 
-## Adding Up Values with `sum()`
+## Kuongeza thamani kwa kutumia `sum()`
 
-The last function we will look at is the `sum()` function. This function is used to get the sum from an iterable like a list or tuple. Here is an example of using the `sum()` function:
+Kitendakazi cha mwisho tutakachokagua ni kitendakazi cha `sum()`. Kitendakazi hiki hutumika kupata jumla kutoka iterable kama orodha au tuple. Hapa kuna mfano wa kutumia kitendakazi cha `sum()`:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -145,7 +145,7 @@ total = sum(numbers)
 print(total) # Result: 50
 ```
 
-You can also pass in an optional `start` argument which sets the initial value for the summation. Here is an updated example using the `start` argument as a positional argument:
+Unaweza pia kupitisha hoja ya hiari ya `start` ambayo huweka thamani ya mwanzo kwa jumla. Hapa kuna mfano uliosasishwa ukitumia hoja ya `start` kama hoja ya nafasi:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -153,7 +153,7 @@ total = sum(numbers, 10) # positional argument
 print(total) # 60
 ```
 
-You can also choose to use the `start` argument as a keyword argument like this instead:
+Unaweza pia kuchagua kutumia hoja ya `start` kama hoja ya neno kama hii badala yake:
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -161,15 +161,15 @@ total = sum(numbers, start=10) # keyword argument
 print(total) # 60
 ```
 
-Both versions will produce the same result, but the keyword argument is a little more explicit.
+Toleo zote mbili zitatoa matokeo sawa, lakini hoja ya neno ni kidogo wazi zaidi.
 
-List comprehension as well as other functions like `map()`, `filter()`, and `sum()` might seem a little confusing at first. But with enough practice and time, you will start to feel more comfortable using them in your Python programs.
+List comprehension pamoja na vitendakazi vingine kama `map()`, `filter()`, na `sum()` vinaweza kuonekana kuchanganya mwanzoni. Lakini kwa mazoezi ya kutosha na muda, utaanza kujisikia vizuri zaidi kutumia hizi katika programu zako za Python.
 
 # --questions--
 
 ## --text--
 
-Which of the following is the correct way to use list comprehension?
+Ni ipi kati ya zifuatazo ndiyo njia sahihi ya kutumia list comprehension?
 
 ## --answers--
 
@@ -179,7 +179,7 @@ Which of the following is the correct way to use list comprehension?
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Kagua mwanzo wa funzo kupata jibu.
 
 ---
 
@@ -195,7 +195,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Kagua mwanzo wa funzo kupata jibu.
 
 ---
 
@@ -205,7 +205,7 @@ Review the beginning of the lesson for the answer.
 
 ### --feedback--
 
-Review the beginning of the lesson for the answer.
+Kagua mwanzo wa funzo kupata jibu.
 
 ## --video-solution--
 
@@ -213,7 +213,7 @@ Review the beginning of the lesson for the answer.
 
 ## --text--
 
-Which of the following functions takes an iterable and applies a function to each of its elements?
+Ni kitendakazi gani kati ya zifuatazo kinachochukua iterable na kutekeleza kitendakazi kwa kila kipengele chake?
 
 ## --answers--
 
@@ -221,7 +221,7 @@ Which of the following functions takes an iterable and applies a function to eac
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Fikiria kitendakazi kinachofanya "ramani" ya mabadiliko kwa kila kipengele katika orodha, kipengele kwa kipengele.
 
 ---
 
@@ -233,7 +233,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Fikiria kitendakazi kinachofanya "ramani" ya mabadiliko kwa kila kipengele katika orodha, kipengele kwa kipengele.
 
 ---
 
@@ -241,7 +241,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ### --feedback--
 
-Think of the function that "maps" a transformation onto every item in a list, one by one.
+Fikiria kitendakazi kinachofanya "ramani" ya mabadiliko kwa kila kipengele katika orodha, kipengele kwa kipengele.
 
 ## --video-solution--
 
@@ -249,7 +249,7 @@ Think of the function that "maps" a transformation onto every item in a list, on
 
 ## --text--
 
-What will be printed to the console?
+Nini kitatolewa kwenye konsoli?
 
 ```py
 numbers = [5, 10, 15, 20]
@@ -267,7 +267,7 @@ print(total) # ?
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Kagua mwisho wa funzo kwa jibu.
 
 ---
 
@@ -275,7 +275,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Kagua mwisho wa funzo kwa jibu.
 
 ---
 
@@ -283,7 +283,7 @@ Review the end of the lesson for the answer.
 
 ### --feedback--
 
-Review the end of the lesson for the answer.
+Kagua mwisho wa funzo kwa jibu.
 
 ## --video-solution--
 
